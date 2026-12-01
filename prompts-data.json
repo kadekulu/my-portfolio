@@ -4514,7 +4514,7 @@
        "elements": "シアンのストレートロング、ピンクの毛先、LEDのかんざし／無表情、唇わずかに開き、こちらを見つめる／閉じた扇子を片手で持つ／黒にシアンの回路柄の着物、銀のホログラム帯、内側にネオンピンクのレースブラ＆ショーツ、黒の厚底ブーツ／まっすぐ立つ／正面／黒背景＋ネオンの輪郭光",
        "id": 46,
        "note": "差し替え版",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, magenta eyes, iris, pupil, eyelashes, expressionless, parted lips, looking at viewer, long hair, straight cyan hair, pink hair tips, glowing led kanzashi hair ornament, BREAK medium breasts, black kimono, cyan circuit pattern, silver holographic obi, neon pink lace bra, neon pink lace panties, bare thighs, black platform boots, BREAK posing, standing, holding closed folding fan in one hand, other hand at side, from front, black background, neon rim light",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, magenta eyes, iris, pupil, eyelashes, expressionless, parted lips, looking at viewer, long hair, straight hair, cyan hair, pink hair tips, glowing led kanzashi hair ornament\n\nBREAK\nmedium breasts, black kimono, cyan circuit pattern, silver holographic obi, neon pink bra, lace bra, neon pink panties, lace panties, bare thighs, black platform boots\n\nBREAK\nstanding, holding closed folding fan in one hand, other hand at side, black background, neon rim light",
        "status": "未生成",
        "summary": "正面に立つサイバー着物。回路柄とホログラム帯、ネオンの輪郭光。"
       },
@@ -4524,7 +4524,7 @@
        "elements": "シアンのストレートロング、LEDのかんざし／半目、唇わずかに開き／前に垂れた帯の緩んだ端を片手で持つ／黒にシアンの回路柄の着物が片肩から落ち、ネオンピンクのレースブラ＆ショーツ／横向きに立つ／側面／白背景",
        "id": 47,
        "note": "差し替え版",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, magenta eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, long hair, straight cyan hair, pink hair tips, glowing led kanzashi hair ornament, BREAK medium breasts, black kimono, cyan circuit pattern, kimono slipped off one shoulder, silver holographic obi, loosened obi end hanging in front, neon pink lace bra, neon pink lace panties, bare thighs, bare legs, BREAK posing, standing, holding loosened obi end in one hand, other hand at side, from side, white background, blank background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, magenta eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, long hair, straight hair, cyan hair, pink hair tips, glowing led kanzashi hair ornament\n\nBREAK\nmedium breasts, black kimono, cyan circuit pattern, kimono slipped off one shoulder, silver holographic obi, loosened obi end hanging in front, neon pink bra, lace bra, neon pink panties, lace panties, bare thighs, bare legs\n\nBREAK\nstanding, holding loosened obi end in one hand, other hand at side, white background, simple background, from side",
        "status": "未生成",
        "summary": "片肩から落ちた回路柄の横姿。緩んだ光る帯を持つ着崩しの近未来感。"
       },
@@ -4534,7 +4534,7 @@
        "elements": "シアンのストレートロング、背中に流れる髪／肩越しの視線、唇わずかに開き、頬の火照り／背中で着物を落とす／トップレスの背中、着物は後ろに落ち、ネオンピンクのレースショーツ、銀のホログラム帯／肩越しに振り返る／後ろから／黒背景＋ネオンの輪郭光",
        "id": 48,
        "note": "",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, magenta eyes, iris, pupil, eyelashes, parted lips, flushed face, looking at viewer, long hair, straight cyan hair, pink hair tips, glowing led kanzashi hair ornament, BREAK topless, bare breasts, medium breasts, bare back, black kimono slipped down behind, cyan circuit pattern, silver holographic obi, neon pink lace panties, bare thighs, bare legs, BREAK posing, looking back over shoulder, standing, from behind, black background, neon rim light",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, magenta eyes, iris, pupil, eyelashes, parted lips, flushed face, looking at viewer, long hair, straight hair, cyan hair, pink hair tips, glowing led kanzashi hair ornament\n\nBREAK\ntopless, bare breasts, medium breasts, bare back, black kimono slipped down behind, cyan circuit pattern, silver holographic obi, neon pink panties, lace panties, bare thighs, bare legs\n\nBREAK\nlooking back over shoulder, standing, black background, neon rim light, from behind",
        "status": "未生成",
        "summary": "肩越しに振り返る背中。落ちた着物とネオンピンクのショーツが光る。"
       }
@@ -4550,7 +4550,7 @@
        "elements": "黒紫のウェーブロング、銀の十字架チョーカー／無表情、伏し目、唇わずかに開き／十字架のペンダントに指を触れる／黒に白レース縁取りと十字架柄の着物、黒の帯、内側に黒レースブラ＆ショーツ、黒レース手袋／まっすぐ立つ／正面／黒背景＋輪郭光",
        "id": 49,
        "note": "",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, red eyes, iris, pupil, eyelashes, expressionless, parted lips, downcast eyes, long hair, wavy black-purple hair, silver cross choker, BREAK medium breasts, black kimono, white lace trim, cross pattern, black obi, black lace bra, black lace panties, black lace gloves, bare thighs, bare legs, BREAK posing, standing, touching cross pendant with fingertips, from front, black background, rim light",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, expressionless, parted lips, downcast eyes, long hair, wavy hair, black-purple hair, silver cross choker\n\nBREAK\nmedium breasts, black kimono, white lace trim, cross pattern, black obi, black bra, lace bra, black panties, lace panties, black lace gloves, bare thighs, bare legs\n\nBREAK\nstanding, touching cross pendant with fingertips, black background, rim light",
        "status": "未生成",
        "summary": "正面に立つゴシック着物。白レースの縁取りと十字架チョーカーが主役。"
       },
@@ -4560,7 +4560,7 @@
        "elements": "黒紫のウェーブロング／半目、唇わずかに開き、頬の火照り／広がった着物の裾に手を置く／黒に白レース縁取りの着物が広がり、黒レースショーツ、帯は横にほどけた状態／寝そべる／上から／黒いベッドシーツ",
        "id": 50,
        "note": "",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, red eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, flushed face, long hair, wavy black-purple hair, silver cross choker, BREAK medium breasts, black kimono, white lace trim, cross pattern, kimono spread out, black lace panties, black obi untied beside her, black lace gloves, bare thighs, bare legs, BREAK posing, lying on back, on bed, from above, black bed sheets, simple background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, flushed face, long hair, wavy hair, black-purple hair, silver cross choker\n\nBREAK\nmedium breasts, black kimono, white lace trim, cross pattern, kimono spread out, black panties, lace panties, black obi untied beside her, black lace gloves, bare thighs, bare legs\n\nBREAK\nlying on back, on bed, black bed sheets, simple background, from above",
        "status": "未生成",
        "summary": "黒シーツに広がる着物を見下ろす俯瞰。ほどけた帯の退廃的な空気。"
       },
@@ -4570,7 +4570,7 @@
        "elements": "黒紫のウェーブロング、揺れる髪／こちらを見つめ、唇わずかに開き／回りながら裾を翻す／黒に白レース縁取りの着物が翻り、黒レースブラ＆ショーツ／回転する動き／ダイナミックアングル／白背景",
        "id": 51,
        "note": "",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, red eyes, iris, pupil, eyelashes, parted lips, looking at viewer, long hair, wavy black-purple hair, silver cross choker, BREAK medium breasts, black kimono, white lace trim, cross pattern, fluttering kimono, black obi, black lace bra, black lace panties, black lace gloves, bare thighs, bare legs, BREAK posing, spinning pose, standing, dynamic angle, white background, blank background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, parted lips, looking at viewer, long hair, wavy hair, black-purple hair, silver cross choker\n\nBREAK\nmedium breasts, black kimono, white lace trim, cross pattern, fluttering kimono, black obi, black bra, lace bra, black panties, lace panties, black lace gloves, bare thighs, bare legs\n\nBREAK\nspinning pose, standing, white background, simple background, dynamic angle",
        "status": "未生成",
        "summary": "回転で翻る黒着物と白レース。白背景に映えるダイナミックな動き。"
       }
@@ -4586,7 +4586,7 @@
        "elements": "ピンク茶のウェーブミディアム、白のメイドヘッドドレス／こちらを見つめ、唇わずかに開き、頬の火照り／スカートの裾を持って軽く会釈／淡ピンクの短め着物ドレスに白エプロン、白のリボン帯、内側に白レースブラ＆ショーツ、白のニーソックス／お辞儀気味に立つ／正面／白背景",
        "id": 52,
        "note": "",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, brown eyes, iris, pupil, eyelashes, parted lips, flushed face, looking at viewer, medium hair, wavy pink-brown hair, white maid headdress, BREAK medium breasts, pale pink short kimono dress, white apron, white ribbon obi, white lace bra, white lace panties, white thighhigh socks, bare thighs, BREAK posing, standing, holding skirt hem, slight bow, from front, white background, blank background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, parted lips, flushed face, looking at viewer, medium hair, wavy hair, pink-brown hair, white maid headdress\n\nBREAK\nmedium breasts, pale pink short kimono dress, white apron, white ribbon obi, white bra, lace bra, white panties, lace panties, white thighhigh socks, bare thighs\n\nBREAK\nstanding, holding skirt hem, slight bow, white background, simple background",
        "status": "未生成",
        "summary": "裾を持って軽く会釈する和メイド。淡ピンク着物ドレスと白エプロン。"
       },
@@ -4596,7 +4596,7 @@
        "elements": "ピンク茶のウェーブミディアム、白のメイドヘッドドレス／半目、唇わずかに開き／エプロンの裾を片手で持つ／淡ピンクの短め着物ドレスが片肩からずり落ち、白エプロン、白レースショーツ／横向きに立つ／側面／白背景、障子のシンプルな背景",
        "id": 53,
        "note": "差し替え版",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, brown eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, medium hair, wavy pink-brown hair, white maid headdress, BREAK medium breasts, pale pink short kimono dress, kimono slipped off one shoulder, white apron, white ribbon obi, white lace panties, white thighhigh socks, bare thighs, BREAK posing, standing, holding apron hem with one hand, other hand at side, from side, white background, shoji screen, simple background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, medium hair, wavy hair, pink-brown hair, white maid headdress\n\nBREAK\nmedium breasts, pale pink short kimono dress, kimono slipped off one shoulder, white apron, white ribbon obi, white panties, lace panties, white thighhigh socks, bare thighs\n\nBREAK\nstanding, holding apron hem with one hand, other hand at side, white background, shoji screen, simple background, from side",
        "status": "未生成",
        "summary": "横姿で肩からずり落ちた着物ドレス。エプロンの裾を持つ仕草が可愛い。"
       },
@@ -4606,7 +4606,7 @@
        "elements": "ピンク茶のウェーブミディアム、白のメイドヘッドドレス／伏し目、唇わずかに開き、頬の火照り／手は膝の上（エプロンの紐は解けた状態）／トップレスに白エプロンを前だけ残し、白レースショーツ、淡ピンクの着物は横に脱いだ状態／ベッドに座る／上から／白いベッドシーツ",
        "id": 54,
        "note": "差し替え版",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, brown eyes, iris, pupil, eyelashes, downcast eyes, parted lips, flushed face, medium hair, wavy pink-brown hair, white maid headdress, BREAK topless, bare breasts, medium breasts, white apron worn in front only, apron strings untied, white lace panties, unworn pale pink kimono dress on bed beside her, white thighhigh socks, bare thighs, BREAK posing, sitting on bed, hands on lap, from above, white bed sheets, simple background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, downcast eyes, parted lips, flushed face, medium hair, wavy hair, pink-brown hair, white maid headdress\n\nBREAK\ntopless, bare breasts, medium breasts, white apron worn in front only, apron strings untied, white panties, lace panties, unworn pale pink kimono dress on bed beside her, white thighhigh socks, bare thighs\n\nBREAK\nsitting on bed, hands on lap, white bed sheets, simple background, from above",
        "status": "未生成",
        "summary": "ベッドに座る姿を見下ろす俯瞰。前だけ残したエプロンと解けた紐。"
       }
@@ -4622,7 +4622,7 @@
        "elements": "深緑のボブカット、銀のドッグタグ／見下ろす視線、無表情、唇わずかに開き／額に手を当てた敬礼気味の仕草／カーキ緑の着物風ミリタリージャケット、茶の革ベルトに金のバックル、内側に黒サテンブラ＆ショーツ、黒のミリタリーブーツ／立って見下ろす／下から／プレーンなコンクリート壁",
        "id": 55,
        "note": "",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, amber eyes, iris, pupil, eyelashes, expressionless, parted lips, looking down at viewer, bob cut, dark green hair, silver dog tag necklace, BREAK medium breasts, khaki green kimono-style military jacket, brown leather belt, gold buckle, black satin bra, black satin panties, bare thighs, black military boots, BREAK posing, standing, hand to forehead, from below, plain concrete wall, simple background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, amber eyes, iris, pupil, eyelashes, expressionless, parted lips, looking down at viewer, bob cut, dark green hair, silver dog tag necklace\n\nBREAK\nmedium breasts, khaki green kimono-style military jacket, brown leather belt, gold buckle, black bra, satin bra, black panties, satin panties, bare thighs, black military boots\n\nBREAK\nstanding, hand to forehead, plain concrete wall, simple background, from below",
        "status": "未生成",
        "summary": "下から見上げる敬礼気味の姿。着物風ミリタリージャケットと革ベルト。"
       },
@@ -4632,7 +4632,7 @@
        "elements": "深緑のボブカット、銀のドッグタグ／こちらを見つめ、半目、唇わずかに開き／片手でジャケットの前を開いて持つ／カーキ緑の着物風ミリタリージャケットが前に開き、黒サテンブラ＆ショーツ、茶の革ベルト／正面で立つ／正面／白背景",
        "id": 56,
        "note": "差し替え版",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, amber eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, looking at viewer, bob cut, dark green hair, silver dog tag necklace, BREAK medium breasts, khaki green kimono-style military jacket, open jacket, brown leather belt, gold buckle, black satin bra, black satin panties, bare thighs, bare legs, BREAK posing, standing, holding jacket open with one hand, other hand at side, from front, white background, blank background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, amber eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, looking at viewer, bob cut, dark green hair, silver dog tag necklace\n\nBREAK\nmedium breasts, khaki green kimono-style military jacket, open jacket, brown leather belt, gold buckle, black bra, satin bra, black panties, satin panties, bare thighs, bare legs\n\nBREAK\nstanding, holding jacket open with one hand, other hand at side, white background, simple background",
        "status": "未生成",
        "summary": "正面でジャケットの前を開く途中。黒サテンと革ベルトの凛々しさ。"
       },
@@ -4642,7 +4642,7 @@
        "elements": "深緑のボブカット、銀のドッグタグ／肩越しの視線、唇わずかに開き、頬の火照り／ジャケットを肩から落とす／トップレスの背中、ジャケットは腕に引っかかり、黒サテンショーツ／肩越しに振り返る／後ろから／黒背景＋輪郭光",
        "id": 57,
        "note": "",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, amber eyes, iris, pupil, eyelashes, parted lips, flushed face, looking at viewer, bob cut, dark green hair, silver dog tag necklace, BREAK topless, bare breasts, medium breasts, bare back, khaki green military jacket slipping down arms, black satin panties, bare thighs, bare legs, BREAK posing, looking back over shoulder, standing, from behind, black background, rim light",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, amber eyes, iris, pupil, eyelashes, parted lips, flushed face, looking at viewer, bob cut, dark green hair, silver dog tag necklace\n\nBREAK\ntopless, bare breasts, medium breasts, bare back, khaki green military jacket slipping down arms, black panties, satin panties, bare thighs, bare legs\n\nBREAK\nlooking back over shoulder, standing, black background, rim light, from behind",
        "status": "未生成",
        "summary": "肩越しに振り返りジャケットを落とす。背中と輪郭光のミリタリー感。"
       }
@@ -4658,7 +4658,7 @@
        "elements": "淡い灰ブロンドの髪は綿帽子の中に収めた状態、前髪だけ少し覗く／無表情、伏し目、唇わずかに開き／綿帽子の縁に指を触れる／白無垢の着物に金の刺繍、白の帯、内側に赤レースブラ＆ショーツ／まっすぐ立つ／正面／白背景",
        "id": 58,
        "note": "差し替え版",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, blue eyes, iris, pupil, eyelashes, expressionless, parted lips, downcast eyes, pale ash blonde hair, hair tucked inside hood, bangs peeking from under hood, white wataboshi hood, BREAK medium breasts, white shiromuku kimono, gold embroidery, white obi, red lace bra, red lace panties, bare thighs, bare legs, BREAK posing, standing, touching hood edge with fingertips, from front, white background, blank background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, expressionless, parted lips, downcast eyes, pale ash blonde hair, hair tucked inside hood, bangs peeking from under hood, white wataboshi hood\n\nBREAK\nmedium breasts, white shiromuku kimono, gold embroidery, white obi, red bra, lace bra, red panties, lace panties, bare thighs, bare legs\n\nBREAK\nstanding, touching hood edge with fingertips, white background, simple background",
        "status": "未生成",
        "summary": "綿帽子に指を触れる白無垢の正面。金の刺繍と内側の赤レースの対比。"
       },
@@ -4668,7 +4668,7 @@
        "elements": "淡い灰ブロンドのストレートロング、綿帽子は外した状態／半目、唇わずかに開き、頬の火照り／白無垢の前をゆっくり開く／白無垢は前に開いて赤レースブラ＆ショーツが露出し、白の帯は緩め／横向きに立つ／側面／白背景、障子のシンプルな背景",
        "id": 59,
        "note": "",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, blue eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, flushed face, long hair, straight pale ash blonde hair, BREAK medium breasts, white shiromuku kimono, gold embroidery, open kimono, white obi, loosened obi, red lace bra, red lace panties, navel, bare thighs, bare legs, BREAK posing, standing, opening kimono with both hands, from side, white background, shoji screen, simple background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, flushed face, long hair, straight hair, pale ash blonde hair\n\nBREAK\nmedium breasts, white shiromuku kimono, gold embroidery, open kimono, white obi, loosened obi, red bra, lace bra, red panties, lace panties, navel, bare thighs, bare legs\n\nBREAK\nstanding, opening kimono with both hands, white background, shoji screen, simple background, from side",
        "status": "未生成",
        "summary": "横姿で白無垢をゆっくり開く。白と赤レースの対比が際立つ一枚。"
       },
@@ -4678,7 +4678,7 @@
        "elements": "淡い灰ブロンドのストレートロング、広がる髪／伏し目、唇わずかに開き／広がった白無垢の上に手を置く／トップレス、白無垢は下に広がり、赤レースショーツ、白の帯は横にほどけた状態／寝そべる／上から／白背景、白い花びらが散る",
        "id": 60,
        "note": "",
-       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, pretty face, clear eyes, blue eyes, iris, pupil, eyelashes, downcast eyes, parted lips, long hair, straight pale ash blonde hair, hair spread out, BREAK topless, bare breasts, medium breasts, white shiromuku kimono spread out, gold embroidery, red lace panties, white obi untied beside her, bare thighs, bare legs, BREAK posing, lying on back, from above, white background, scattered white flower petals, simple background",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, downcast eyes, parted lips, long hair, straight hair, pale ash blonde hair, hair spread out\n\nBREAK\ntopless, bare breasts, medium breasts, white shiromuku kimono spread out, gold embroidery, red panties, lace panties, white obi untied beside her, bare thighs, bare legs\n\nBREAK\nlying on back, white background, scattered white flower petals, simple background, from above",
        "status": "未生成",
        "summary": "広がった白無垢の上に寝そべる俯瞰。散る白い花びらが締めくくる。"
       }
