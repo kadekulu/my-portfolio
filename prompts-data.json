@@ -1,7 +1,118 @@
 {
-  "total": 416,
+  "total": 425,
   "generated": 224,
   "sets": [
+    {
+      "theme": "閉店後の冬のレコード店（ストック）",
+      "date": "2026-12-05",
+      "characters": [
+        {
+          "name": "ヴェレーナ（27）",
+          "cuts": [
+            {
+              "id": 570,
+              "cutId": "1-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "ニットの裾を持ち上げ、赤レースブラと閉店後のレコード店を見せる小悪な正面。",
+              "elements": "(金髪ロング、青の瞳／半眼・naughty face／裾持ち上げ／赤ニット＋黒ミニスカート＋赤レースブラ／正面立ち／レコード店)",
+              "caption": "閉店後のレコード店、持ち上げたニットの奥は赤レース♡",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, long hair, blonde hair\n\nBREAK\nlarge breasts, red color, knit sweater, black color, miniskirt, lace bra\n\nBREAK\nstanding, clothes lift, looking at viewer, indoors, shop"
+            },
+            {
+              "id": 571,
+              "cutId": "1-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "棚の脇に座って前屈み、汗ばみながら服を引いて赤レースブラを覗かせる下からのカット。",
+              "elements": "(金髪ロング、青の瞳／半眼・heavy breathing・sweat／前屈み・服引き／同ニット＋スカート＋赤レースブラ／座り／レコード店・下から)",
+              "caption": "汗ばんだ前屈み、引いたニットの奥は赤レース",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, heavy breathing, sweat, long hair, blonde hair\n\nBREAK\nlarge breasts, red color, knit sweater, black color, miniskirt, lace bra\n\nBREAK\nsitting, leaning forward, clothes pull, looking at viewer, indoors, shop, from below"
+            },
+            {
+              "id": 572,
+              "cutId": "1-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "後ろ姿でニットを脱ぎかけ、開いた背中と赤らんだ振り返り。",
+              "elements": "(金髪ロング、青の瞳／半眼・blush／脱ぎかけ・振り返り／同ニット＋スカート・bare back／後ろ姿／レコード店)",
+              "caption": "脱ぎかけニットの背中、振り返れば頬が赤い",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, blush, long hair, blonde hair\n\nBREAK\nlarge breasts, bare back, red color, knit sweater, black color, miniskirt\n\nBREAK\nstanding, looking back, undressing, indoors, shop, from behind"
+            }
+          ]
+        },
+        {
+          "name": "オッタヴィア（26）",
+          "cuts": [
+            {
+              "id": 573,
+              "cutId": "2-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "デニムジャケットの前を開き、白キャミの奥の黒レースブラを得意げに見せるダッチアングルの正面。",
+              "elements": "(黒髪ミディアム・ツートーン、赤の瞳／半眼・smug smile・閉口／ジャケット開け／青デニムジャケット＋白キャミソール＋黒ショートパンツ＋黒レースブラ／正面立ち／レコード店・斜め)",
+              "caption": "開いたジャケットの奥は黒レース、得意げに",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, medium hair, black hair, two-tone hair\n\nBREAK\nmedium breasts, blue color, denim jacket, white color, camisole, black color, shorts, lace bra\n\nBREAK\nstanding, open clothes, looking at viewer, indoors, shop, dutch angle"
+            },
+            {
+              "id": 574,
+              "cutId": "2-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "座って俯瞰で見上げ、開いた前から胸を支える涙目。",
+              "elements": "(黒髪ミディアム・ツートーン、赤の瞳／半眼・teary eyes／胸支え・見上げ／同ジャケット＋キャミ＋ショートパンツ＋黒レースブラ／座り／白背景・上から)",
+              "caption": "見上げたら涙目、開いたジャケットの奥まで",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, teary eyes, medium hair, black hair, two-tone hair\n\nBREAK\nmedium breasts, blue color, denim jacket, white color, camisole, black color, shorts, lace bra\n\nBREAK\nsitting, breast hold, looking at viewer, white background, simple background, from above"
+            },
+            {
+              "id": 575,
+              "cutId": "2-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "横向きに立ち眠たげに、ショートパンツの際から黒レースパンティを引く横顔。",
+              "elements": "(黒髪ミディアム・ツートーン、赤の瞳／半眼・sleepy・横顔／パンティ引き／同ジャケット＋キャミ＋ショートパンツ＋黒レースパンティ／立ち／レコード店・横から)",
+              "caption": "眠たげな横顔、パンツの際を引いて",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, sleepy, profile, medium hair, black hair, two-tone hair\n\nBREAK\nmedium breasts, blue color, denim jacket, white color, camisole, black color, shorts, lace panties\n\nBREAK\nstanding, panty pull, indoors, shop, from side"
+            }
+          ]
+        },
+        {
+          "name": "ハリエット（25）",
+          "cuts": [
+            {
+              "id": 576,
+              "cutId": "3-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "透けシャツと茶スカートで腕で胸を支え、穏やかに誘う正面。透け越しに白レースブラ。",
+              "elements": "(茶髪ボブ・メッシュ、緑の瞳／半眼・gentle smile・閉口／腕で胸支え／白透けシャツ＋茶スカート＋白レースブラ／正面立ち／レコード店)",
+              "caption": "透けシャツの穏やかな誘い、閉店後の静けさ",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, brown hair, streaked hair\n\nBREAK\nmedium breasts, white color, see through shirt, brown color, skirt, lace bra\n\nBREAK\nstanding, arm under breasts, looking at viewer, indoors, shop"
+            },
+            {
+              "id": 577,
+              "cutId": "3-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "ダイナミックアングルの俯瞰で跪き、透けシャツ越しにレースブラを引く小悪な視線。",
+              "elements": "(茶髪ボブ・メッシュ、緑の瞳／半眼・naughty face／ブラ引き／同透けシャツ＋スカート＋白レースブラ／跪き／白背景・斜め・上から)",
+              "caption": "跪いてブラを引く、静かなレコード店の小悪魔",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, bob cut, brown hair, streaked hair\n\nBREAK\nmedium breasts, white color, see through shirt, brown color, skirt, lace bra\n\nBREAK\nkneeling, bra pull, looking at viewer, white background, simple background, dynamic angle, from above"
+            },
+            {
+              "id": 578,
+              "cutId": "3-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "後ろ姿でシャツをずらし、開いた背中と妖しい振り返り。",
+              "elements": "(茶髪ボブ・メッシュ、緑の瞳／半眼・seductive smile・閉口／服ずらし・振り返り／同透けシャツ＋スカート・bare back／後ろ姿／レコード店)",
+              "caption": "ずらしたシャツの背中、振り返れば妖しい笑み",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, seductive smile, closed mouth, bob cut, brown hair, streaked hair\n\nBREAK\nmedium breasts, bare back, white color, see through shirt, brown color, skirt\n\nBREAK\nstanding, looking back, clothes down, indoors, shop, from behind"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "真夜中の裁縫アトリエ（ストック）",
       "date": "2026-12-04",
