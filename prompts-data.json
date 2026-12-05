@@ -1,7 +1,118 @@
 {
-  "total": 425,
+  "total": 434,
   "generated": 224,
   "sets": [
+    {
+      "theme": "霜の朝のガラス工房（ストック）",
+      "date": "2026-12-06",
+      "characters": [
+        {
+          "name": "グレタ（28）",
+          "cuts": [
+            {
+              "id": 579,
+              "cutId": "1-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "工房の熱でシャツの裾を持ち上げ、赤レースブラと霜の朝の静けさを見せる小悪な正面。",
+              "elements": "(金髪ロング、青の瞳／半眼・naughty face／裾持ち上げ／白シャツ＋茶エプロン＋黒スカート＋赤レースブラ／正面立ち／ガラス工房)",
+              "caption": "霜の朝のガラス工房、持ち上げたシャツの奥は赤レース♡",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, long hair, blonde hair\n\nBREAK\nlarge breasts, white color, shirt, brown color, apron, black color, skirt, lace bra\n\nBREAK\nstanding, clothes lift, looking at viewer, indoors, workshop"
+            },
+            {
+              "id": 580,
+              "cutId": "1-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "炉の脇に座って前屈み、汗ばみながらシャツを引いて赤レースブラを覗かせる下からのカット。",
+              "elements": "(金髪ロング、青の瞳／半眼・heavy breathing・sweat／前屈み・服引き／同シャツ＋エプロン＋スカート＋赤レースブラ／座り／ガラス工房・下から)",
+              "caption": "炉の熱で汗ばんだ前屈み、引いたシャツの奥は赤レース",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, heavy breathing, sweat, long hair, blonde hair\n\nBREAK\nlarge breasts, white color, shirt, brown color, apron, black color, skirt, lace bra\n\nBREAK\nsitting, leaning forward, clothes pull, looking at viewer, indoors, workshop, from below"
+            },
+            {
+              "id": 581,
+              "cutId": "1-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "後ろ姿でシャツを脱ぎかけ、開いた背中と赤らんだ振り返り。",
+              "elements": "(金髪ロング、青の瞳／半眼・blush／脱ぎかけ・振り返り／同シャツ＋スカート・bare back／後ろ姿／ガラス工房)",
+              "caption": "脱ぎかけシャツの背中、振り返れば頬が赤い",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, blush, long hair, blonde hair\n\nBREAK\nlarge breasts, bare back, white color, shirt, black color, skirt\n\nBREAK\nstanding, looking back, undressing, indoors, workshop, from behind"
+            }
+          ]
+        },
+        {
+          "name": "イーダ（26）",
+          "cuts": [
+            {
+              "id": 582,
+              "cutId": "2-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "カーディガンの前を開き、青キャミの奥の黒レースブラを得意げに見せるダッチアングルの正面。",
+              "elements": "(黒髪ミディアム・グラデーション、紫の瞳／半眼・smug smile・閉口／カーディガン開け／黒カーディガン＋青キャミソール＋グレーのショートパンツ＋黒レースブラ／正面立ち／ガラス工房・斜め)",
+              "caption": "開いたカーディガンの奥は黒レース、得意げに",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, medium hair, black hair, gradient hair\n\nBREAK\nmedium breasts, black color, cardigan, blue color, camisole, grey shorts, lace bra\n\nBREAK\nstanding, open clothes, looking at viewer, indoors, workshop, dutch angle"
+            },
+            {
+              "id": 583,
+              "cutId": "2-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "座って俯瞰で見上げ、開いた前から胸を支える涙目。",
+              "elements": "(黒髪ミディアム・グラデーション、紫の瞳／半眼・teary eyes／胸支え・見上げ／同カーディガン＋キャミ＋ショートパンツ＋黒レースブラ／座り／白背景・上から)",
+              "caption": "見上げたら涙目、開いたカーディガンの奥まで",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, teary eyes, medium hair, black hair, gradient hair\n\nBREAK\nmedium breasts, black color, cardigan, blue color, camisole, grey shorts, lace bra\n\nBREAK\nsitting, breast hold, looking at viewer, white background, simple background, from above"
+            },
+            {
+              "id": 584,
+              "cutId": "2-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "横向きに立ち眠たげに、ショートパンツの際から黒レースパンティを引く横顔。",
+              "elements": "(黒髪ミディアム・グラデーション、紫の瞳／半眼・sleepy・横顔／パンティ引き／同カーディガン＋キャミ＋ショートパンツ＋黒レースパンティ／立ち／ガラス工房・横から)",
+              "caption": "眠たげな横顔、パンツの際を引いて",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, sleepy, profile, medium hair, black hair, gradient hair\n\nBREAK\nmedium breasts, black color, cardigan, blue color, camisole, grey shorts, lace panties\n\nBREAK\nstanding, panty pull, indoors, workshop, from side"
+            }
+          ]
+        },
+        {
+          "name": "ヘルガ（25）",
+          "cuts": [
+            {
+              "id": 585,
+              "cutId": "3-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "白のノースリーブニットと黒スカートで腕で胸を支え、穏やかに誘う正面。",
+              "elements": "(茶髪ボブ・メッシュ、緑の瞳／半眼・gentle smile・閉口／腕で胸支え／白ノースリーブニット＋黒スカート／正面立ち／ガラス工房)",
+              "caption": "白ニットの穏やかな誘い、霜の朝の工房で",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, brown hair, streaked hair\n\nBREAK\nmedium breasts, white color, sleeveless, knit sweater, black color, skirt\n\nBREAK\nstanding, arm under breasts, looking at viewer, indoors, workshop"
+            },
+            {
+              "id": 586,
+              "cutId": "3-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "ダイナミックアングルの俯瞰で跪き、ニットの奥の白レースブラを引く誘うような笑み。",
+              "elements": "(茶髪ボブ・メッシュ、緑の瞳／半眼・seductive smile・閉口／ブラ引き／同ニット＋スカート＋白レースブラ／跪き／白背景・斜め・上から)",
+              "caption": "跪いてブラを引く、静かな工房の誘い笑み",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, seductive smile, closed mouth, bob cut, brown hair, streaked hair\n\nBREAK\nmedium breasts, white color, sleeveless, knit sweater, black color, skirt, lace bra\n\nBREAK\nkneeling, bra pull, looking at viewer, white background, simple background, from above, dynamic angle"
+            },
+            {
+              "id": 587,
+              "cutId": "3-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "後ろ姿でニットをずらし、開いた背中と恥じらう振り返り。",
+              "elements": "(茶髪ボブ・メッシュ、緑の瞳／半眼・embarrassed／服ずらし・振り返り／同ニット＋スカート・bare back／後ろ姿／ガラス工房)",
+              "caption": "ずらしたニットの背中、振り返れば恥じらい",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, embarrassed, bob cut, brown hair, streaked hair\n\nBREAK\nmedium breasts, bare back, white color, sleeveless, knit sweater, black color, skirt\n\nBREAK\nstanding, looking back, clothes down, indoors, workshop, from behind"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "閉店後の冬のレコード店（ストック）",
       "date": "2026-12-05",
