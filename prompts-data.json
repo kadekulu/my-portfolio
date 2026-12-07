@@ -1,6 +1,6 @@
 {
   "total": 479,
-  "generated": 260,
+  "generated": 269,
   "sets": [
     {
       "theme": "ネオ・サンタモード",
@@ -12,7 +12,7 @@
             {
               "id": 624,
               "cutId": "1-1",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "白背景のエディトリアル正面。光るトリムの赤サンタドレスの胸元を引き、黒レースブラを覗かせる",
               "elements": "金髪ロング／赤瞳／naughty face／赤サンタドレス＋黒レースブラ／clothes pull／正面／白背景",
@@ -22,7 +22,7 @@
             {
               "id": 625,
               "cutId": "1-2",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "黒背景＋逆光、見上げる画角。ドレスの裾を持ち上げレースパンティを覗かせる",
               "elements": "金髪ロング／赤瞳／smug smile（閉口）／赤サンタドレス／clothes lift／下から／黒背景＋逆光",
@@ -32,7 +32,7 @@
             {
               "id": 626,
               "cutId": "1-3",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "後ろ姿。背中の開いたドレスを脱ぎかけ、逆光の中で振り返る",
               "elements": "金髪ロング／赤瞳／blush＋embarrassed／赤サンタドレス／undressing／後ろから／黒背景＋逆光",
@@ -47,7 +47,7 @@
             {
               "id": 627,
               "cutId": "2-1",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "ネオンの夜景を背に、黒のクロップドサンタジャケットを開いて赤レースブラを見せる",
               "elements": "黒髪ミディアム＋メッシュ／青瞳／smile（閉口）／黒クロップドジャケット＋赤レースブラ／open clothes／正面＋dutch angle／ネオンの夜景",
@@ -57,7 +57,7 @@
             {
               "id": 628,
               "cutId": "2-2",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "屋上の縁に座る俯瞰カット。腕で胸を支え、涙目で見上げる",
               "elements": "黒髪ミディアム＋メッシュ／青瞳／teary eyes／黒クロップドジャケット＋赤レースブラ／arm under breasts／上から／ネオンの夜景",
@@ -67,7 +67,7 @@
             {
               "id": 629,
               "cutId": "2-3",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "ジャケットを脱いでハーネス姿の横顔。ブラのストラップを引く",
               "elements": "黒髪ミディアム＋メッシュ／青瞳／heavy breathing／赤レースブラ＋ボディハーネス／strap pull／横から（profile）／ネオンの夜景",
@@ -82,7 +82,7 @@
             {
               "id": 630,
               "cutId": "3-1",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "白サンタドレスの正面。ツリーの前で胸を支え、穏やかに微笑む",
               "elements": "赤髪ミディアム／緑瞳／gentle smile（閉口）／白サンタドレス／breast hold／正面／室内＋クリスマスツリー",
@@ -92,7 +92,7 @@
             {
               "id": 631,
               "cutId": "3-2",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "ツリーの根元に跪く俯瞰＋ダイナミックアングル。ドレスの際からブラを引く",
               "elements": "赤髪ミディアム／緑瞳／embarrassed／白サンタドレス＋レースブラ／bra pull／上から＋dynamic angle／室内＋クリスマスツリー",
@@ -102,7 +102,7 @@
             {
               "id": 632,
               "cutId": "3-3",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "後ろ姿。ドレスを肩から下げ、素肌の背中と振り返り",
               "elements": "赤髪ミディアム／緑瞳／blush／白サンタドレス／clothes down／後ろから／室内＋クリスマスツリー",
