@@ -1,7 +1,340 @@
 {
-  "total": 443,
-  "generated": 233,
+  "total": 470,
+  "generated": 242,
   "sets": [
+    {
+      "theme": "リュクススポーティ・セットアップ",
+      "date": "2026-12-07",
+      "characters": [
+        {
+          "name": "エミリア（26）",
+          "cuts": [
+            {
+              "id": 615,
+              "cutId": "1-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "白背景、銀のクロップドセットアップの正面",
+              "elements": "銀クロップドジャケット、銀ショーツ、キャップ、首掛けヘッドホン、白背景",
+              "caption": "銀の光沢、眩しいでしょ？",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, long hair, blonde hair\n\nBREAK\nlarge breasts, grey jacket, glossy, silver shorts, midriff, white color, baseball cap, headphones around neck\n\nBREAK\nstanding, hand on own hip, looking at viewer, white background, simple background"
+            },
+            {
+              "id": 616,
+              "cutId": "1-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "座って膝を立て、ブラを引く上から",
+              "elements": "銀クロップドジャケット、ブラ引き、黒レースブラ、へそ、上から",
+              "caption": "上から見ると、へそまで見えちゃう",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, teary eyes, long hair, blonde hair\n\nBREAK\nlarge breasts, grey jacket, glossy, silver shorts, navel, black color, lace bra, white color, baseball cap, headphones around neck\n\nBREAK\nsitting, knees up, bra pull, looking at viewer, white background, simple background, from above"
+            },
+            {
+              "id": 617,
+              "cutId": "1-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "後ろ姿、ジャケットを引いて振り返り",
+              "elements": "銀クロップドジャケット、ジャケット引き、後ろ姿",
+              "caption": "後ろのヘッドホン、揺れてる？",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, blush, long hair, blonde hair\n\nBREAK\nlarge breasts, grey jacket, glossy, silver shorts, white color, baseball cap, headphones around neck\n\nBREAK\nstanding, looking back, clothes pull, white background, simple background, from behind"
+            }
+          ]
+        },
+        {
+          "name": "ダリア（25）",
+          "cuts": [
+            {
+              "id": 618,
+              "cutId": "2-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "ジム、クロップドトップを持ち上げる正面＋ダッチアングル",
+              "elements": "銀クロップドトップ、銀スカート、キャップ、首掛けヘッドホン、ジム",
+              "caption": "持ち上げたら、腹見えちゃう",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, bob cut, brown hair\n\nBREAK\nmedium breasts, crop top, glossy, silver skirt, white color, baseball cap, headphones around neck\n\nBREAK\nstanding, clothes lift, looking at viewer, gymnasium, dutch angle"
+            },
+            {
+              "id": 619,
+              "cutId": "2-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "跪いてパンティを引く、下から",
+              "elements": "銀クロップドトップ、パンティ引き、黒パンティ、下から",
+              "caption": "下から見たら、黒が覗く",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, sweat, bob cut, brown hair\n\nBREAK\nmedium breasts, crop top, glossy, silver skirt, white color, baseball cap, headphones around neck\n\nBREAK\nkneeling, panty pull, looking at viewer, gymnasium, from below"
+            },
+            {
+              "id": 620,
+              "cutId": "2-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "横姿、横顔で胸下に手を添える",
+              "elements": "銀クロップドトップ、胸下手添え、横姿",
+              "caption": "横から見た、銀のセットアップ",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, profile, sleepy, bob cut, brown hair\n\nBREAK\nmedium breasts, crop top, glossy, silver skirt, white color, baseball cap, headphones around neck\n\nBREAK\nstanding, arm under breasts, gymnasium, from side"
+            }
+          ]
+        },
+        {
+          "name": "マリサ（24）",
+          "cuts": [
+            {
+              "id": 621,
+              "cutId": "3-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "黒背景・逆光、銀のセットアップの正面",
+              "elements": "銀ジャケット、銀パンツ、キャップ、首掛けヘッドホン、黒背景",
+              "caption": "黒の中の銀、目立つでしょ",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, black hair, streaked hair\n\nBREAK\nlarge breasts, grey jacket, glossy, silver pants, black color, baseball cap, headphones around neck\n\nBREAK\nstanding, contrapposto, looking at viewer, black background, backlighting"
+            },
+            {
+              "id": 622,
+              "cutId": "3-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "座って胸を支え、上から＋ダイナミックアングル",
+              "elements": "銀ジャケット、胸支え、上から",
+              "caption": "上から見ると、銀が光る",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, licking lips, medium hair, black hair, streaked hair\n\nBREAK\nlarge breasts, grey jacket, glossy, silver pants, black color, baseball cap, headphones around neck\n\nBREAK\nsitting, knees up, breast hold, looking up, black background, backlighting, dynamic angle, from above"
+            },
+            {
+              "id": 623,
+              "cutId": "3-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "後ろ姿＋ダイナミックアングル、ジャケットを落として振り返り",
+              "elements": "銀ジャケット、ジャケット落とし、後ろ姿",
+              "caption": "斜め後ろの銀、ほどけかけ",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, embarrassed, medium hair, black hair, streaked hair\n\nBREAK\nlarge breasts, grey jacket, glossy, silver pants, black color, baseball cap, headphones around neck\n\nBREAK\nstanding, looking back, clothes down, black background, backlighting, dynamic angle, from behind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "ユーティリティ・ロマンティック",
+      "date": "2026-12-07",
+      "characters": [
+        {
+          "name": "イヴ（26）",
+          "cuts": [
+            {
+              "id": 606,
+              "cutId": "1-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "街角、ミリタリージャケット×チュールスカートの正面",
+              "elements": "ミリタリージャケット（黒）、チュールスカート（白）、ベルトバッグ、サングラス、街角",
+              "caption": "硬いのと甘いの、どっちが好き？",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, long hair, blonde hair\n\nBREAK\nlarge breasts, black color, military jacket, white color, tulle skirt, belt bag, eyewear on head\n\nBREAK\nstanding, hand on own hip, looking at viewer, street"
+            },
+            {
+              "id": 607,
+              "cutId": "1-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "街角で跪いてチュールをめくり、下から",
+              "elements": "チュールスカート、裾めくり、ピンクパンティの際、下から",
+              "caption": "しゃがんだら、スカートがめくれちゃう",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, heavy breathing, long hair, blonde hair\n\nBREAK\nlarge breasts, black color, military jacket, white color, tulle skirt, pink panties, belt bag\n\nBREAK\nkneeling, clothes lift, looking at viewer, street, from below"
+            },
+            {
+              "id": 608,
+              "cutId": "1-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "横姿、ジャケットを開けて歩く",
+              "elements": "ミリタリージャケット、ジャケット開け、横姿",
+              "caption": "歩くたび、チュールが揺れる",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, profile, gentle smile, closed mouth, long hair, blonde hair\n\nBREAK\nlarge breasts, black color, military jacket, white color, tulle skirt, belt bag\n\nBREAK\nwalking, open clothes, street, from side"
+            }
+          ]
+        },
+        {
+          "name": "ジュリア（25）",
+          "cuts": [
+            {
+              "id": 609,
+              "cutId": "2-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "屋上、ジャケットを引く正面＋ダイナミックアングル",
+              "elements": "ミリタリージャケット（茶）、ピンクシャツ、チュールスカート（白）、屋上",
+              "caption": "屋上の風、ジャケットがはためく",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, medium hair, red hair\n\nBREAK\nmedium breasts, brown color, military jacket, pink shirt, white color, tulle skirt, belt bag\n\nBREAK\nstanding, clothes pull, looking at viewer, rooftop, dynamic angle"
+            },
+            {
+              "id": 610,
+              "cutId": "2-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "屋上に座って見上げ、胸を支える上から",
+              "elements": "ミリタリージャケット、胸支え、見上げ、上から",
+              "caption": "上から見下ろされるの、弱いの…",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, teary eyes, medium hair, red hair\n\nBREAK\nmedium breasts, brown color, military jacket, pink shirt, white color, tulle skirt, belt bag\n\nBREAK\nsitting, breast hold, looking up, rooftop, from above"
+            },
+            {
+              "id": 611,
+              "cutId": "2-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "後ろ姿、ジャケットを落として振り返り",
+              "elements": "ミリタリージャケット、ジャケット落とし、後ろ姿",
+              "caption": "後ろのベルトバッグ、見てた？",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, blush, medium hair, red hair\n\nBREAK\nmedium breasts, brown color, military jacket, pink shirt, white color, tulle skirt, belt bag\n\nBREAK\nstanding, looking back, clothes down, rooftop, from behind"
+            }
+          ]
+        },
+        {
+          "name": "ナディア（24）",
+          "cuts": [
+            {
+              "id": 612,
+              "cutId": "3-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "街中、カモジャケットのボタンを外す正面＋ダッチアングル",
+              "elements": "カモフラージュジャケット、赤レースブラ、チュールスカート（白）、街中",
+              "caption": "ボタン、外しちゃった",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, seductive smile, closed mouth, long hair, black hair, two-tone hair\n\nBREAK\nlarge breasts, camouflage jacket, red color, lace bra, white color, tulle skirt, belt bag\n\nBREAK\nstanding, unbuttoned, looking at viewer, city, dutch angle"
+            },
+            {
+              "id": 613,
+              "cutId": "3-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "跪いてブラを引く、下から＋ダイナミックアングル",
+              "elements": "カモフラージュジャケット、ブラ引き、赤レースブラ、下から",
+              "caption": "下から見たら、赤が覗く",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, sweat, long hair, black hair, two-tone hair\n\nBREAK\nlarge breasts, camouflage jacket, red color, lace bra, white color, tulle skirt, belt bag\n\nBREAK\nkneeling, bra pull, looking at viewer, city, dynamic angle, from below"
+            },
+            {
+              "id": 614,
+              "cutId": "3-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "横姿、横顔で胸下に手を添える",
+              "elements": "カモフラージュジャケット、胸下手添え、横姿",
+              "caption": "横から見た、カモとチュール",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, licking lips, profile, long hair, black hair, two-tone hair\n\nBREAK\nlarge breasts, camouflage jacket, red color, lace bra, white color, tulle skirt, belt bag\n\nBREAK\nstanding, arm under breasts, city, from side"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "バックコンシャス・レイヤードドレス",
+      "date": "2026-12-07",
+      "characters": [
+        {
+          "name": "オリヴィア（26）",
+          "cuts": [
+            {
+              "id": 597,
+              "cutId": "1-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "テラスの夕暮れ、オリーブドレスの正面",
+              "elements": "オリーブドレス（背中編み上げリボン）、チョーカー、テラス・夕暮れ",
+              "caption": "背中の編み上げ、気になる？",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, long hair, blonde hair\n\nBREAK\nlarge breasts, green dress, ribbon, lacing, black choker\n\nBREAK\nstanding, hand on own hip, looking at viewer, garden, evening"
+            },
+            {
+              "id": 598,
+              "cutId": "1-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "テラスの椅子に座って上から、裾を持ち上げて",
+              "elements": "オリーブドレス、裾持ち上げ、黒パンティの際、上から",
+              "caption": "上から見ると、裾がめくれちゃう",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, teary eyes, heavy breathing, long hair, blonde hair\n\nBREAK\nlarge breasts, green dress, ribbon, lacing, black color, panties\n\nBREAK\nsitting, chair, clothes lift, looking up, garden, evening, from above"
+            },
+            {
+              "id": 599,
+              "cutId": "1-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "後ろ姿、編み上げリボンをほどく振り返り",
+              "elements": "オリーブドレス、背中の編み上げリボン、bare back、後ろ姿",
+              "caption": "ほどくところ、見てて",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, blush, long hair, blonde hair\n\nBREAK\nlarge breasts, green dress, ribbon, lacing, bare back\n\nBREAK\nstanding, looking back, untying, garden, evening, from behind"
+            }
+          ]
+        },
+        {
+          "name": "アリシア（25）",
+          "cuts": [
+            {
+              "id": 600,
+              "cutId": "2-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "白背景、ストラップをずらす正面＋ダッチアングル",
+              "elements": "オリーブドレス、ストラップずらし、黒レースブラ、白背景",
+              "caption": "肩紐、ずらしちゃった",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, medium hair, brown hair, streaked hair\n\nBREAK\nmedium breasts, green dress, ribbon, lacing, black color, lace bra\n\nBREAK\nstanding, strap slip, looking at viewer, white background, simple background, dutch angle"
+            },
+            {
+              "id": 601,
+              "cutId": "2-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "跪いてドレスを引き、下から",
+              "elements": "オリーブドレス、ドレス引き、下から",
+              "caption": "きつくて、息が上がる",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, heavy breathing, medium hair, brown hair, streaked hair\n\nBREAK\nmedium breasts, green dress, ribbon, lacing\n\nBREAK\nkneeling, clothes pull, looking at viewer, white background, simple background, from below"
+            },
+            {
+              "id": 602,
+              "cutId": "2-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "横姿、ドレスを落として横顔",
+              "elements": "オリーブドレス、ドレス落とし、横姿",
+              "caption": "横から見た、ほどけたドレス",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, profile, sleepy, medium hair, brown hair, streaked hair\n\nBREAK\nmedium breasts, green dress, ribbon, lacing\n\nBREAK\nstanding, clothes down, white background, simple background, from side"
+            }
+          ]
+        },
+        {
+          "name": "レイラ（24）",
+          "cuts": [
+            {
+              "id": 603,
+              "cutId": "3-1",
+              "status": "未生成",
+              "note": "",
+              "summary": "庭の夕暮れ、胸下に手を添える正面",
+              "elements": "オリーブドレス、胸下手添え、庭・夕暮れ",
+              "caption": "夕暮れの庭で、待ってたよ",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, black hair\n\nBREAK\nlarge breasts, green dress, ribbon, lacing\n\nBREAK\nstanding, arm under breasts, looking at viewer, garden, dusk"
+            },
+            {
+              "id": 604,
+              "cutId": "3-2",
+              "status": "未生成",
+              "note": "",
+              "summary": "庭に座って胸を支え、上から＋ダイナミックアングル",
+              "elements": "オリーブドレス、胸支え、上から",
+              "caption": "上からだと、編み上げが際立つ",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, sweat, bob cut, black hair\n\nBREAK\nlarge breasts, green dress, ribbon, lacing\n\nBREAK\nsitting, breast hold, looking at viewer, garden, dusk, dynamic angle, from above"
+            },
+            {
+              "id": 605,
+              "cutId": "3-3",
+              "status": "未生成",
+              "note": "",
+              "summary": "後ろ姿＋ダイナミックアングル、脱ぎかけの振り返り",
+              "elements": "オリーブドレス、bare back、脱ぎかけ、後ろ姿",
+              "caption": "斜め後ろの編み上げ、ほどけかけ",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, embarrassed, bob cut, black hair\n\nBREAK\nlarge breasts, green dress, ribbon, lacing, bare back\n\nBREAK\nstanding, looking back, undressing, garden, dusk, dynamic angle, from behind"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "雪明かりの写真館、閉館後（ストック）",
       "date": "2026-12-07",
@@ -123,7 +456,7 @@
             {
               "id": 579,
               "cutId": "1-1",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "工房の熱でシャツの裾を持ち上げ、赤レースブラと霜の朝の静けさを見せる小悪な正面。",
               "elements": "(金髪ロング、青の瞳／半眼・naughty face／裾持ち上げ／白シャツ＋茶エプロン＋黒スカート＋赤レースブラ／正面立ち／ガラス工房)",
@@ -133,7 +466,7 @@
             {
               "id": 580,
               "cutId": "1-2",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "炉の脇に座って前屈み、汗ばみながらシャツを引いて赤レースブラを覗かせる下からのカット。",
               "elements": "(金髪ロング、青の瞳／半眼・heavy breathing・sweat／前屈み・服引き／同シャツ＋エプロン＋スカート＋赤レースブラ／座り／ガラス工房・下から)",
@@ -143,7 +476,7 @@
             {
               "id": 581,
               "cutId": "1-3",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "後ろ姿でシャツを脱ぎかけ、開いた背中と赤らんだ振り返り。",
               "elements": "(金髪ロング、青の瞳／半眼・blush／脱ぎかけ・振り返り／同シャツ＋スカート・bare back／後ろ姿／ガラス工房)",
@@ -158,7 +491,7 @@
             {
               "id": 582,
               "cutId": "2-1",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "カーディガンの前を開き、青キャミの奥の黒レースブラを得意げに見せるダッチアングルの正面。",
               "elements": "(黒髪ミディアム・グラデーション、紫の瞳／半眼・smug smile・閉口／カーディガン開け／黒カーディガン＋青キャミソール＋グレーのショートパンツ＋黒レースブラ／正面立ち／ガラス工房・斜め)",
@@ -168,7 +501,7 @@
             {
               "id": 583,
               "cutId": "2-2",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "座って俯瞰で見上げ、開いた前から胸を支える涙目。",
               "elements": "(黒髪ミディアム・グラデーション、紫の瞳／半眼・teary eyes／胸支え・見上げ／同カーディガン＋キャミ＋ショートパンツ＋黒レースブラ／座り／白背景・上から)",
@@ -178,7 +511,7 @@
             {
               "id": 584,
               "cutId": "2-3",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "横向きに立ち眠たげに、ショートパンツの際から黒レースパンティを引く横顔。",
               "elements": "(黒髪ミディアム・グラデーション、紫の瞳／半眼・sleepy・横顔／パンティ引き／同カーディガン＋キャミ＋ショートパンツ＋黒レースパンティ／立ち／ガラス工房・横から)",
@@ -193,7 +526,7 @@
             {
               "id": 585,
               "cutId": "3-1",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "白のノースリーブニットと黒スカートで腕で胸を支え、穏やかに誘う正面。",
               "elements": "(茶髪ボブ・メッシュ、緑の瞳／半眼・gentle smile・閉口／腕で胸支え／白ノースリーブニット＋黒スカート／正面立ち／ガラス工房)",
@@ -203,7 +536,7 @@
             {
               "id": 586,
               "cutId": "3-2",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "ダイナミックアングルの俯瞰で跪き、ニットの奥の白レースブラを引く誘うような笑み。",
               "elements": "(茶髪ボブ・メッシュ、緑の瞳／半眼・seductive smile・閉口／ブラ引き／同ニット＋スカート＋白レースブラ／跪き／白背景・斜め・上から)",
@@ -213,7 +546,7 @@
             {
               "id": 587,
               "cutId": "3-3",
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "後ろ姿でニットをずらし、開いた背中と恥じらう振り返り。",
               "elements": "(茶髪ボブ・メッシュ、緑の瞳／半眼・embarrassed／服ずらし・振り返り／同ニット＋スカート・bare back／後ろ姿／ガラス工房)",
