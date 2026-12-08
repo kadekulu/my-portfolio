@@ -1,6 +1,6 @@
 {
   "total": 497,
-  "generated": 395,
+  "generated": 398,
   "sets": [
     {
       "theme": "明け方の最上階ホテル、チェックアウト前（ストック）",
@@ -4689,7 +4689,7 @@
               "id": 136,
               "note": "",
               "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration,from front),1girl, solo, lovely labrynth of the silver castle, (peach skin:0.5), light makeup, pretty face, clear eyes, red eyes, iris, pupil, eyelashes, bags under eyes, half-closed eyes, smug smile, closed mouth, blush, silver hair, long hair, straight hair, demon horns, pointy ears, BREAK large breasts, bare shoulders, white frilled dress, leotard-style bodice, black ribbon tie, white wrist cuffs, red gem brooch, black trim layered skirt, BREAK standing, holding a card between her fingers, looking at viewer, indoors, silver castle hall, chandelier",
-              "status": "未生成",
+              "status": "生成済み",
               "summary": "大広間で罠カードを指に挟む城主、白ドレス再現の正面"
             },
             {
@@ -4699,7 +4699,7 @@
               "id": 137,
               "note": "",
               "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration,from behind),1girl, solo, lovely labrynth of the silver castle, looking back over her shoulder, (peach skin:0.5), light makeup, pretty face, clear eyes, red eyes, iris, pupil, eyelashes, bags under eyes, half-closed eyes, parted lips, blush, silver hair, long hair, straight hair, demon horns, pointy ears, BREAK large breasts, bare back, white frilled dress, leotard-style bodice, black ribbon tie, white wrist cuffs, red gem brooch, black trim layered skirt, BREAK walking, looking back, indoors, castle corridor",
-              "status": "未生成",
+              "status": "生成済み",
               "summary": "廊下を歩く後ろ姿、白ドレスの背中と振り返る視線"
             },
             {
@@ -4709,7 +4709,7 @@
               "id": 138,
               "note": "",
               "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration,from above),1girl, solo, lovely labrynth of the silver castle, (peach skin:0.5), light makeup, pretty face, clear eyes, red eyes, iris, pupil, eyelashes, bags under eyes, half-closed eyes, smug smile, closed mouth, blush, silver hair, long hair, straight hair, demon horns, pointy ears, BREAK large breasts, bare shoulders, white frilled dress, leotard-style bodice, black ribbon tie, white wrist cuffs, red gem brooch, black trim layered skirt, BREAK sitting on a throne, legs crossed, looking up, indoors, throne room",
-              "status": "未生成",
+              "status": "生成済み",
               "summary": "玉座に脚を組む上からの構図、白ドレスの姫の謁見"
             }
           ],
