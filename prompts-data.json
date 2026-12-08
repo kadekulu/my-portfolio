@@ -1,6 +1,6 @@
 {
   "total": 497,
-  "generated": 392,
+  "generated": 395,
   "sets": [
     {
       "theme": "明け方の最上階ホテル、チェックアウト前（ストック）",
@@ -4647,7 +4647,7 @@
               "id": 139,
               "note": "",
               "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration,from front),1girl, solo, elesh norn, porcelain doll, porcelain white skin, smooth ceramic texture, cracked porcelain skin, red kintsugi seams on face and body, light makeup, pretty face, clear eyes, red eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, white hair, long hair, straight hair, elaborate white headdress, BREAK large breasts, white porcelain bra, red trim, white porcelain panties, red sash, red gem on her chest, white gloves, BREAK standing, one hand raised in blessing, indoors, white porcelain cathedral",
-              "status": "未生成",
+              "status": "生成済み",
               "summary": "白磁の大聖堂で祝福の手を掲げる大司教、静謐な半目の正面"
             },
             {
@@ -4657,7 +4657,7 @@
               "id": 140,
               "note": "",
               "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration,from behind),1girl, solo, elesh norn, looking back over her shoulder, porcelain doll, porcelain white skin, smooth ceramic texture, cracked porcelain skin, red kintsugi seams on face and body, light makeup, pretty face, clear eyes, red eyes, iris, pupil, eyelashes, half-closed eyes, parted lips, white hair, long hair, straight hair, elaborate white headdress, BREAK large breasts, bare back, white porcelain bra, red trim, white porcelain panties, red sash, red gem on her chest, BREAK walking, looking back, indoors, white porcelain corridor",
-              "status": "未生成",
+              "status": "生成済み",
               "summary": "振り返る大司教、冠のシルエットと白磁の背中のヒビ"
             },
             {
@@ -4667,7 +4667,7 @@
               "id": 141,
               "note": "",
               "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration,from above),1girl, solo, elesh norn, porcelain doll, porcelain white skin, smooth ceramic texture, cracked porcelain skin, red kintsugi seams on face and body, light makeup, pretty face, clear eyes, red eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, white hair, long hair, straight hair, elaborate white headdress, BREAK large breasts, white porcelain bra, red trim, white porcelain panties, red sash, red gem on her chest, white gloves, BREAK sitting on a porcelain throne, legs crossed, looking up, indoors, white porcelain throne room",
-              "status": "未生成",
+              "status": "生成済み",
               "summary": "白磁の玉座に座る上からの構図、見上げる大司教の余裕"
             }
           ],
