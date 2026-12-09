@@ -1,7 +1,121 @@
 {
- "total": 515,
+ "total": 524,
  "generated": 492,
  "sets": [
+  {
+   "theme": "雪の空港ラウンジ、深夜の欠航待ち（ストック）",
+   "date": "2026-12-10",
+   "characters": [
+    {
+     "name": "イレーナ（29）",
+     "label": "29歳／金髪ロングウェーブ×白レースとガーター",
+     "cuts": [
+      {
+       "cutId": "1-1",
+       "id": 669,
+       "status": "未生成",
+       "note": "",
+       "summary": "ソファで抱き枕を抱える正面。白レースとガーター、窓の外は雪。",
+       "elements": "金髪ロングウェーブ／穏やかな笑み、閉口／抱き枕を抱える／白レースブラ＆パンティ、ガーターベルト、白ストッキング／ソファに座る／正面／室内、窓、夜、雪",
+       "caption": "欠航の夜、抱き枕と白レースで朝まで待つ。 #AIイラスト #ランジェリー",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, gentle smile, closed mouth, long hair, wavy hair, blonde hair\n\nBREAK\nlarge breasts, white color, lace bra, lace panties, garter belt, white thighhighs\n\nBREAK\nsitting, pillow hug, looking at viewer, indoors, couch, window, night, snow"
+      },
+      {
+       "cutId": "1-2",
+       "id": 670,
+       "status": "未生成",
+       "note": "",
+       "summary": "うつ伏せで本を読む俯瞰。足裏を上げ、肩紐がずれる。",
+       "elements": "金髪ロングウェーブ／眠そうな半目／うつ伏せで本を読む、肩紐ずらし／白レースブラ＆パンティ、ガーター、白ストッキング／うつ伏せ、脚上げ／上から／室内、ソファ、夜",
+       "caption": "うつ伏せで本を読む夜、ずれた肩紐と白レース。 #AIイラスト #うつ伏せ",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, sleepy, long hair, wavy hair, blonde hair\n\nBREAK\nlarge breasts, white color, lace bra, lace panties, garter belt, white thighhighs\n\nBREAK\non stomach, reading, book, feet up, strap slip, indoors, couch, night, from above"
+      },
+      {
+       "cutId": "1-3",
+       "id": 671,
+       "status": "未生成",
+       "note": "",
+       "summary": "ソファに座り体をひねって振り返る背面。素肌の背中とガーター。",
+       "elements": "金髪ロングウェーブ、背中に流れる髪／肩越しの視線、頬の火照りは汗で表現／座って振り返る／白レースパンティ、ガーター、白ストッキング、裸の背中／座りひねり振り返り／後ろから／室内、窓、夜",
+       "caption": "振り返る背中、白いガーターと夜の窓。 #AIイラスト #振り返り",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, sweat, looking at viewer, long hair, wavy hair, blonde hair\n\nBREAK\nlarge breasts, bare back, white color, lace panties, garter belt, white thighhighs\n\nBREAK\nsitting, looking back, indoors, couch, window, night, from behind"
+      }
+     ]
+    },
+    {
+     "name": "マルガレーテ（26）",
+     "label": "26歳／黒髪ボブ×黒サテンとシースルーベビードール",
+     "cuts": [
+      {
+       "cutId": "2-1",
+       "id": 672,
+       "status": "未生成",
+       "note": "",
+       "summary": "絨毯に跪き腕で胸を支える正面。黒サテンに透けるベビードール。",
+       "elements": "黒髪ボブ／小悪魔な表情／腕で胸を支える／黒サテンブラ＆パンティ、シースルーのベビードール／跪く／正面／室内、絨毯、夜",
+       "caption": "跪く黒サテン、透けるベビードールの夜。 #AIイラスト #ベビードール",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, naughty face, bob cut, black hair\n\nBREAK\nmedium breasts, black color, satin bra, satin panties, see through, babydoll\n\nBREAK\nkneeling, arm under breasts, looking at viewer, indoors, carpet, night"
+      },
+      {
+       "cutId": "2-2",
+       "id": 673,
+       "status": "未生成",
+       "note": "",
+       "summary": "立ち上がり肩紐を引く姿を見上げる。重い呼吸と汗。",
+       "elements": "黒髪ボブ／半目、重い呼吸、汗／肩紐を引く／黒サテンブラ＆パンティ、シースルーのベビードール／立つ、見下ろす／下から／室内、窓、夜、雪",
+       "caption": "見上げる黒いベビードール、引かれた肩紐。 #AIイラスト #ローアングル",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, heavy breathing, sweat, bob cut, black hair\n\nBREAK\nmedium breasts, black color, satin bra, satin panties, see through, babydoll\n\nBREAK\nstanding, strap pull, looking down, indoors, window, night, snow, from below"
+      },
+      {
+       "cutId": "2-3",
+       "id": 674,
+       "status": "未生成",
+       "note": "",
+       "summary": "窓辺のベンチに横座りし膝を抱える横顔。涙目で欠航の夜が明けるのを待つ。",
+       "elements": "黒髪ボブ／涙目、横顔／膝を抱え頭を休める／黒サテンブラ＆パンティ、シースルーのベビードール／ベンチに横座り／横から、プロフィール／室内、窓、夜",
+       "caption": "窓辺の横顔、膝を抱えて夜明けを待つ。 #AIイラスト #横顔",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, teary eyes, bob cut, black hair\n\nBREAK\nmedium breasts, black color, satin bra, satin panties, see through, babydoll\n\nBREAK\nsitting, knees up, head rest, indoors, bench, window, night, profile, from side"
+      }
+     ]
+    },
+    {
+     "name": "テオドラ（27）",
+     "label": "27歳／茶髪ロング・メッシュ×赤レースボディスーツ",
+     "cuts": [
+      {
+       "cutId": "3-1",
+       "id": 675,
+       "status": "未生成",
+       "note": "",
+       "summary": "床に座り膝を抱えて顎をのせる正面。赤レースボディスーツの甘えポーズ。",
+       "elements": "茶髪ロング、メッシュ／得意げな笑み、閉口／床座りで膝を抱え顎をのせる／赤レースボディスーツ、ガーター、黒ストッキング／床座り／正面／室内、絨毯、夜",
+       "caption": "膝を抱える赤いボディスーツ、得意げな笑み。 #AIイラスト #ボディスーツ",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, smug smile, closed mouth, long hair, brown hair, streaked hair\n\nBREAK\nlarge breasts, red color, lace bodysuit, garter belt, black thighhighs\n\nBREAK\nsitting, knees up, head rest, looking at viewer, indoors, carpet, floor, night"
+      },
+      {
+       "cutId": "3-2",
+       "id": 676,
+       "status": "未生成",
+       "note": "",
+       "summary": "絨毯に仰向けで膝を立てる俯瞰。誘うような笑み、閉口。",
+       "elements": "茶髪ロング、メッシュ／誘うような笑み、閉口、伏し目／仰向けで膝を立てる、服を引く／赤レースボディスーツ、ガーター、黒ストッキング／仰向け／上から、ダッチアングル／室内、絨毯、夜",
+       "caption": "仰向けの赤レース、膝を立てて見上げる。 #AIイラスト #俯瞰",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, seductive smile, closed mouth, downcast eyes, long hair, brown hair, streaked hair\n\nBREAK\nlarge breasts, red color, lace bodysuit, garter belt, black thighhighs\n\nBREAK\nlying, knees up, clothes pull, indoors, carpet, night, from above, dutch angle"
+      },
+      {
+       "cutId": "3-3",
+       "id": 677,
+       "status": "未生成",
+       "note": "",
+       "summary": "跪いて振り返る背面。恥じらいと裸の背中、赤いガーター。",
+       "elements": "茶髪ロング、メッシュ、背中に流れる髪／恥じらい、肩越しの視線／跪いて振り返る、脱ぎかけ／赤レースボディスーツ、ガーター、黒ストッキング、裸の背中／跪き振り返り／後ろから／室内、窓、夜",
+       "caption": "跪いて振り返る背中、赤いガーターの恥じらい。 #AIイラスト #背面",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, embarrassed, looking at viewer, long hair, brown hair, streaked hair\n\nBREAK\nlarge breasts, bare back, red color, lace bodysuit, garter belt, black thighhighs\n\nBREAK\nkneeling, looking back, undressing, indoors, window, night, from behind"
+      }
+     ]
+    }
+   ]
+  },
   {
    "theme": "バックでセックス",
    "date": "2026-12-10",
