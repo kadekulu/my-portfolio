@@ -3,118 +3,118 @@
   "generated": 542,
   "sets": [
     {
+      "theme": "雪夜のジャズクラブ、最後の一曲のあと（ストック）",
+      "date": "2026-12-12",
       "characters": [
         {
+          "name": "コレット（28）",
+          "label": "28歳／金髪ロングウェーブ×赤レース、ボーカリスト",
           "cuts": [
             {
               "cutId": "1-1",
               "id": 696,
               "status": "未生成",
               "note": "",
-              "summary": "マイクを手に椅子へ腰かける正面。最後の一曲の前の静かな笑み。",
-              "elements": "金髪ロングウェーブ、イヤリング／半目、閉口の穏やかな笑み／マイクを持つ／赤のロングドレス、ショール、ハイヒール／脚を組んで座る／正面／白背景",
-              "caption": "雪夜のジャズクラブ、最後の一曲の前に。 #AIイラスト #ジャズ",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\nred color, long dress, shawl, high heels\n\nBREAK\nsitting, crossed legs, holding microphone, chair, looking at viewer, white background, simple background"
+              "summary": "椅子に脚を組んで座り、マイクを胸元へ寄せる正面。赤レースとガーター。",
+              "elements": "金髪ロングウェーブ、緑の瞳／半眼、自信げな閉口の笑み／マイクを持つ、腕で胸を支える／赤レースブラ＆パンティ、ガーター、黒ストッキング／脚を組んで座る／正面／白背景",
+              "caption": "最後の一曲は、赤レースのまま。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\nlarge breasts, red color, lace bra, lace panties, garter belt, black thighhighs, high heels\n\nBREAK\nsitting, crossed legs, chair, holding microphone, arm under breasts, looking at viewer, white background, simple background"
             },
             {
               "cutId": "1-2",
               "id": 697,
               "status": "未生成",
               "note": "",
-              "summary": "楽譜を掲げて曲目を選ぶ姿を見上げる。",
-              "elements": "金髪ロングウェーブ／自信げな閉口の笑み／楽譜を持つ、腕を上げる／赤のロングドレス、ショール／立つ／下から／指定なし",
-              "caption": "曲目を選ぶボーカリスト、見上げる赤いドレス。 #AIイラスト #ローアングル",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\nred color, long dress, shawl, high heels\n\nBREAK\nstanding, arm up, holding paper, looking at viewer, from below"
+              "summary": "マイクを手に肩紐を引き、見上げる構図。",
+              "elements": "金髪ロングウェーブ、緑の瞳／半眼、小悪魔な表情、閉口／マイクを持つ、肩紐を引く／赤レースブラ＆パンティ、ガーター、黒ストッキング／立つ／下から／指定なし",
+              "caption": "見上げるほど、歌声より近くなる。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\nlarge breasts, red color, lace bra, lace panties, garter belt, black thighhighs, high heels\n\nBREAK\nstanding, holding microphone, strap pull, looking at viewer, from below"
             },
             {
               "cutId": "1-3",
               "id": 698,
               "status": "未生成",
               "note": "",
-              "summary": "頬杖で余韻に浸る横顔。マイクは膝の上。",
-              "elements": "金髪ロングウェーブ／眠そうな横顔／頬杖、マイクを持つ／赤のロングドレス、ショール／椅子に座る／横から、プロフィール／白背景",
-              "caption": "演奏の余韻、頬杖の横顔。 #AIイラスト #横顔",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, sleepy, long hair, wavy hair, blonde hair, earrings\n\nBREAK\nred color, long dress, shawl, high heels\n\nBREAK\nsitting, head rest, holding microphone, chair, white background, simple background, from side, profile"
+              "summary": "頬杖で余韻に浸る横顔。肩紐が落ちている。",
+              "elements": "金髪ロングウェーブ、緑の瞳／眠そうな横顔、閉口／頬杖、肩紐ずらし／赤レースブラ＆パンティ、ガーター、黒ストッキング／椅子に座る／横から、プロフィール／白背景",
+              "caption": "歌い終えたあとの、少し眠い横顔。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, profile, half-closed eyes, sleepy, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\nlarge breasts, red color, lace bra, lace panties, garter belt, black thighhighs, high heels\n\nBREAK\nsitting, chair, head rest, strap slip, white background, simple background, from side"
             }
-          ],
-          "label": "28歳／金髪ロングウェーブ×赤のロングドレス、ボーカリスト",
-          "name": "コレット（28）"
+          ]
         },
         {
+          "name": "マティルド（26）",
+          "label": "26歳／黒髪ボブ×紫レースボディスーツ、ピアニスト",
           "cuts": [
             {
               "cutId": "2-1",
               "id": 699,
               "status": "未生成",
               "note": "",
-              "summary": "ピアノ椅子に座りカップで休む正面。",
-              "elements": "黒髪ボブ、眼鏡／穏やかな閉口の笑み／カップを持つ／黒のジャケット、白シャツ、黒のパンツ、ローファー／座る／正面／指定なし",
-              "caption": "休憩中のピアニスト、黒いスーツとカップ。 #AIイラスト #ピアノ",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, gentle smile, closed mouth, bob cut, black hair, glasses\n\nBREAK\nblack color, jacket, white shirt, pants, loafers\n\nBREAK\nsitting, holding cup, grand piano, looking at viewer"
+              "summary": "グランドピアノのそばでカップを手に、胸元を引く正面。",
+              "elements": "黒髪ボブ、茶色の瞳、眼鏡／半眼、穏やかな閉口の笑み／カップを持つ、服を引く／紫レースボディスーツ、黒ストッキング／座る／正面、ダッチアングル／指定なし",
+              "caption": "休憩中も、紫レースは脱がない。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, black hair, glasses\n\nBREAK\npurple color, lace bodysuit, black thighhighs, high heels\n\nBREAK\nsitting, grand piano, holding cup, clothes pull, looking at viewer, dutch angle"
             },
             {
               "cutId": "2-2",
               "id": 700,
               "status": "未生成",
               "note": "",
-              "summary": "鍵盤へ手を置く姿を上から。鍵盤と指先が主役。",
-              "elements": "黒髪ボブ、眼鏡／集中した半目／ピアノを弾く／黒のジャケット、白シャツ、黒のパンツ／座る／上から／白背景",
-              "caption": "鍵盤を見下ろす俯瞰。 #AIイラスト #俯瞰",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, bob cut, black hair, glasses\n\nBREAK\nblack color, jacket, white shirt, pants, loafers\n\nBREAK\nsitting, playing piano, grand piano, white background, simple background, from above, dutch angle"
+              "summary": "鍵盤へ手を置く姿を上から。紫レースの背中と脚が画面を占める。",
+              "elements": "黒髪ボブ、茶色の瞳、眼鏡／半眼、重い呼吸、閉口／ピアノを弾く／紫レースボディスーツ、黒ストッキング／座る／上から／白背景",
+              "caption": "鍵盤とレース、どちらも熱い。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, half-closed eyes, heavy breathing, closed mouth, bob cut, black hair, glasses\n\nBREAK\npurple color, lace bodysuit, black thighhighs, high heels\n\nBREAK\nsitting, grand piano, playing piano, looking at viewer, white background, simple background, from above"
             },
             {
               "cutId": "2-3",
               "id": 701,
               "status": "未生成",
               "note": "",
-              "summary": "ピアノ椅子から肩越しに振り返る背面。",
-              "elements": "黒髪ボブ、眼鏡／肩越しの視線／振り返る／黒のジャケット、黒のパンツ／座って振り返り／後ろから／白背景",
-              "caption": "振り返るピアニスト、閉店後の静けさ。 #AIイラスト #振り返り",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, half-closed eyes, closed mouth, bob cut, black hair, glasses\n\nBREAK\nblack color, jacket, pants, loafers\n\nBREAK\nsitting, looking back, grand piano, white background, simple background, from behind"
+              "summary": "ピアノ椅子から振り返り、ボディスーツを下ろしかける背面。",
+              "elements": "黒髪ボブ、茶色の瞳、眼鏡／肩越しの視線、小悪魔な表情、閉口／服を下ろす／紫レースボディスーツ、裸の背中、黒ストッキング／座る／後ろから／白背景",
+              "caption": "最後の和音のあとで、振り返る。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, bob cut, black hair, glasses\n\nBREAK\nbare back, purple color, lace bodysuit, black thighhighs, high heels\n\nBREAK\nsitting, grand piano, clothes down, looking back, white background, simple background, from behind"
             }
-          ],
-          "label": "26歳／黒髪ボブ×黒のスーツ、ピアニスト",
-          "name": "マティルド（26）"
+          ]
         },
         {
+          "name": "ジョゼフィーヌ（27）",
+          "label": "27歳／茶髪ミディアム×青いシュミーズ、サクソフォニスト",
           "cuts": [
             {
               "cutId": "3-1",
               "id": 702,
               "status": "未生成",
               "note": "",
-              "summary": "サックスを抱えて座る正面。",
-              "elements": "茶髪ミディアム、ヘアバンド／半目、閉口の笑み／サックスを持つ／青のロングドレス、カーディガン、ハイヒール／座る／正面／白背景",
-              "caption": "サックスを抱える青いドレス。 #AIイラスト #サックス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, smile, closed mouth, medium hair, brown hair, hairband\n\nBREAK\nblue color, long dress, cardigan, high heels\n\nBREAK\nsitting, holding saxophone, looking at viewer, white background, simple background"
+              "summary": "サックスを抱えて跪き、シュミーズの胸元を引く正面。",
+              "elements": "茶髪ミディアム、青い瞳／半眼、閉口の笑み／サックスを持つ、服を引く／青いシュミーズ、レースパンティ／跪く／正面／白背景",
+              "caption": "青いシュミーズと、眠れないサックス。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, smile, closed mouth, medium hair, brown hair, hairband\n\nBREAK\nsmall breasts, blue color, chemise, lace panties\n\nBREAK\nkneeling, saxophone, clothes pull, looking at viewer, white background, simple background"
             },
             {
               "cutId": "3-2",
               "id": 703,
               "status": "未生成",
               "note": "",
-              "summary": "クッションを抱えてくつろぐ姿を上から。",
-              "elements": "茶髪ミディアム、ヘアバンド／眠そうな半目／クッションを抱える／青のロングドレス、カーディガン／横向きに寝る／上から／指定なし",
-              "caption": "演奏後、クッションでひと休み。 #AIイラスト #俯瞰",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, sleepy, closed mouth, medium hair, brown hair, hairband\n\nBREAK\nblue color, long dress, cardigan\n\nBREAK\non side, pillow hug, cushion, looking at viewer, from above"
+              "summary": "クッションを抱えて横たわり、脱ぎかけで見上げる俯瞰。",
+              "elements": "茶髪ミディアム、青い瞳／半眼、汗、閉口／クッションを抱える、脱ぎかけ／青いシュミーズ、レースパンティ／横向き寝／上から、ダッチアングル／指定なし",
+              "caption": "演奏の熱が、まだ肌に残ってる。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, sweat, closed mouth, medium hair, brown hair, hairband\n\nBREAK\nsmall breasts, blue color, chemise, lace panties\n\nBREAK\non side, cushion, hugging object, undressing, looking at viewer, from above, dutch angle"
             },
             {
               "cutId": "3-3",
               "id": 704,
               "status": "未生成",
               "note": "",
-              "summary": "楽譜を読みながら歩く横姿。サックスは手に。",
-              "elements": "茶髪ミディアム、ヘアバンド／集中した横顔／楽譜とサックスを持つ／青のロングドレス、カーディガン、ハイヒール／歩く／横から、プロフィール／白背景",
-              "caption": "楽譜を読みながら歩く横姿。 #AIイラスト #横顔",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, medium hair, brown hair, hairband\n\nBREAK\nblue color, long dress, cardigan, high heels\n\nBREAK\nwalking, holding paper, holding saxophone, white background, simple background, from side, profile"
+              "summary": "サックスを手に去りかけ、パンティの際を引いて振り返る背面。",
+              "elements": "茶髪ミディアム、青い瞳／肩越しの視線、穏やかな閉口の笑み／サックスを持つ、パンティの際を引く／青いシュミーズ、レースパンティ、裸の背中／立つ／後ろから／白背景",
+              "caption": "帰る前に、もう一度だけ振り返る。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, brown hair, hairband\n\nBREAK\nsmall breasts, bare back, blue color, chemise, lace panties\n\nBREAK\nstanding, saxophone, panty pull, looking back, white background, simple background, from behind"
             }
-          ],
-          "label": "27歳／茶髪ミディアム×青のドレス、サクソフォニスト",
-          "name": "ジョゼフィーヌ（27）"
+          ]
         }
-      ],
-      "date": "2026-12-12",
-      "theme": "雪夜のジャズクラブ、最後の一曲（ストック）"
+      ]
     },
     {
       "characters": [
