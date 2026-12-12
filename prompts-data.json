@@ -1,7 +1,121 @@
 {
-  "total": 551,
+  "total": 560,
   "generated": 542,
   "sets": [
+    {
+      "theme": "真夜中の蝶、レースとメッシュのランジェリー",
+      "date": "2026-12-12",
+      "characters": [
+        {
+          "name": "アズーラ（28）",
+          "label": "28歳／金髪ロングウェーブ×青い蝶レースボディスーツ",
+          "cuts": [
+            {
+              "cutId": "1-1",
+              "id": 705,
+              "status": "未生成",
+              "note": "",
+              "summary": "黒背景の逆光で、蝶モチーフと腹部のカットアウトを見せる正面。",
+              "elements": "金髪ロングウェーブ、青い瞳／半眼、自信げな閉口の笑み／服を引く／青いシースルーレースボディスーツ、ホルター、蝶モチーフ、オーバースカート／立つ／正面／黒背景、逆光",
+              "caption": "真夜中の蝶は、捕まらない。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, blonde hair, butterfly hair ornament\n\nBREAK\nlarge breasts, blue color, see through, lace bodysuit, clothing cutout, halterneck, butterfly motif, overskirt, pendant\n\nBREAK\nstanding, clothes pull, looking at viewer, black background, backlighting"
+            },
+            {
+              "cutId": "1-2",
+              "id": 706,
+              "status": "未生成",
+              "note": "",
+              "summary": "脚を組んで座り、ホルターの紐を引く姿を見上げる。",
+              "elements": "金髪ロングウェーブ、青い瞳／半眼、小悪魔な表情、閉口／紐を引く／青いレースボディスーツ、蝶モチーフ、オーバースカート／脚を組んで座る／下から／黒背景、逆光",
+              "caption": "見上げるほど、蝶は近くなる。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, long hair, wavy hair, blonde hair, butterfly hair ornament\n\nBREAK\nlarge breasts, blue color, lace bodysuit, clothing cutout, butterfly motif, overskirt\n\nBREAK\nsitting, crossed legs, strap pull, looking at viewer, black background, backlighting, from below"
+            },
+            {
+              "cutId": "1-3",
+              "id": 707,
+              "status": "未生成",
+              "note": "",
+              "summary": "跪いてボディスーツを下ろしかけ、透ける裾越しに振り返る背面。",
+              "elements": "金髪ロングウェーブ、青い瞳／肩越しの視線、穏やかな閉口の笑み／服を下ろす／青いレースボディスーツ、裸の背中、オーバースカート／跪く／後ろから／黒背景、逆光",
+              "caption": "飛び立つ前に、少しだけ振り返る。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair, butterfly hair ornament\n\nBREAK\nlarge breasts, bare back, blue color, lace bodysuit, butterfly motif, overskirt\n\nBREAK\nkneeling, clothes down, looking back, black background, backlighting, from behind"
+            }
+          ]
+        },
+        {
+          "name": "ヴィオレッタ（26）",
+          "label": "26歳／黒髪ミディアム×紫メッシュとパール",
+          "cuts": [
+            {
+              "cutId": "2-1",
+              "id": 708,
+              "status": "未生成",
+              "note": "",
+              "summary": "月明かりの庭で跪き、交差ストラップとパールを見せる正面。",
+              "elements": "黒髪ミディアム、紫の瞳／半眼、穏やかな閉口の笑み／腕で胸を支える／紫メッシュボディスーツ、交差ストラップ、花刺繍、蝶ブローチ、パール／跪く／正面、ダッチアングル／庭、夜、月明かり",
+              "caption": "紫の蝶、月明かりに濡れて。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, black hair, butterfly hair ornament\n\nBREAK\npurple color, mesh, bodysuit, criss-cross straps, floral embroidery, butterfly brooch, pearl\n\nBREAK\nkneeling, arm under breasts, looking at viewer, garden, night, moonlight, dutch angle"
+            },
+            {
+              "cutId": "2-2",
+              "id": 709,
+              "status": "未生成",
+              "note": "",
+              "summary": "花のそばに横たわり、脱ぎかけで見上げる俯瞰。",
+              "elements": "黒髪ミディアム、紫の瞳／半眼、汗、閉口／脱ぎかけ／紫メッシュボディスーツ、花刺繍、蝶ブローチ／横向き寝／上から／庭、花、夜",
+              "caption": "花に降りたまま、まだ熱い。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, sweat, closed mouth, medium hair, black hair, butterfly hair ornament\n\nBREAK\npurple color, mesh, bodysuit, floral embroidery, butterfly brooch\n\nBREAK\non side, undressing, looking at viewer, garden, flower, night, from above"
+            },
+            {
+              "cutId": "2-3",
+              "id": 710,
+              "status": "未生成",
+              "note": "",
+              "summary": "膝を立てて頬杖をつく横顔。交差する紐とパールが光る。",
+              "elements": "黒髪ミディアム、紫の瞳／眠そうな横顔、閉口／頬杖／紫メッシュボディスーツ、交差ストラップ、パール／座る、膝を立てる／横から、プロフィール／庭、夜、月明かり",
+              "caption": "眠る蝶の、静かな横顔。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, profile, half-closed eyes, sleepy, closed mouth, medium hair, black hair, butterfly hair ornament\n\nBREAK\npurple color, mesh, bodysuit, criss-cross straps, pearl\n\nBREAK\nsitting, knees up, head rest, garden, night, moonlight, from side"
+            }
+          ]
+        },
+        {
+          "name": "セレスティーヌ（27）",
+          "label": "27歳／茶髪ボブ×黒レースと金飾り",
+          "cuts": [
+            {
+              "cutId": "3-1",
+              "id": 711,
+              "status": "未生成",
+              "note": "",
+              "summary": "椅子に座ってブラの際を引き、蝶モチーフと金飾りを見せる正面。",
+              "elements": "茶髪ボブ、赤い瞳／半眼、小悪魔な表情、閉口／ブラを引く／黒レースブラ、ハイレグパンティ、蝶モチーフ、金飾り、ガーター／椅子に座る／正面／白背景",
+              "caption": "黒い蝶は、白の中でいちばん目立つ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, bob cut, brown hair, butterfly hair ornament\n\nBREAK\nsmall breasts, black color, lace bra, highleg panties, butterfly motif, gold jewelry, garter belt, black thighhighs\n\nBREAK\nsitting, chair, bra pull, looking at viewer, white background, simple background"
+            },
+            {
+              "cutId": "3-2",
+              "id": 712,
+              "status": "未生成",
+              "note": "",
+              "summary": "仰向けで両腕を上げ、肩紐を落として見上げる俯瞰。",
+              "elements": "茶髪ボブ、赤い瞳／半眼、重い呼吸、閉口／両腕を上げる、肩紐ずらし／黒レースブラ、ハイレグパンティ、ガーター／仰向け／上から、ダッチアングル／白背景",
+              "caption": "翅を休めて、息だけ荒い。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, heavy breathing, closed mouth, bob cut, brown hair, butterfly hair ornament\n\nBREAK\nsmall breasts, black color, lace bra, highleg panties, butterfly motif, garter belt, black thighhighs\n\nBREAK\non back, arms up, strap slip, looking at viewer, white background, simple background, from above, dutch angle"
+            },
+            {
+              "cutId": "3-3",
+              "id": 713,
+              "status": "未生成",
+              "note": "",
+              "summary": "立ったままパンティの際を引き、ガーターの背中を見せて振り返る。",
+              "elements": "茶髪ボブ、赤い瞳／肩越しの視線、自信げな閉口の笑み／パンティの際を引く／黒ハイレグパンティ、裸の背中、金飾り、ガーター／立つ／後ろから／白背景",
+              "caption": "捕まえたつもりでも、蝶は笑ってる。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, bob cut, brown hair, butterfly hair ornament\n\nBREAK\nsmall breasts, bare back, black color, highleg panties, gold jewelry, garter belt, black thighhighs\n\nBREAK\nstanding, panty pull, looking back, white background, simple background, from behind"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "雪夜のジャズクラブ、最後の一曲のあと（ストック）",
       "date": "2026-12-12",
