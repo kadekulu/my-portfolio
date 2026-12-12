@@ -1,7 +1,121 @@
 {
-  "total": 569,
+  "total": 578,
   "generated": 542,
   "sets": [
+    {
+      "theme": "カタフラクト、槍を伏せて突撃する重装騎兵",
+      "date": "2026-12-12",
+      "characters": [
+        {
+          "name": "ザリーナ（28）",
+          "label": "28歳／金髪ロングウェーブ×金色の鱗鎧と赤い帯、草原の突撃",
+          "cuts": [
+            {
+              "cutId": "1-1",
+              "id": 723,
+              "status": "未生成",
+              "note": "歴史上の重装騎兵カタフラクト。長槍と動勢、馬・槍の接続は破綻フラグ。",
+              "summary": "馬鎧の軍馬で正面へ駆け、両手の長槍をこちらへ突き出す。",
+              "elements": "金髪ロングウェーブ、緑の瞳／半眼、自信げな閉口の笑み／長槍を突く／金色鱗鎧、鎖帷子、赤い帯、腰鎧／騎乗、疾走／正面、ダイナミック／夜明けの草原",
+              "caption": "止まれるものなら、止めてみて。 #AIイラスト #重装騎兵",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, blonde hair, floating hair, circlet\n\nBREAK\nlarge breasts, bare shoulders, cleavage, navel, gold armor, scale armor, chainmail, clothing cutout, red sash, faulds, greaves, gauntlets\n\nBREAK\nriding, horse, barding, saddle, reins, galloping, holding polearm, spear, aiming, fighting, dust, wind, looking at viewer, outdoors, steppe, dawn, dynamic angle"
+            },
+            {
+              "cutId": "1-2",
+              "id": 724,
+              "status": "未生成",
+              "note": "歴史上の重装騎兵カタフラクト。長槍と動勢、馬・槍の接続は破綻フラグ。",
+              "summary": "鞍から跳び上がる勢いで槍を振り下ろし、鱗と赤い帯を煽る。",
+              "elements": "金髪ロングウェーブ、緑の瞳／半眼、汗、閉口／槍を振る／金色鱗鎧、鎖帷子、赤い帯／跳躍／下から、ダイナミック／夜明けの草原",
+              "caption": "重い鎧でも、動きは軽いの。 #AIイラスト #重装騎兵",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, sweat, closed mouth, long hair, wavy hair, blonde hair, floating hair, circlet\n\nBREAK\nlarge breasts, bare shoulders, cleavage, navel, gold armor, scale armor, chainmail, red sash, faulds, greaves\n\nBREAK\njumping, holding polearm, spear, fighting, motion blur, dust, wind, looking at viewer, outdoors, steppe, dawn, from below, dynamic angle"
+            },
+            {
+              "cutId": "1-3",
+              "id": 725,
+              "status": "未生成",
+              "note": "歴史上の重装騎兵カタフラクト。長槍と動勢、馬・槍の接続は破綻フラグ。",
+              "summary": "疾走する馬上から振り返り、槍と鎖の垂れを風になびかせる。",
+              "elements": "金髪ロングウェーブ、緑の瞳／肩越しの視線、小悪魔な表情、閉口／槍を構える／鱗鎧、鎖帷子、赤い帯、裸の背中／騎乗、疾走／後ろから／夜明けの草原",
+              "caption": "ついて来られる？ #AIイラスト #重装騎兵",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, long hair, wavy hair, blonde hair, floating hair, circlet\n\nBREAK\nlarge breasts, bare back, gold armor, scale armor, chainmail, red sash, faulds, greaves\n\nBREAK\nriding, horse, barding, saddle, galloping, holding polearm, spear, dust, wind, looking back, outdoors, steppe, dawn, from behind"
+            }
+          ]
+        },
+        {
+          "name": "ミフラーナ（26）",
+          "label": "26歳／黒髪ミディアム×ラメラーと紫の布、夕方の陣地外縁",
+          "cuts": [
+            {
+              "cutId": "2-1",
+              "id": 726,
+              "status": "未生成",
+              "note": "歴史上の重装騎兵カタフラクト。長槍と動勢、馬・槍の接続は破綻フラグ。",
+              "summary": "丸盾を背負って踏み込み、長槍を斜めに突き出す正面。",
+              "elements": "黒髪ミディアム、紫の瞳／半眼、真剣、閉口／長槍を突く／ラメラー、鎖帷子、紫の裂け目スカート、丸盾／踏み込む／正面、ダッチ／夕方の草地",
+              "caption": "槍の先まで、私の間合い。 #AIイラスト #重装騎兵",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, medium hair, black hair, floating hair, helmet, plume\n\nBREAK\nmedium breasts, bare shoulders, navel, lamellar armor, chainmail, purple dress, split skirt, leather belt, tassets, greaves, round shield\n\nBREAK\nrunning, holding polearm, spear, aiming, fighting, dust, wind, looking at viewer, outdoors, grassland, sunset, dutch angle"
+            },
+            {
+              "cutId": "2-2",
+              "id": 727,
+              "status": "未生成",
+              "note": "歴史上の重装騎兵カタフラクト。長槍と動勢、馬・槍の接続は破綻フラグ。",
+              "summary": "馬鎧の軍馬を駆けさせ、上から槍の軌道と紫の布を見せる。",
+              "elements": "黒髪ミディアム、紫の瞳／半眼、重い呼吸、閉口／槍を構える／ラメラー、鎖帷子、紫の布／騎乗、疾走／上から、ダイナミック／夕方の草地",
+              "caption": "上から見ても、逃げ場はないよ。 #AIイラスト #重装騎兵",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, heavy breathing, closed mouth, medium hair, black hair, floating hair, helmet, plume\n\nBREAK\nmedium breasts, bare shoulders, navel, lamellar armor, chainmail, purple dress, split skirt, tassets, greaves\n\nBREAK\nriding, horse, barding, saddle, reins, galloping, holding polearm, spear, fighting, dust, looking at viewer, outdoors, grassland, sunset, from above, dynamic angle"
+            },
+            {
+              "cutId": "2-3",
+              "id": 728,
+              "status": "未生成",
+              "note": "歴史上の重装騎兵カタフラクト。長槍と動勢、馬・槍の接続は破綻フラグ。",
+              "summary": "横から見る疾走。槍を伏せ、ラメラーの列と裂けた布が流れる。",
+              "elements": "黒髪ミディアム、紫の瞳／横顔、汗、閉口／槍を伏せる／ラメラー、鎖帷子、紫の布、丸盾／騎乗、疾走／横から、プロフィール／夕方の草地",
+              "caption": "風より先に、槍が届く。 #AIイラスト #重装騎兵",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, profile, half-closed eyes, sweat, closed mouth, medium hair, black hair, floating hair, helmet, plume\n\nBREAK\nmedium breasts, bare shoulders, lamellar armor, chainmail, purple dress, split skirt, tassets, greaves, round shield\n\nBREAK\nriding, horse, barding, saddle, galloping, holding polearm, spear, aiming, dust, wind, outdoors, grassland, sunset, from side"
+            }
+          ]
+        },
+        {
+          "name": "ロクサーナ（25）",
+          "label": "25歳／茶髪ボブ×鎖帷子と板金、青いマントの夜明け前",
+          "cuts": [
+            {
+              "cutId": "3-1",
+              "id": 729,
+              "status": "未生成",
+              "note": "歴史上の重装騎兵カタフラクト。長槍と動勢、馬・槍の接続は破綻フラグ。",
+              "summary": "鎖の垂れを揺らして馬上から突撃し、長槍をまっすぐ向ける。",
+              "elements": "茶髪ボブ、青い瞳／半眼、自信げな閉口の笑み／長槍を突く／鎖帷子、板金、鎖の垂れ、マント、革帯の垂れ／騎乗、疾走／正面、ダイナミック／砂塵の平原",
+              "caption": "私の槍に、正面から来るの？ #AIイラスト #重装騎兵",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, bob cut, brown hair, floating hair, helmet\n\nBREAK\nsmall breasts, bare shoulders, cleavage, chainmail, plate armor, aventail, cloak, gold trim, pteruges, thigh strap, greaves, gauntlets\n\nBREAK\nriding, horse, barding, saddle, reins, galloping, holding polearm, spear, aiming, fighting, dust, wind, looking at viewer, outdoors, desert, dawn, dynamic angle"
+            },
+            {
+              "cutId": "3-2",
+              "id": 730,
+              "status": "未生成",
+              "note": "歴史上の重装騎兵カタフラクト。長槍と動勢、馬・槍の接続は破綻フラグ。",
+              "summary": "地面を蹴って槍を大きく回し、マントと革帯を円に広げる。",
+              "elements": "茶髪ボブ、青い瞳／半眼、小悪魔な表情、閉口／槍を回す／鎖帷子、板金、マント、革帯の垂れ／跳躍／下から、ダッチ／砂塵の平原",
+              "caption": "近づいたら、巻き込まれるよ。 #AIイラスト #重装騎兵",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, bob cut, brown hair, floating hair, helmet\n\nBREAK\nsmall breasts, bare shoulders, cleavage, chainmail, plate armor, aventail, cloak, pteruges, thigh strap, greaves\n\nBREAK\njumping, holding polearm, spear, fighting, motion blur, dust, wind, looking at viewer, outdoors, desert, dawn, from below, dutch angle"
+            },
+            {
+              "cutId": "3-3",
+              "id": 731,
+              "status": "未生成",
+              "note": "歴史上の重装騎兵カタフラクト。長槍と動勢、馬・槍の接続は破綻フラグ。",
+              "summary": "馬上で振り返り、槍を後方へ突き出す。マントと鎖が背中で翻る。",
+              "elements": "茶髪ボブ、青い瞳／肩越しの視線、汗、閉口／後方へ槍を突く／鎖帷子、板金、マント、裸の背中／騎乗、疾走／後ろから、ダイナミック／砂塵の平原",
+              "caption": "背後を取ったつもり？ #AIイラスト #重装騎兵",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, sweat, closed mouth, bob cut, brown hair, floating hair, helmet\n\nBREAK\nsmall breasts, bare back, chainmail, plate armor, aventail, cloak, pteruges, greaves\n\nBREAK\nriding, horse, barding, saddle, galloping, holding polearm, spear, aiming, dust, wind, looking back, outdoors, desert, dawn, from behind, dynamic angle"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "結び目ひとつ、甘くてほどけそうなランジェリー（ストック・試運転）",
       "date": "2026-12-12",
