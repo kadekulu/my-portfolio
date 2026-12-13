@@ -1,7 +1,121 @@
 {
- "total": 587,
+ "total": 596,
  "generated": 551,
  "sets": [
+  {
+   "theme": "雪に顕れる幽玄の美女（リール素材）",
+   "date": "2026-12-13",
+   "characters": [
+    {
+     "name": "ハクア（29）",
+     "label": "29歳／黒ロングストレート×白い着物、夜明けの雪原と霧",
+     "cuts": [
+      {
+       "cutId": "1-1",
+       "id": 741,
+       "status": "未生成",
+       "note": "リール素材。動画モーション: 霧が横へ流れ、粉雪と黒髪の先だけが揺れる。音は静かなアンビエント。",
+       "summary": "霧の切れ目に白い着物姿が顕れ、黒髪だけが雪原に線を引く正面。",
+       "elements": "黒ロングストレート、灰色の瞳／半眼、無表情、閉口／胸元に片手を添える／白い着物、広い袖、長い袖、帯、雪の結晶柄／雪原に立つ／正面／夜明け、霧、粉雪、裸木",
+       "caption": "霧がほどけたところに、彼女はいた。 #AIイラスト #雪 #幽玄",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, grey eyes, iris, pupil, eyelashes, half-closed eyes, expressionless, closed mouth, long hair, straight hair, black hair\n\nBREAK\nmedium breasts, white color, kimono, wide sleeves, long sleeves, obi, snowflake print\n\nBREAK\nstanding, hand on own chest, looking at viewer, snow, snowing, fog, bare tree, winter, outdoors, dawn"
+      },
+      {
+       "cutId": "1-2",
+       "id": 742,
+       "status": "未生成",
+       "note": "リール素材。動画モーション: 指先の周りで粉雪が舞い、霧がゆっくり薄くなる。",
+       "summary": "雪に跪き、霧へ沈む白い袖と黒髪の流れを見下ろす。",
+       "elements": "黒ロングストレート、灰色の瞳／半眼、穏やかな閉口の笑み／雪面へ片手を置く／白い着物、広い袖、長い袖、帯、雪の結晶柄／雪に跪く／上から／夜明け、霧、粉雪、雪原",
+       "caption": "触れた雪から、朝が始まる。 #AIイラスト #雪 #幽玄",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, grey eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, straight hair, black hair\n\nBREAK\nmedium breasts, white color, kimono, wide sleeves, long sleeves, obi, snowflake print\n\nBREAK\nkneeling, hand on ground, looking down, snow, snowing, fog, winter, outdoors, dawn, from above"
+      },
+      {
+       "cutId": "1-3",
+       "id": 743,
+       "status": "未生成",
+       "note": "リール素材。動画モーション: 霧が足跡を覆い、袖と黒髪が風に遅れて従う。",
+       "summary": "足跡だけを残して霧へ歩み入り、肩越しに一度だけ振り返る背面。",
+       "elements": "黒ロングストレート、灰色の瞳／半眼、無表情、閉口／肩越しに振り返る／白い着物、広い袖、長い袖、帯、雪の結晶柄／霧へ歩く／後ろから／夜明け、雪原、足跡、裸木",
+       "caption": "振り返った分だけ、冬が近づく。 #AIイラスト #雪 #幽玄",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, grey eyes, iris, pupil, eyelashes, half-closed eyes, expressionless, closed mouth, long hair, straight hair, black hair\n\nBREAK\nmedium breasts, white color, kimono, wide sleeves, long sleeves, obi, snowflake print\n\nBREAK\nwalking, looking back, snow, snowing, fog, footprints, bare tree, winter, outdoors, dawn, from behind"
+      }
+     ]
+    },
+    {
+     "name": "エイル（27）",
+     "label": "27歳／金髪ロングウェーブ×深青の重ねドレス、凍湖とオーロラ",
+     "cuts": [
+      {
+       "cutId": "2-1",
+       "id": 744,
+       "status": "未生成",
+       "note": "リール素材。動画モーション: オーロラが波打ち、氷面の反射とドレスの裾が同じ速さで揺れる。音は澄んだアンビエント。",
+       "summary": "凍った湖面に立ち、深青の重ねドレスとオーロラの反射を一本に結ぶ正面。",
+       "elements": "金髪ロングウェーブ、青い瞳／半眼、穏やかな閉口の笑み／両腕を静かに下ろす／深青の重ねドレス、長い裾、長い袖、毛皮の縁、マント／凍湖に立つ／正面／夜、オーロラ、氷、反射、雪",
+       "caption": "湖も空も、同じ色に眠っている。 #AIイラスト #雪 #オーロラ",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair\n\nBREAK\nmedium breasts, blue color, layered dress, long dress, long sleeves, fur trim, cloak\n\nBREAK\nstanding, arms at sides, looking at viewer, snow, aurora, lake, ice, reflection, winter, outdoors, night"
+      },
+      {
+       "cutId": "2-2",
+       "id": 745,
+       "status": "未生成",
+       "note": "リール素材。動画モーション: 指先へオーロラの光が寄り、髪とマントがゆっくり広がる。",
+       "summary": "オーロラへ片腕を伸ばす姿を見上げ、金髪とマントを夜空へ開く。",
+       "elements": "金髪ロングウェーブ、青い瞳／半眼、無表情、閉口／空へ片腕を伸ばす／深青の重ねドレス、長い裾、長い袖、毛皮の縁、マント／凍湖に立つ／下から／夜、オーロラ、星空、雪",
+       "caption": "届かない光ほど、近く見える夜。 #AIイラスト #雪 #オーロラ",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, expressionless, closed mouth, long hair, wavy hair, blonde hair\n\nBREAK\nmedium breasts, blue color, layered dress, long dress, long sleeves, fur trim, cloak\n\nBREAK\nstanding, outstretched arm, looking up, snow, aurora, starry sky, lake, ice, winter, outdoors, night, from below"
+      },
+      {
+       "cutId": "2-3",
+       "id": 746,
+       "status": "未生成",
+       "note": "リール素材。動画モーション: 手の周りで反射がにじみ、細かな雪が横へ流れる。",
+       "summary": "氷面に跪く横顔と、足元でほどけるオーロラの反射。",
+       "elements": "金髪ロングウェーブ、青い瞳／半眼、穏やかな閉口の笑み／氷面へ片手を置く／深青の重ねドレス、長い裾、長い袖、毛皮の縁、マント／凍湖に跪く／横から／夜、オーロラ、氷、反射、雪",
+       "caption": "氷の下にも、空はある。 #AIイラスト #雪 #オーロラ",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair\n\nBREAK\nmedium breasts, blue color, layered dress, long dress, long sleeves, fur trim, cloak\n\nBREAK\nkneeling, hand on ground, profile, looking down, snow, aurora, lake, ice, reflection, winter, outdoors, night, from side"
+      }
+     ]
+    },
+    {
+     "name": "ミゾレ（25）",
+     "label": "25歳／銀髪ミディアム×薄紫のヴェールドレス、月光の雪林",
+     "cuts": [
+      {
+       "cutId": "3-1",
+       "id": 747,
+       "status": "未生成",
+       "note": "リール素材。動画モーション: 光る雪片が降り積もらず漂い、ヴェールが呼吸に合わせて揺れる。音はピアノ寄りのアンビエント。",
+       "summary": "雪の松林で月光を受け、薄紫のヴェールと光る雪片に包まれる正面。",
+       "elements": "銀髪ミディアム、紫の瞳／半眼、穏やかな閉口の笑み／胸元に片手を添える／薄紫の重ねドレス、長い裾、長い袖、レース縁、ヴェール／雪林に立つ／正面／夜、満月、月光、松林、光る雪片",
+       "caption": "月明かりは、雪の数だけ増えていく。 #AIイラスト #雪 #幻想",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, grey hair\n\nBREAK\nmedium breasts, purple color, layered dress, long dress, long sleeves, lace trim, veil\n\nBREAK\nstanding, hand on own chest, looking at viewer, snow, snowing, snowflakes, glowing, forest, pine tree, full moon, moonlight, winter, outdoors, night"
+      },
+      {
+       "cutId": "3-2",
+       "id": 748,
+       "status": "未生成",
+       "note": "リール素材。動画モーション: 雪片が月へ吸い寄せられるように舞い、松の影がゆっくり移る。",
+       "summary": "高い松と満月のあいだに立ち、光る雪片を見上げる仰瞰。",
+       "elements": "銀髪ミディアム、紫の瞳／半眼、無表情、閉口／両腕を静かに下ろす／薄紫の重ねドレス、長い裾、長い袖、レース縁、ヴェール／雪林に立つ／下から／夜、満月、月光、松林、雪片",
+       "caption": "森の天井は、白く光っていた。 #AIイラスト #雪 #幻想",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, expressionless, closed mouth, medium hair, grey hair\n\nBREAK\nmedium breasts, purple color, layered dress, long dress, long sleeves, lace trim, veil\n\nBREAK\nstanding, arms at sides, looking up, snow, snowing, snowflakes, glowing, forest, pine tree, full moon, moonlight, winter, outdoors, night, from below"
+      },
+      {
+       "cutId": "3-3",
+       "id": 749,
+       "status": "未生成",
+       "note": "リール素材。動画モーション: ヴェールの縁を月光がなぞり、雪片が背後の闇へ消えていく。",
+       "summary": "雪に跪いた背面と、ヴェール越しに残る月光の輪郭。",
+       "elements": "銀髪ミディアム、紫の瞳／半眼、穏やかな閉口の笑み／肩越しに振り返る／薄紫の重ねドレス、長い裾、長い袖、レース縁、ヴェール／雪に跪く／後ろから／夜、月光、松林、光る雪片",
+       "caption": "背中を向けるほど、月が近くなる。 #AIイラスト #雪 #幻想",
+       "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, grey hair\n\nBREAK\nmedium breasts, purple color, layered dress, long dress, long sleeves, lace trim, veil\n\nBREAK\nkneeling, looking back, snow, snowing, snowflakes, glowing, forest, pine tree, moonlight, winter, outdoors, night, from behind"
+      }
+     ]
+    }
+   ]
+  },
   {
    "theme": "輪に集まる光、真珠とメッシュのランジェリー（ストック）",
    "date": "2026-12-13",
