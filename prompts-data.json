@@ -14,11 +14,11 @@
               "cutId": "1-1",
               "id": 750,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: goblin.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は青単色背景（緑肌・銅赤髪・金装備と色相が離れ、耳と三つ編みの輪郭を拾いやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
-              "summary": "鱗鎧と王冠のゴブリン女王、頭から足先までの戦闘立ち絵。",
-              "elements": "[goblin.sprite] 緑肌、長尖耳、銅赤三つ編み／半眼、閉口笑み／腰に手、金貨／鱗鎧、肩鎧、腰鎧、ブーツ、王冠／全身立ち絵／正面／青の単色背景",
+              "note": "勇者スロット差し替えキー: goblin.mainVisual。3:4縦、顔と要点は中央〜やや上、上下トリミング余白、枠焼き込みなし。メインビジュアル1枚絵。全員成人。",
+              "summary": "宝物庫の玉座に脚を組み、金貨と緑結晶を背に余裕の笑みで迎える女王。",
+              "elements": "[goblin.mainVisual] 緑肌、長尖耳、銅赤三つ編み／半眼、勝ち気な閉口笑み／玉座で脚組み／鱗鎧コルセット、肩鎧、王冠、エメラルド／対峙／正面中央／宝物庫",
               "caption": "あんたも、宝物にしちゃおうか。",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, green skin, light makeup, orange eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, red hair, twin braids, long pointy ears, goblin\n\nBREAK\nlarge breasts, cleavage, navel, scale armor, corset, pauldrons, faulds, gold trim, crown, emerald, necklace, gauntlets, boots\n\nBREAK\nstanding, contrapposto, hand on own hip, holding coin, looking at viewer, full body, tachi-e, blue background, simple background, solid color background"
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, green skin, light makeup, orange eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, red hair, twin braids, long pointy ears, goblin\n\nBREAK\nlarge breasts, cleavage, navel, scale armor, corset, pauldrons, gold trim, crown, emerald, necklace, gauntlets\n\nBREAK\nsitting, on throne, crossed legs, leaning back, looking at viewer, treasure, gold coins, treasure chest, green crystal, indoors"
             },
             {
               "cutId": "1-2",
@@ -64,11 +64,11 @@
               "cutId": "1-6",
               "id": 780,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: goblin.stageBg。人物なし固定背景、推奨1200x1600以上、中央と足元を開け、床は下5分の1、枠・文字焼き込みなし。",
-              "summary": "人物なし。中央と足元を開けた宝物庫、金貨と宝箱と緑結晶は左右へ寄せ、下5分の1は石床。",
-              "elements": "[goblin.stageBg] 人物なし／石壁とアーチ／宝箱、金貨、緑結晶／中央の空き／広い一点透視／石床は下5分の1",
-              "caption": "宝物庫",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), no humans, scenery, treasure, stone wall, arch, vault\n\nBREAK\ntreasure chest, gold coins, green crystal, torch, candlelight\n\nBREAK\nstone floor, wide shot, perspective, vanishing point, indoors"
+              "note": "勇者スロット差し替えキー: goblin.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は青単色背景（緑肌・銅赤髪・金装備と色相が離れ、耳と三つ編みの輪郭を拾いやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
+              "summary": "鱗鎧と王冠のゴブリン女王、頭から足先までの戦闘立ち絵。",
+              "elements": "[goblin.sprite] 緑肌、長尖耳、銅赤三つ編み／半眼、閉口笑み／腰に手、金貨／鱗鎧、肩鎧、腰鎧、ブーツ、王冠／全身立ち絵／正面／青の単色背景",
+              "caption": "あんたも、宝物にしちゃおうか。",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, green skin, light makeup, orange eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, red hair, twin braids, long pointy ears, goblin\n\nBREAK\nlarge breasts, cleavage, navel, scale armor, corset, pauldrons, faulds, gold trim, crown, emerald, necklace, gauntlets, boots\n\nBREAK\nstanding, contrapposto, hand on own hip, holding coin, looking at viewer, full body, tachi-e, blue background, simple background, solid color background"
             }
           ]
         },
@@ -80,11 +80,11 @@
               "cutId": "2-1",
               "id": 755,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: mummy.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時はピンク単色背景（黒髪・褐色肌・生成り包帯・ラピスの青と干渉しにくい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
-              "summary": "包帯王装とスカラベ飾りのマミー女王、頭から足先までの戦闘立ち絵。",
-              "elements": "[mummy.sprite] 褐色肌、黒ロング、橙瞳／半眼、真剣、閉口／片腕を上げる／包帯、斜め帯、腰布、サンダル、スカラベ／全身立ち絵／正面／ピンクの単色背景",
+              "note": "勇者スロット差し替えキー: mummy.mainVisual。3:4縦、顔と要点は中央〜やや上、上下トリミング余白、枠焼き込みなし。メインビジュアル1枚絵。全員成人。",
+              "summary": "松明の墓室で石棺を背に立ち、交差する包帯と深緑の斜め帯を見せる千年女王。",
+              "elements": "[mummy.mainVisual] 褐色肌、黒ロング、橙瞳／半眼、真剣、閉口／片腕を上げる／包帯王装、斜め帯、スカラベ、幅広首飾り／対峙／正面／墓室",
               "caption": "千年の眠りを、破る気か。",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, dark skin, light makeup, orange eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, straight hair, black hair\n\nBREAK\nmedium breasts, cleavage, bandages, mummy, ancient egyptian, sash, pelvic curtain, hieroglyphs, ankh, usekh collar, scarab, lotus, lapis lazuli, gold jewelry, sandals\n\nBREAK\nstanding, arm up, looking at viewer, full body, tachi-e, pink background, simple background, solid color background"
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, dark skin, light makeup, orange eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, straight hair, black hair\n\nBREAK\nmedium breasts, cleavage, bandages, mummy, ancient egyptian, sash, hieroglyphs, ankh, usekh collar, scarab, lotus, lapis lazuli, gold jewelry\n\nBREAK\nstanding, arms up, looking at viewer, sarcophagus, pillar, torch, tomb, gold coins, indoors"
             },
             {
               "cutId": "2-2",
@@ -130,11 +130,11 @@
               "cutId": "2-6",
               "id": 781,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: mummy.stageBg。人物なし固定背景、推奨1200x1600以上、中央と足元を開け、床は下5分の1、枠・文字焼き込みなし。",
-              "summary": "人物なし。中央と足元を開けた墓室、柱と松明と象形文字を左右へ置き、下5分の1は石床。",
-              "elements": "[mummy.stageBg] 人物なし／墓室、柱、アーチ／象形文字、松明／中央の空き／広い一点透視／石床は下5分の1",
-              "caption": "墓室",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), no humans, scenery, tomb, stone wall, pillar, arch\n\nBREAK\nhieroglyphs, torch, candlelight, gold coins\n\nBREAK\nstone floor, wide shot, perspective, vanishing point, indoors"
+              "note": "勇者スロット差し替えキー: mummy.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時はピンク単色背景（黒髪・褐色肌・生成り包帯・ラピスの青と干渉しにくい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
+              "summary": "包帯王装とスカラベ飾りのマミー女王、頭から足先までの戦闘立ち絵。",
+              "elements": "[mummy.sprite] 褐色肌、黒ロング、橙瞳／半眼、真剣、閉口／片腕を上げる／包帯、斜め帯、腰布、サンダル、スカラベ／全身立ち絵／正面／ピンクの単色背景",
+              "caption": "千年の眠りを、破る気か。",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, dark skin, light makeup, orange eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, straight hair, black hair\n\nBREAK\nmedium breasts, cleavage, bandages, mummy, ancient egyptian, sash, pelvic curtain, hieroglyphs, ankh, usekh collar, scarab, lotus, lapis lazuli, gold jewelry, sandals\n\nBREAK\nstanding, arm up, looking at viewer, full body, tachi-e, pink background, simple background, solid color background"
             }
           ]
         },
@@ -146,11 +146,11 @@
               "cutId": "3-1",
               "id": 760,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: vampire.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は青単色背景（銀髪・青白い肌・深紅ドレスの輪郭と明度差を取りやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
-              "summary": "深紅の高襟ドレスを着た伯爵夫人、頭から足先までの戦闘立ち絵。",
-              "elements": "[vampire.sprite] 銀髪ハーフアップ、赤瞳／半眼、閉口笑み／ワイングラス、腰に手／深紅高襟ドレス、スリット、ハイヒール、赤宝石／全身立ち絵／正面／青の単色背景",
+              "note": "勇者スロット差し替えキー: vampire.mainVisual。3:4縦、顔と要点は中央〜やや上、上下トリミング余白、枠焼き込みなし。メインビジュアル1枚絵。全員成人。",
+              "summary": "燭台と深紅カーテンの大広間で、高襟ドレスの伯爵夫人がグラスを掲げる。",
+              "elements": "[vampire.mainVisual] 銀髪ハーフアップ、赤瞳／半眼、閉口笑み／ワイングラス／深紅高襟ドレス、金刺繍、赤宝石／対峙／正面／館の大広間",
               "caption": "よく来たわね。朝まで帰れるとは思わないこと。",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, pale skin, light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, grey hair, half updo, vampire\n\nBREAK\nlarge breasts, cleavage, red color, long dress, high collar, cleavage cutout, side slit, embroidery, gold trim, long sleeves, brooch, red gem, high heels\n\nBREAK\nstanding, contrapposto, holding wine glass, hand on own hip, looking at viewer, full body, tachi-e, blue background, simple background, solid color background"
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, pale skin, light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, grey hair, half updo, vampire\n\nBREAK\nlarge breasts, cleavage, red color, long dress, high collar, cleavage cutout, embroidery, gold trim, long sleeves, brooch, red gem\n\nBREAK\nstanding, contrapposto, holding wine glass, hand on own hip, looking at viewer, candlestand, curtains, stone wall, castle, indoors, night"
             },
             {
               "cutId": "3-2",
@@ -196,11 +196,11 @@
               "cutId": "3-6",
               "id": 782,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: vampire.stageBg。人物なし固定背景、推奨1200x1600以上、中央と足元を開け、床は下5分の1、枠・文字焼き込みなし。",
-              "summary": "人物なし。中央と足元を開けた城の大広間、燭台と深紅カーテンと窓、下5分の1は大理石床。",
-              "elements": "[vampire.stageBg] 人物なし／城の大広間、窓／燭台、カーテン、シャンデリア／中央の空き／広い一点透視／大理石床は下5分の1",
-              "caption": "燭台の館",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), no humans, scenery, castle, hall, stone wall, arch, window\n\nBREAK\ncandlestand, curtains, chandelier, candlelight, moonlight\n\nBREAK\nmarble floor, wide shot, perspective, vanishing point, indoors, night"
+              "note": "勇者スロット差し替えキー: vampire.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は青単色背景（銀髪・青白い肌・深紅ドレスの輪郭と明度差を取りやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
+              "summary": "深紅の高襟ドレスを着た伯爵夫人、頭から足先までの戦闘立ち絵。",
+              "elements": "[vampire.sprite] 銀髪ハーフアップ、赤瞳／半眼、閉口笑み／ワイングラス、腰に手／深紅高襟ドレス、スリット、ハイヒール、赤宝石／全身立ち絵／正面／青の単色背景",
+              "caption": "よく来たわね。朝まで帰れるとは思わないこと。",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, pale skin, light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, grey hair, half updo, vampire\n\nBREAK\nlarge breasts, cleavage, red color, long dress, high collar, cleavage cutout, side slit, embroidery, gold trim, long sleeves, brooch, red gem, high heels\n\nBREAK\nstanding, contrapposto, holding wine glass, hand on own hip, looking at viewer, full body, tachi-e, blue background, simple background, solid color background"
             }
           ]
         },
@@ -212,11 +212,11 @@
               "cutId": "4-1",
               "id": 765,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: dragon.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は白単色背景（黒鎧・赤髪・黒角と最大の明度差があり、剣と角を拾いやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
-              "summary": "黒板金鎧と赤マントで大剣を構える竜騎士、頭から足先までの戦闘立ち絵。",
-              "elements": "[dragon.sprite] 赤髪、大小の黒竜角／半眼、真剣、閉口／大剣／黒板金鎧、肩鎧、腰鎧、赤マント、グリーヴ／全身立ち絵／正面／白の単色背景",
+              "note": "勇者スロット差し替えキー: dragon.mainVisual。3:4縦、顔と要点は中央〜やや上、上下トリミング余白、枠焼き込みなし。メインビジュアル1枚絵。全員成人。",
+              "summary": "噴火する火山と夕空を背に、重厚な鎧と赤マントで大剣を構える竜騎士。",
+              "elements": "[dragon.mainVisual] 赤髪、大小の黒竜角／半眼、真剣、閉口／大剣／黒板金鎧、肩鎧、赤マント／対峙／正面／火山と夕空",
               "caption": "ここから先は、力で示せ。",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, wavy hair, red hair, dragon horns, black horns, multiple horns\n\nBREAK\nlarge breasts, toned, black color, plate armor, breastplate, pauldrons, faulds, gold trim, red cape, gauntlets, greaves\n\nBREAK\nstanding, holding sword, greatsword, looking at viewer, full body, tachi-e, white background, simple background, solid color background"
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, wavy hair, red hair, dragon horns, black horns, multiple horns\n\nBREAK\nlarge breasts, toned, black color, plate armor, breastplate, pauldrons, gold trim, red cape, gauntlets, greaves\n\nBREAK\nstanding, holding sword, greatsword, looking at viewer, wind, floating hair, volcano, eruption, lava, sunset, outdoors"
             },
             {
               "cutId": "4-2",
@@ -262,11 +262,11 @@
               "cutId": "4-6",
               "id": 783,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: dragon.stageBg。人物なし固定背景、推奨1200x1600以上、中央と足元を開け、床は下5分の1、枠・文字焼き込みなし。",
-              "summary": "人物なし。中央と足元を開けた火山の岩場、噴火と溶岩と夕空、下5分の1は平らな岩床。",
-              "elements": "[dragon.stageBg] 人物なし／火山、噴火、夕空／溶岩、岩／中央の空き／広い一点透視／岩床は下5分の1",
-              "caption": "火山",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), no humans, scenery, volcano, eruption, sky, cloud, sunset\n\nBREAK\nlava, rock, mountain\n\nBREAK\nstone floor, wide shot, perspective, vanishing point, outdoors"
+              "note": "勇者スロット差し替えキー: dragon.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は白単色背景（黒鎧・赤髪・黒角と最大の明度差があり、剣と角を拾いやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
+              "summary": "黒板金鎧と赤マントで大剣を構える竜騎士、頭から足先までの戦闘立ち絵。",
+              "elements": "[dragon.sprite] 赤髪、大小の黒竜角／半眼、真剣、閉口／大剣／黒板金鎧、肩鎧、腰鎧、赤マント、グリーヴ／全身立ち絵／正面／白の単色背景",
+              "caption": "ここから先は、力で示せ。",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, wavy hair, red hair, dragon horns, black horns, multiple horns\n\nBREAK\nlarge breasts, toned, black color, plate armor, breastplate, pauldrons, faulds, gold trim, red cape, gauntlets, greaves\n\nBREAK\nstanding, holding sword, greatsword, looking at viewer, full body, tachi-e, white background, simple background, solid color background"
             }
           ]
         },
@@ -278,11 +278,11 @@
               "cutId": "5-1",
               "id": 770,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: succubus.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は緑単色背景（紫髪・紫角・黒軍服と補色寄りで、角と肩章の輪郭を拾いやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
-              "summary": "黒紫金の軍服で軍刀を持つサキュバス将軍、頭から足先までの戦闘立ち絵。",
-              "elements": "[succubus.sprite] 紫髪、尖耳、金輪付き紫角／半眼、真剣、閉口／軍刀、腰に手／高襟軍服、二列ボタン、金肩章、ブーツ／全身立ち絵／正面／緑の単色背景",
+              "note": "勇者スロット差し替えキー: succubus.mainVisual。3:4縦、顔と要点は中央〜やや上、上下トリミング余白、枠焼き込みなし。メインビジュアル1枚絵。全員成人。",
+              "summary": "満月の陣営で軍旗を背に、黒紫金の軍服で静かに迎え撃つ将軍。",
+              "elements": "[succubus.mainVisual] 紫髪、尖耳、金輪付き紫角／半眼、真剣、閉口／軍刀／高襟軍服、二列ボタン、金肩章／対峙／正面／月夜の陣営",
               "caption": "ここから先は、私の夢の領分よ。",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, purple hair, pointy ears, demon horns, purple horns, curved horns, horn ornament\n\nBREAK\nmedium breasts, military uniform, black jacket, high collar, double-breasted, epaulettes, embroidery, gold trim, belt, black pants, knee boots, white gloves\n\nBREAK\nstanding, contrapposto, holding sword, hand on own hip, looking at viewer, full body, tachi-e, green background, simple background, solid color background"
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, purple hair, pointy ears, demon horns, purple horns, curved horns, horn ornament\n\nBREAK\nmedium breasts, military uniform, black jacket, high collar, double-breasted, epaulettes, embroidery, gold trim, belt, black pants, knee boots, white gloves\n\nBREAK\nstanding, contrapposto, holding sword, hand on own hip, looking at viewer, full moon, tent, banner, campfire, outdoors, night"
             },
             {
               "cutId": "5-2",
@@ -328,11 +328,11 @@
               "cutId": "5-6",
               "id": 784,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: succubus.stageBg。人物なし固定背景、推奨1200x1600以上、中央と足元を開け、床は下5分の1、枠・文字焼き込みなし。",
-              "summary": "人物なし。中央と足元を開けた月夜の陣営、天幕と軍旗と焚き火を左右へ置き、下5分の1は草地。",
-              "elements": "[succubus.stageBg] 人物なし／満月、陣営／天幕、軍旗、焚き火／中央の空き／広い一点透視／草地は下5分の1",
-              "caption": "月夜の陣営",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), no humans, scenery, camp, full moon, sky, cloud\n\nBREAK\ntent, banner, flag, campfire, fence\n\nBREAK\ngrass, wide shot, perspective, vanishing point, outdoors, night"
+              "note": "勇者スロット差し替えキー: succubus.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は緑単色背景（紫髪・紫角・黒軍服と補色寄りで、角と肩章の輪郭を拾いやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
+              "summary": "黒紫金の軍服で軍刀を持つサキュバス将軍、頭から足先までの戦闘立ち絵。",
+              "elements": "[succubus.sprite] 紫髪、尖耳、金輪付き紫角／半眼、真剣、閉口／軍刀、腰に手／高襟軍服、二列ボタン、金肩章、ブーツ／全身立ち絵／正面／緑の単色背景",
+              "caption": "ここから先は、私の夢の領分よ。",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, purple hair, pointy ears, demon horns, purple horns, curved horns, horn ornament\n\nBREAK\nmedium breasts, military uniform, black jacket, high collar, double-breasted, epaulettes, embroidery, gold trim, belt, black pants, knee boots, white gloves\n\nBREAK\nstanding, contrapposto, holding sword, hand on own hip, looking at viewer, full body, tachi-e, green background, simple background, solid color background"
             }
           ]
         },
@@ -344,11 +344,11 @@
               "cutId": "6-1",
               "id": 775,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: demon.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は白単色背景（黒髪・黒角・黒鎧ドレスと最大の明度差があり、角と棘肩鎧を拾いやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
-              "summary": "黒金深紅の鎧ドレスと王冠の魔王、頭から足先までの戦闘立ち絵。",
-              "elements": "[demon.sprite] 黒髪、赤瞳、大黒角／半眼、真剣、閉口／片腕を上げる／鎧ドレス、棘肩鎧、王冠、赤マント、ブーツ／全身立ち絵／正面／白の単色背景",
+              "note": "勇者スロット差し替えキー: demon.mainVisual。3:4縦、顔と要点は中央〜やや上、上下トリミング余白、枠焼き込みなし。メインビジュアル1枚絵。全員成人。",
+              "summary": "赤玉座の前で深紅マントを翻し、大きな黒角と金王冠で迎え撃つ魔王。",
+              "elements": "[demon.mainVisual] 黒髪、赤瞳、大黒角／半眼、真剣、閉口／片腕を上げる／鎧ドレス、棘肩鎧、王冠、赤マント／対峙／正面／玉座の間",
               "caption": "よくぞ玉座まで来た。妾自ら相手をしよう。",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, black hair, demon horns, black horns, large horns, curved horns\n\nBREAK\nlarge breasts, cleavage, black color, armored dress, cleavage cutout, spiked pauldrons, gold trim, red cape, crown, gauntlets, thigh boots\n\nBREAK\nstanding, arm up, looking at viewer, full body, tachi-e, white background, simple background, solid color background"
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, black hair, demon horns, black horns, large horns, curved horns\n\nBREAK\nlarge breasts, cleavage, black color, armored dress, cleavage cutout, spiked pauldrons, gold trim, red cape, crown, gauntlets, thigh boots\n\nBREAK\nstanding, arms up, looking at viewer, wind, floating hair, throne, candlestand, red carpet, pillar, palace, indoors, night"
             },
             {
               "cutId": "6-2",
@@ -394,11 +394,11 @@
               "cutId": "6-6",
               "id": 785,
               "status": "未生成",
-              "note": "勇者スロット差し替えキー: demon.stageBg。人物なし固定背景、推奨1200x1600以上、中央と足元を開け、床は下5分の1、枠・文字焼き込みなし。",
-              "summary": "人物なし。中央と足元を開けた玉座の間、柱と燭台とアーチ、赤絨毯は下5分の1の床へ。玉座自体は遮蔽物になるため置かない。",
-              "elements": "[demon.stageBg] 人物なし／宮殿、柱、アーチ／燭台、シャンデリア／中央の空き／広い一点透視／赤絨毯と床は下5分の1",
-              "caption": "玉座の間",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), no humans, scenery, throne room, palace, pillar, arch, ceiling\n\nBREAK\ncandlestand, chandelier, curtains, candlelight\n\nBREAK\nred carpet, marble floor, wide shot, perspective, vanishing point, indoors, night"
+              "note": "勇者スロット差し替えキー: demon.sprite。全身立ち絵、頭から足先・角・武器までフレーム内、床・影・背景小物なし。生成時は白単色背景（黒髪・黒角・黒鎧ドレスと最大の明度差があり、角と棘肩鎧を拾いやすい）。最終素材は余白を詰めた透過WebP/PNG、高さ1400px以上、影なし。全員成人。",
+              "summary": "黒金深紅の鎧ドレスと王冠の魔王、頭から足先までの戦闘立ち絵。",
+              "elements": "[demon.sprite] 黒髪、赤瞳、大黒角／半眼、真剣、閉口／片腕を上げる／鎧ドレス、棘肩鎧、王冠、赤マント、ブーツ／全身立ち絵／正面／白の単色背景",
+              "caption": "よくぞ玉座まで来た。妾自ら相手をしよう。",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, iris, pupil, eyelashes, half-closed eyes, serious, closed mouth, long hair, black hair, demon horns, black horns, large horns, curved horns\n\nBREAK\nlarge breasts, cleavage, black color, armored dress, cleavage cutout, spiked pauldrons, gold trim, red cape, crown, gauntlets, thigh boots\n\nBREAK\nstanding, arm up, looking at viewer, full body, tachi-e, white background, simple background, solid color background"
             }
           ]
         }
