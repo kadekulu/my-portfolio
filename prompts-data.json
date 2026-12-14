@@ -1,7 +1,118 @@
 {
-  "total": 713,
+  "total": 722,
   "generated": 641,
   "sets": [
+    {
+      "theme": "折り目が開く扇、プリーツと細い輪郭線のランジェリー（ストック）",
+      "date": "2026-12-15",
+      "characters": [
+        {
+          "name": "ルチアーナ（27）",
+          "cuts": [
+            {
+              "cutId": "1-1",
+              "id": 867,
+              "status": "未生成",
+              "note": "成人女性。Pinterest日次収集2026-12-15の構造を変奏。丸ごとの再現ではなく、実写人物の容姿は不使用。",
+              "summary": "両腕を少し開き、首元から放射するプリーツの扇と黒ハイレグを見せる正面。",
+              "elements": "金髪ロングウェーブ、緑の瞳、星のヘアクリップ／半眼、自信げな閉口の笑み／両腕を広げる／ティールの透けプリーツケープレット、黒サテンボディスーツ、ハイレグ、金縁、チョーカー／立つ／正面／白背景",
+              "caption": "扇みたいに開いたら、もう隠れないよ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, blonde hair, star hair ornament\n\nBREAK\nlarge breasts, cleavage, teal pleated capelet, see through, pleats, wide sleeves, black satin bodysuit, highleg, gold trim, black choker, black thighhighs\n\nBREAK\nstanding, outstretched arms, looking at viewer, white background, simple background"
+            },
+            {
+              "cutId": "1-2",
+              "id": 868,
+              "status": "未生成",
+              "note": "成人女性。Pinterest日次収集2026-12-15の構造を変奏。丸ごとの再現ではなく、実写人物の容姿は不使用。",
+              "summary": "跪いた姿を見上げ、プリーツの裾とハイレグの際を主役にする。",
+              "elements": "金髪ロングウェーブ、緑の瞳／半眼、小悪魔な表情、閉口／ケープの裾に手を添える／透けプリーツ、黒ボディスーツ、ハイレグ／跪く／下から／指定なし",
+              "caption": "下からだと、折り目の影まで見えるね。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, long hair, wavy hair, blonde hair, star hair ornament\n\nBREAK\nlarge breasts, teal pleated capelet, see through, pleats, black satin bodysuit, highleg, black thighhighs\n\nBREAK\nkneeling, hand on own hip, looking at viewer, dutch angle, from below"
+            },
+            {
+              "cutId": "1-3",
+              "id": 869,
+              "status": "未生成",
+              "note": "成人女性。Pinterest日次収集2026-12-15の構造を変奏。丸ごとの再現ではなく、実写人物の容姿は不使用。",
+              "summary": "床に座って振り返り、背で重なるプリーツと開いた背中を見せる。",
+              "elements": "金髪ロングウェーブ、緑の瞳／半眼、穏やかな閉口の笑み／肩越しの視線／透けプリーツケープレット、背中開きボディスーツ／横座り／後ろから／白背景",
+              "caption": "背中の扇は、閉じないでおくね。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair, star hair ornament\n\nBREAK\nlarge breasts, bare back, teal pleated capelet, see through, pleats, black satin bodysuit, backless outfit, highleg\n\nBREAK\nsitting, looking back, white background, simple background, from behind"
+            }
+          ]
+        },
+        {
+          "name": "マノン（25）",
+          "cuts": [
+            {
+              "cutId": "2-1",
+              "id": 870,
+              "status": "未生成",
+              "note": "成人女性。Pinterest日次収集2026-12-15の構造を変奏。丸ごとの再現ではなく、実写人物の容姿は不使用。",
+              "summary": "高襟へ集まり波打って下りる縦プリーツと、不透明なハイレグ下部を見せる正面。",
+              "elements": "黒髪ミディアム、青い瞳、イヤリング／半眼、火照り、閉口／襟元に手／ラベンダーの透けプリーツホルターボディスーツ、白襟、脇開口、レース縁、ハイレグ／椅子に座る／正面／白背景",
+              "caption": "線は全部、首元に戻ってくるの。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, blush, closed mouth, medium hair, black hair, earrings\n\nBREAK\nmedium breasts, lavender pleated bodysuit, halterneck, see through, mesh, pleats, white collar, side cutout, lace trim, highleg, white thighhighs\n\nBREAK\nsitting, chair, hand on own chest, looking at viewer, white background, simple background"
+            },
+            {
+              "cutId": "2-2",
+              "id": 871,
+              "status": "未生成",
+              "note": "成人女性。Pinterest日次収集2026-12-15の構造を変奏。丸ごとの再現ではなく、実写人物の容姿は不使用。",
+              "summary": "仰向けで縦プリーツが身体に沿って波打つ俯瞰。",
+              "elements": "黒髪ミディアム、青い瞳／半眼、眠たげ、閉口／髪に手／透けプリーツ、高襟、ハイレグ／仰向け、膝立て／上から／白背景",
+              "caption": "寝転がっても、折り目は乱れないよ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, sleepy, closed mouth, medium hair, black hair, earrings\n\nBREAK\nmedium breasts, lavender pleated bodysuit, halterneck, see through, mesh, pleats, white collar, highleg\n\nBREAK\non back, knees up, hand in own hair, looking at viewer, white background, simple background, from above"
+            },
+            {
+              "cutId": "2-3",
+              "id": 872,
+              "status": "未生成",
+              "note": "成人女性。Pinterest日次収集2026-12-15の構造を変奏。丸ごとの再現ではなく、実写人物の容姿は不使用。",
+              "summary": "横向きに立ち、脇の開口とプリーツの薄い層を見せる横顔。",
+              "elements": "黒髪ミディアム、青い瞳／半眼、穏やかな閉口の笑み／腰に手／ホルター、脇開口、縦プリーツ／立つ／横から／指定なし",
+              "caption": "横から見ると、薄さがばれるね。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, black hair, earrings\n\nBREAK\nmedium breasts, lavender pleated bodysuit, halterneck, see through, pleats, side cutout, highleg, white thighhighs\n\nBREAK\nstanding, profile, hand on own hip, looking at viewer, from side"
+            }
+          ]
+        },
+        {
+          "name": "セヴリーヌ（26）",
+          "cuts": [
+            {
+              "cutId": "3-1",
+              "id": 873,
+              "status": "未生成",
+              "note": "成人女性。Pinterest日次収集2026-12-15の構造を変奏。丸ごとの再現ではなく、実写人物の容姿は不使用。",
+              "summary": "折り目の硬さと対照に、赤い輪郭線だけが形を決める透けフリル上下の正面。",
+              "elements": "赤茶ボブ、茶色の瞳、花の髪飾り／半眼、汗、閉口／フリル裾をつまむ／ピンク透けフリルブラ、赤縁、重なるフリルパンティ、リボン、ガーターストラップ／割座り／正面／指定なし",
+              "caption": "布より、赤い線のほうが目立つでしょ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, pupil, eyelashes, half-closed eyes, sweat, closed mouth, bob cut, red hair, hair flower\n\nBREAK\nmedium breasts, cleavage, pink frilled bra, see through, mesh, red trim, frills, pink frilled panties, layered clothes, red ribbon, garter straps, white thighhighs\n\nBREAK\nwariza, clothes lift, looking at viewer"
+            },
+            {
+              "cutId": "3-2",
+              "id": 874,
+              "status": "未生成",
+              "note": "成人女性。Pinterest日次収集2026-12-15の構造を変奏。丸ごとの再現ではなく、実写人物の容姿は不使用。",
+              "summary": "うつ伏せで脚を上げ、重なる透けフリルの輪郭線を見下ろす。",
+              "elements": "赤茶ボブ、茶色の瞳／半眼、小悪魔な表情、閉口／頬杖／ピンク透けフリル、赤縁、ガーター／うつ伏せ、脚上げ／上から／白背景",
+              "caption": "フリルは軽いのに、視線は重いね。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, bob cut, red hair, hair flower\n\nBREAK\nmedium breasts, pink frilled bra, see through, mesh, red trim, pink frilled panties, garter straps, white thighhighs\n\nBREAK\non stomach, legs up, head rest, looking at viewer, white background, simple background, from above"
+            },
+            {
+              "cutId": "3-3",
+              "id": 875,
+              "status": "未生成",
+              "note": "成人女性。Pinterest日次収集2026-12-15の構造を変奏。丸ごとの再現ではなく、実写人物の容姿は不使用。",
+              "summary": "跪いて振り返り、背と腰で波打つ赤い縁を見せる背面。",
+              "elements": "赤茶ボブ、茶色の瞳／半眼、自信げな閉口の笑み／肩越しの視線／透けフリル上下、赤縁、リボン／跪く／後ろから／白背景",
+              "caption": "後ろも線だけ、って覚えてて。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, bob cut, red hair, hair flower\n\nBREAK\nmedium breasts, bare back, pink frilled bra, see through, red trim, pink frilled panties, red ribbon, garter straps\n\nBREAK\nkneeling, looking back, white background, simple background, from behind"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "羽と大きなリボン、衣装試着室VII",
       "date": "2026-12-15",
