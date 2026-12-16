@@ -3,111 +3,111 @@
   "generated": 641,
   "sets": [
     {
-      "theme": "左右で答えが違う、斜めの一本とねじりのドレス（ストック）",
+      "theme": "左右で答えが違う、曲線と斜め紐とねじりのランジェリー（ストック）",
       "date": "2026-12-17",
       "characters": [
         {
-          "name": "ファビエンヌ（27）",
+          "name": "クロティルド（27）",
           "cuts": [
             {
               "cutId": "1-1",
               "id": 885,
               "status": "未生成",
-              "note": "成人女性。Pinterest日次収集2026-12-17で見た曲線縁取り・斜め二層・ねじり結びの構造を、不透明なドレスへ色・素材・シルエットを変えて変奏。実写人物の容姿は不使用。",
-              "summary": "黒い曲線縁取りが胴を流れ、片側だけ分離袖になった紫のロングドレスの正面。",
-              "elements": "金髪ロングウェーブ、紫の瞳、銀のイヤリング／半眼、自信げな閉口の笑み／分離袖の縁に指先／紫の不透明なロングドレス、高い襟元、黒い曲線縁取り、非対称な襟、長袖、分離袖、長い裾／立つ／正面／白背景",
-              "caption": "曲線をたどると、袖で少し迷子になるよ。 #AIイラスト #ドレス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\npurple long dress, opaque fabric, high neckline, black trim, curved trim lines, asymmetrical clothes, asymmetrical collar, long sleeves, detached sleeves, long skirt, black shoes\n\nBREAK\nstanding, hand on own arm, looking at viewer, white background, simple background"
+              "note": "成人女性。Pinterest日次収集2026-12-17で目視した曲線縁取り＋片側分離袖／二色の斜め二層ブラと三方向の細紐／片肩のねじり結びへの収束を、色・素材・シルエットを変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。",
+              "summary": "黒い曲線縁取りが透ける胴を流れ、片肩と分離袖で左右の答えが違うボディスーツの正面。",
+              "elements": "金髪ロングウェーブ、水色の瞳、イヤリング／半眼、自信げな閉口の笑み／分離袖に手を添える／象牙色メッシュボディスーツ、透け、黒い曲線縁取り、片肩、分離した長袖、黒レース上下、ハイレグ、黒ニーソ／立つ／正面／白背景",
+              "caption": "曲線をたどって。袖のところで、答えが変わるから。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, aqua eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\nlarge breasts, cleavage, ivory mesh bodysuit, see through, black trim, curved trim lines, asymmetrical clothes, single shoulder, detached sleeves, long sleeves, black lace bra, black lace panties, highleg, black thighhighs\n\nBREAK\nstanding, hand on own arm, looking at viewer, white background, simple background"
             },
             {
               "cutId": "1-2",
               "id": 886,
               "status": "未生成",
-              "note": "成人女性。Pinterest日次収集2026-12-17で見た曲線縁取り・斜め二層・ねじり結びの構造を、不透明なドレスへ色・素材・シルエットを変えて変奏。実写人物の容姿は不使用。",
-              "summary": "階段状の台に座る姿を上から見て、曲線縁取りと広がる裾を見せる。",
-              "elements": "金髪ロングウェーブ、紫の瞳／半眼、穏やかな閉口の笑み／膝の上で手を重ねる／紫のロングドレス、黒い曲線縁、長袖、分離袖／座る／上から／指定なし",
-              "caption": "上から見ると、曲線が地図みたい。 #AIイラスト #ドレス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\npurple long dress, opaque fabric, high neckline, black trim, curved trim lines, asymmetrical clothes, long sleeves, detached sleeves, long skirt\n\nBREAK\nsitting, hands on own knees, looking at viewer, from above"
+              "note": "成人女性。Pinterest日次収集2026-12-17で目視した曲線縁取り＋片側分離袖／二色の斜め二層ブラと三方向の細紐／片肩のねじり結びへの収束を、色・素材・シルエットを変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。",
+              "summary": "跪いて少し前へ傾く姿を上から見て、曲線縁と透けの下の黒レースを主役にする。",
+              "elements": "金髪ロングウェーブ、水色の瞳、イヤリング／半眼、小悪魔的な閉口／床に片手、前傾／透ける象牙色メッシュボディスーツ、黒い曲線縁、片肩、黒レースブラ、ハイレグ、黒ニーソ／跪く／上から／指定なし",
+              "caption": "上からだと、曲線がもっと近いでしょ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, aqua eyes, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\nlarge breasts, cleavage, ivory mesh bodysuit, see through, black trim, curved trim lines, single shoulder, detached sleeves, black lace bra, highleg, black thighhighs\n\nBREAK\nkneeling, leaning forward, hand on floor, looking at viewer, from above"
             },
             {
               "cutId": "1-3",
               "id": 887,
               "status": "未生成",
-              "note": "成人女性。Pinterest日次収集2026-12-17で見た曲線縁取り・斜め二層・ねじり結びの構造を、不透明なドレスへ色・素材・シルエットを変えて変奏。実写人物の容姿は不使用。",
-              "summary": "振り返る後ろ姿で、背中を流れる黒い曲線と長い裾を見せる。",
-              "elements": "金髪ロングウェーブ、紫の瞳／半眼、眠たげ、閉口／肩越しの視線／紫のロングドレス、黒い曲線縁、長袖、長い裾／立つ／後ろから／白背景",
-              "caption": "後ろの曲線は、振り返った時だけ。 #AIイラスト #ドレス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, purple eyes, pupil, eyelashes, half-closed eyes, sleepy, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\npurple long dress, opaque fabric, high neckline, black trim, curved trim lines, asymmetrical clothes, long sleeves, long skirt, black shoes\n\nBREAK\nstanding, looking back, white background, simple background, from behind"
+              "note": "成人女性。Pinterest日次収集2026-12-17で目視した曲線縁取り＋片側分離袖／二色の斜め二層ブラと三方向の細紐／片肩のねじり結びへの収束を、色・素材・シルエットを変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。",
+              "summary": "床に座って振り返り、開いた背中を流れる黒い曲線と片側の袖を見せる。",
+              "elements": "金髪ロングウェーブ、水色の瞳、イヤリング／半眼、眠たげ、閉口／肩越しの視線／背中開きの象牙色メッシュボディスーツ、黒い曲線縁、分離袖、黒レースパンティ、黒ニーソ／床座り／後ろから／白背景",
+              "caption": "後ろの曲線は、振り返った時だけね。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, aqua eyes, pupil, eyelashes, half-closed eyes, sleepy, closed mouth, long hair, wavy hair, blonde hair, earrings\n\nBREAK\nivory mesh bodysuit, see through, black trim, curved trim lines, backless outfit, bare back, detached sleeves, black lace panties, highleg, black thighhighs\n\nBREAK\nsitting, legs to side, looking back, white background, simple background, from behind"
             }
           ]
         },
         {
-          "name": "オルタンス（25）",
+          "name": "エロイーズ（25）",
           "cuts": [
             {
               "cutId": "2-1",
               "id": 888,
               "status": "未生成",
-              "note": "成人女性。Pinterest日次収集2026-12-17で見た曲線縁取り・斜め二層・ねじり結びの構造を、不透明なドレスへ色・素材・シルエットを変えて変奏。実写人物の容姿は不使用。",
-              "summary": "白とティールが斜めに重なり、細い帯が三方向へ走るミディドレスの正面。",
-              "elements": "深緑ボブ、琥珀の瞳、白いヘアクリップ／半眼、明るい閉口の笑み／斜めの帯に指先／白とティールの不透明な二層ミディドレス、高い襟元、斜めの重なり、短袖、細い帯、フレア裾／椅子座り／正面／指定なし",
-              "caption": "どっちが上か、帯を数えてみて。 #AIイラスト #ドレス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, amber eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, dark green hair, white hairclip\n\nBREAK\nteal midi dress, white layered overdress, opaque fabric, high neckline, layered clothes, asymmetrical clothes, diagonal sash, short sleeves, flared skirt, white shoes\n\nBREAK\nsitting, chair, hand on own sash, looking at viewer"
+              "note": "成人女性。Pinterest日次収集2026-12-17で目視した曲線縁取り＋片側分離袖／二色の斜め二層ブラと三方向の細紐／片肩のねじり結びへの収束を、色・素材・シルエットを変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。",
+              "summary": "珊瑚色の非対称ブラに紺レースが重なり、細い紐が三方向へ走る二層ブラの正面。",
+              "elements": "茶髪ボブ、緑の瞳、赤いヘアクリップ／半眼、穏やかな閉口の笑み／斜め紐を指で引く／珊瑚色サテンブラ、紺レースブラ、二層ブラ、斜め紐、交差する細紐、紺レースパンティ、ガーターベルト、白ニーソ、小さな珊瑚色リボン／椅子座り／正面／指定なし",
+              "caption": "どっちが上で、どっちが下か数えてみて。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, brown hair, red hairclip\n\nBREAK\nmedium breasts, cleavage, coral satin bra, navy lace bra, layered bras, asymmetrical clothes, diagonal strap, criss-cross straps, thin straps, navy lace panties, navy garter belt, garter straps, white thighhighs, coral bow\n\nBREAK\nsitting, chair, strap pull, looking at viewer"
             },
             {
               "cutId": "2-2",
               "id": 889,
               "status": "未生成",
-              "note": "成人女性。Pinterest日次収集2026-12-17で見た曲線縁取り・斜め二層・ねじり結びの構造を、不透明なドレスへ色・素材・シルエットを変えて変奏。実写人物の容姿は不使用。",
-              "summary": "少し見上げる立ち姿で、斜めの境界とフレア裾を主役にする。",
-              "elements": "深緑ボブ、琥珀の瞳／半眼、自信げな閉口の笑み／腰に手／ティールと白の二層ドレス、斜め帯、フレア裾／立つ／下から／白背景",
-              "caption": "見上げるほど、斜めが急になるね。 #AIイラスト #ドレス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, amber eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, bob cut, dark green hair, white hairclip\n\nBREAK\nteal midi dress, white layered overdress, opaque fabric, high neckline, layered clothes, diagonal sash, short sleeves, flared skirt\n\nBREAK\nstanding, hand on own hip, looking at viewer, white background, simple background, dutch angle, from below"
+              "note": "成人女性。Pinterest日次収集2026-12-17で目視した曲線縁取り＋片側分離袖／二色の斜め二層ブラと三方向の細紐／片肩のねじり結びへの収束を、色・素材・シルエットを変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。",
+              "summary": "跪く姿を少し下から見上げ、斜め紐とガーターの際を一本の流れにする。",
+              "elements": "茶髪ボブ、緑の瞳、赤いヘアクリップ／半眼、自信げな閉口の笑み、汗／腰に手／珊瑚色と紺の二層ブラ、斜め紐、細紐、紺レースパンティ、ガーターストラップ、白ニーソ／跪く／下から、ダッチアングル／白背景",
+              "caption": "見上げるほど、斜めの紐が急になるね。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, sweat, bob cut, brown hair, red hairclip\n\nBREAK\nmedium breasts, cleavage, coral satin bra, navy lace bra, layered bras, diagonal strap, thin straps, navy lace panties, navy garter belt, garter straps, white thighhighs\n\nBREAK\nkneeling, hand on own hip, looking at viewer, white background, simple background, dutch angle, from below"
             },
             {
               "cutId": "2-3",
               "id": 890,
               "status": "未生成",
-              "note": "成人女性。Pinterest日次収集2026-12-17で見た曲線縁取り・斜め二層・ねじり結びの構造を、不透明なドレスへ色・素材・シルエットを変えて変奏。実写人物の容姿は不使用。",
-              "summary": "歩く横顔で、二層の厚みと斜め帯の流れを見せる。",
-              "elements": "深緑ボブ、琥珀の瞳／半眼、穏やかな閉口の笑み／裾を少し持つ／ティールと白の二層ドレス、短袖、斜め帯／歩く／横から／白背景",
-              "caption": "横から見ても、斜めはそのまま。 #AIイラスト #ドレス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, amber eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, dark green hair, white hairclip\n\nBREAK\nteal midi dress, white layered overdress, opaque fabric, high neckline, layered clothes, diagonal sash, short sleeves, flared skirt, white shoes\n\nBREAK\nwalking, profile, holding skirt, looking at viewer, white background, simple background, from side"
+              "note": "成人女性。Pinterest日次収集2026-12-17で目視した曲線縁取り＋片側分離袖／二色の斜め二層ブラと三方向の細紐／片肩のねじり結びへの収束を、色・素材・シルエットを変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。",
+              "summary": "立ち上がる横顔で、二層ブラの厚みと肩を横切る細紐、ガーターを見せる。",
+              "elements": "茶髪ボブ、緑の瞳、赤いヘアクリップ／半眼、穏やかな閉口の笑み／横顔のまま視線だけ戻す／珊瑚色と紺の二層ブラ、斜め紐、細紐、紺レースパンティ、ガーターベルト、白ニーソ／立つ／横から／白背景",
+              "caption": "横から見ても、紐の行き先は三つあるよ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, brown hair, red hairclip\n\nBREAK\nmedium breasts, coral satin bra, navy lace bra, layered bras, asymmetrical clothes, diagonal strap, thin straps, navy lace panties, navy garter belt, garter straps, white thighhighs\n\nBREAK\nstanding, profile, looking at viewer, white background, simple background, from side"
             }
           ]
         },
         {
-          "name": "セラフィーヌ（24）",
+          "name": "デリア（26）",
           "cuts": [
             {
               "cutId": "3-1",
               "id": 891,
               "status": "未生成",
-              "note": "成人女性。Pinterest日次収集2026-12-17で見た曲線縁取り・斜め二層・ねじり結びの構造を、不透明なドレスへ色・素材・シルエットを変えて変奏。実写人物の容姿は不使用。",
-              "summary": "布が腰のねじり結びへ集まり、ドレープが広がる杏色ドレスの正面。",
-              "elements": "赤髪ミディアム、緑の瞳、金の花飾り／半眼、穏やかな閉口の笑み／ねじり結びに指先／杏色の不透明なロングドレス、高い襟元、長袖、腰のねじり結び、ドレープ、金の帯飾り、長い裾／椅子座り／正面／白背景",
-              "caption": "ねじったのは、腰のここだけ。 #AIイラスト #ドレス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, wavy hair, red hair, flower hair ornament\n\nBREAK\norange long dress, opaque fabric, high neckline, long sleeves, waist knot, twisted fabric, draped fabric, gold sash, long skirt, brown shoes\n\nBREAK\nsitting, chair, hand on own waist, looking at viewer, white background, simple background"
+              "note": "成人女性。Pinterest日次収集2026-12-17で目視した曲線縁取り＋片側分離袖／二色の斜め二層ブラと三方向の細紐／片肩のねじり結びへの収束を、色・素材・シルエットを変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。",
+              "summary": "柔らかい桃色の面が胸元のねじり結びへ集まり、下に小さな窓が開く短いシュミーズの正面。",
+              "elements": "赤髪ミディアムウェーブ、青い瞳、花の髪飾り／半眼、穏やかな閉口の笑み／ねじり結びに指先／桃色の短いシュミーズ、マット地、片肩、ねじり布、前面の結び、窓状の抜き、ドレープ、白レース縁、脇スリット、白レースパンティ、白ニーソ／床座り／正面／白背景",
+              "caption": "ねじったのは、胸元のここだけ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, wavy hair, red hair, flower hair ornament\n\nBREAK\nmedium breasts, cleavage, peach short chemise, matte fabric, single shoulder, asymmetrical clothes, twisted fabric, front knot, clothing cutout, draped fabric, white lace trim, side slit, white lace panties, white thighhighs\n\nBREAK\nsitting, hand on own chest, looking at viewer, white background, simple background"
             },
             {
               "cutId": "3-2",
               "id": 892,
               "status": "未生成",
-              "note": "成人女性。Pinterest日次収集2026-12-17で見た曲線縁取り・斜め二層・ねじり結びの構造を、不透明なドレスへ色・素材・シルエットを変えて変奏。実写人物の容姿は不使用。",
-              "summary": "座る姿を上から見て、ねじり結びから広がるドレープを見せる。",
-              "elements": "赤髪ミディアム、緑の瞳／半眼、明るい閉口の笑み／膝に手／杏色ドレス、ねじり結び、ドレープ、金の帯飾り／座る／上から／白背景",
-              "caption": "上から見ると、ドレープが花みたい。 #AIイラスト #ドレス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, wavy hair, red hair, flower hair ornament\n\nBREAK\norange long dress, opaque fabric, high neckline, long sleeves, waist knot, twisted fabric, draped fabric, gold sash, long skirt\n\nBREAK\nsitting, hands on own knees, looking at viewer, white background, simple background, from above"
+              "note": "成人女性。Pinterest日次収集2026-12-17で目視した曲線縁取り＋片側分離袖／二色の斜め二層ブラと三方向の細紐／片肩のねじり結びへの収束を、色・素材・シルエットを変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。",
+              "summary": "仰向けを上から見て、ねじり結びから広がるドレープと脇スリットを見せる。",
+              "elements": "赤髪ミディアムウェーブ、青い瞳、花の髪飾り／半眼、火照り、閉口／片腕を頭上へ／桃色シュミーズ、片肩、ねじり結び、窓状の抜き、ドレープ、白レース縁、脇スリット、白ニーソ／仰向け／上から／白背景",
+              "caption": "寝転がると、ねじりだけが起きてるみたい。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, blush, closed mouth, medium hair, wavy hair, red hair, flower hair ornament\n\nBREAK\nmedium breasts, cleavage, peach short chemise, single shoulder, twisted fabric, front knot, clothing cutout, draped fabric, white lace trim, side slit, white lace panties, white thighhighs\n\nBREAK\nlying, on back, knees up, arm above head, looking at viewer, white background, simple background, from above"
             },
             {
               "cutId": "3-3",
               "id": 893,
               "status": "未生成",
-              "note": "成人女性。Pinterest日次収集2026-12-17で見た曲線縁取り・斜め二層・ねじり結びの構造を、不透明なドレスへ色・素材・シルエットを変えて変奏。実写人物の容姿は不使用。",
-              "summary": "振り返る後ろ姿で、ねじりから落ちる長いドレープを見せる。",
-              "elements": "赤髪ミディアム、緑の瞳／半眼、眠たげ、閉口／肩越しの視線／杏色ドレス、長袖、腰の結び、長い裾／立つ／後ろから／指定なし",
-              "caption": "後ろは、ドレープがゆっくり落ちるだけ。 #AIイラスト #ドレス",
-              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, sleepy, closed mouth, medium hair, wavy hair, red hair, flower hair ornament\n\nBREAK\norange long dress, opaque fabric, high neckline, long sleeves, waist knot, draped fabric, gold sash, long skirt\n\nBREAK\nstanding, looking back, from behind"
+              "note": "成人女性。Pinterest日次収集2026-12-17で目視した曲線縁取り＋片側分離袖／二色の斜め二層ブラと三方向の細紐／片肩のねじり結びへの収束を、色・素材・シルエットを変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。",
+              "summary": "跪いて振り返り、片肩の帯と開いた背中、短い裾のドレープを見せる。",
+              "elements": "赤髪ミディアムウェーブ、青い瞳、花の髪飾り／半眼、眠たげ、閉口／肩越しの視線／背中開きの桃色シュミーズ、片肩、ドレープ、白レース縁、白レースパンティ、白ニーソ／跪く／後ろから／指定なし",
+              "caption": "後ろは、片肩と短い裾だけが残るの。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, sleepy, closed mouth, medium hair, wavy hair, red hair, flower hair ornament\n\nBREAK\npeach short chemise, single shoulder, asymmetrical clothes, backless outfit, bare back, draped fabric, white lace trim, white lace panties, white thighhighs\n\nBREAK\nkneeling, looking back, from behind"
             }
           ]
         }
