@@ -1,7 +1,118 @@
 {
-  "total": 740,
+  "total": 749,
   "generated": 641,
   "sets": [
+    {
+      "theme": "当て字の名札、電気とリボンとホイップのファッション",
+      "date": "2026-12-17",
+      "characters": [
+        {
+          "name": "呂十夢（26）",
+          "cuts": [
+            {
+              "cutId": "1-1",
+              "id": 894,
+              "status": "未生成",
+              "note": "成人女性。動画で確認できた当て字プラカードの発想と、公式イラストで目視した配色・モチーフを、オリジナル成人女性のかわいいファッションへ翻訳。ポケモンそのもの、ロゴ、読める文字はプロンプトに入れていない。",
+              "summary": "オレンジのクロップベストと水色の透け分離袖で、無地の白いカードを見せる電気ポップな正面。",
+              "elements": "オレンジ髪ミディアム、青い瞳、水色の稲妻ヘアクリップ／半眼、自信げな閉口の笑み／無地カードを持つ／オレンジのクロップベスト、白いクロップトップ、水色の透け分離袖、黒プリーツミニスカート、水色ベルト、稲妻イヤリング／立つ／正面／家電ポップアップ",
+              "caption": "名前はカードに書いてないけど、色で分かるでしょ。 #AIイラスト #ファッション",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, medium hair, orange hair, lightning bolt hair ornament\n\nBREAK\nmedium breasts, navel, orange cropped vest, open vest, white sleeveless crop top, aqua see through detached sleeves, black pleated miniskirt, aqua belt, lightning bolt earrings, white sneakers\n\nBREAK\nstanding, holding blank white card, looking at viewer, electronics store, neon lights, indoors"
+            },
+            {
+              "cutId": "1-2",
+              "id": 895,
+              "status": "未生成",
+              "note": "成人女性。動画で確認できた当て字プラカードの発想と、公式イラストで目視した配色・モチーフを、オリジナル成人女性のかわいいファッションへ翻訳。ポケモンそのもの、ロゴ、読める文字はプロンプトに入れていない。",
+              "summary": "スツールに座る姿を下から見上げ、水色の透け袖とオレンジの短いベストを主役にする。",
+              "elements": "オレンジ髪ミディアム、青い瞳／半眼、小悪魔な表情、閉口／透け袖に手を添える／オレンジのクロップベスト、白いクロップトップ、水色の透け分離袖、黒プリーツスカート／スツール座り／下から／家電ポップアップ",
+              "caption": "袖の水色、電気みたいに透けてるの。 #AIイラスト #ファッション",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, medium hair, orange hair, lightning bolt hair ornament\n\nBREAK\nmedium breasts, orange cropped vest, white sleeveless crop top, aqua see through detached sleeves, black pleated miniskirt, aqua belt, white sneakers\n\nBREAK\nsitting, stool, knees together, hand on own arm, looking at viewer, electronics store, neon lights, indoors, from below"
+            },
+            {
+              "cutId": "1-3",
+              "id": 896,
+              "status": "未生成",
+              "note": "成人女性。動画で確認できた当て字プラカードの発想と、公式イラストで目視した配色・モチーフを、オリジナル成人女性のかわいいファッションへ翻訳。ポケモンそのもの、ロゴ、読める文字はプロンプトに入れていない。",
+              "summary": "ネオンの通りを振り返り、短いベストと水色の背リボン、透け袖の流れを見せる。",
+              "elements": "オレンジ髪ミディアム、青い瞳／半眼、穏やかな閉口の笑み／肩越しの視線／オレンジのクロップベスト、水色の透け分離袖、黒プリーツスカート、水色の背リボン／歩く／後ろから／夜のネオン通り",
+              "caption": "帰り道まで、ちょっと帯電してる。 #AIイラスト #ファッション",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, orange hair, lightning bolt hair ornament\n\nBREAK\nmedium breasts, orange cropped vest, aqua see through detached sleeves, black pleated miniskirt, aqua back bow, white sneakers\n\nBREAK\nwalking, looking back, city street, neon lights, night, from behind"
+            }
+          ]
+        },
+        {
+          "name": "二音風亜（25）",
+          "cuts": [
+            {
+              "cutId": "2-1",
+              "id": 897,
+              "status": "未生成",
+              "note": "成人女性。動画で確認できた当て字プラカードの発想と、公式イラストで目視した配色・モチーフを、オリジナル成人女性のかわいいファッションへ翻訳。ポケモンそのもの、ロゴ、読める文字はプロンプトに入れていない。",
+              "summary": "白いフリルドレスにピンクの胸リボンと青縁の長いリボンが流れる、カフェテラスの正面。",
+              "elements": "ピンク髪ロング、青い瞳、白い髪リボン／半眼、穏やかな閉口の笑み／長いリボンに指先／白いフリルドレス、肩出し、ピンクの胸リボン、長い白リボン、青いリボン縁、ピンク帯、段スカート／立つ／正面／花のカフェテラス",
+              "caption": "リボンの先まで、今日はごきげん。 #AIイラスト #ファッション",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, pink hair, white hair bow\n\nBREAK\nmedium breasts, bare shoulders, white frilled dress, sweetheart neckline, pink chest bow, long white ribbons, blue ribbon trim, pink sash, layered skirt, pink thighhighs, blue shoes\n\nBREAK\nstanding, holding ribbon, looking at viewer, cafe terrace, flowers, outdoors, daytime"
+            },
+            {
+              "cutId": "2-2",
+              "id": 898,
+              "status": "未生成",
+              "note": "成人女性。動画で確認できた当て字プラカードの発想と、公式イラストで目視した配色・モチーフを、オリジナル成人女性のかわいいファッションへ翻訳。ポケモンそのもの、ロゴ、読める文字はプロンプトに入れていない。",
+              "summary": "椅子に座る姿を上から見て、膝へ流れる長いリボンと段フリルを近づける。",
+              "elements": "ピンク髪ロング、青い瞳／半眼、火照り、閉口／膝のリボンに手／白いフリルドレス、ピンクの胸リボン、長い白リボン、青い縁、段スカート／椅子座り／上から／カフェテラス",
+              "caption": "座るとリボンが、膝で休むの。 #AIイラスト #ファッション",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, blush, closed mouth, long hair, pink hair, white hair bow\n\nBREAK\nmedium breasts, bare shoulders, white frilled dress, pink chest bow, long white ribbons, blue ribbon trim, layered skirt, pink thighhighs\n\nBREAK\nsitting, chair, hand on own lap, looking at viewer, cafe terrace, flowers, outdoors, from above"
+            },
+            {
+              "cutId": "2-3",
+              "id": 899,
+              "status": "未生成",
+              "note": "成人女性。動画で確認できた当て字プラカードの発想と、公式イラストで目視した配色・モチーフを、オリジナル成人女性のかわいいファッションへ翻訳。ポケモンそのもの、ロゴ、読める文字はプロンプトに入れていない。",
+              "summary": "花の通りを歩く横顔で、青い先端の長いリボンと段スカートの揺れを見せる。",
+              "elements": "ピンク髪ロング、青い瞳／半眼、自信げな閉口の笑み／裾を少し持つ／白いフリルドレス、ピンク帯、長い白リボン、青い縁、段スカート、青い靴／歩く／横から／花の通り",
+              "caption": "横から見ても、リボンが先に歩いてる。 #AIイラスト #ファッション",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, pink hair, white hair bow\n\nBREAK\nmedium breasts, bare shoulders, white frilled dress, pink sash, long white ribbons, blue ribbon trim, layered skirt, pink thighhighs, blue shoes\n\nBREAK\nwalking, profile, holding skirt, wind, flower street, outdoors, daytime, from side"
+            }
+          ]
+        },
+        {
+          "name": "真穂一歩（27）",
+          "cuts": [
+            {
+              "cutId": "3-1",
+              "id": 900,
+              "status": "未生成",
+              "note": "成人女性。動画で確認できた当て字プラカードの発想と、公式イラストで目視した配色・モチーフを、オリジナル成人女性のかわいいファッションへ翻訳。ポケモンそのもの、ロゴ、読める文字はプロンプトに入れていない。",
+              "summary": "象牙色の段ドレスにピンクの波フリルと苺飾りを重ねた、パティスリーの正面。",
+              "elements": "金髪ロングウェーブ、赤い瞳、苺の髪飾り／半眼、穏やかな閉口の笑み／赤い帯リボンに指先／象牙色の段ドレス、丸い短袖、ピンクフリル縁、赤い帯リボン、苺ブローチ、白い靴下、赤い靴／立つ／正面／パティスリー",
+              "caption": "クリームの段々、崩れないように歩くね。 #AIイラスト #ファッション",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair, strawberry hair ornament\n\nBREAK\nmedium breasts, ivory tiered dress, puffy short sleeves, pink frill trim, red ribbon sash, strawberry brooch, layered skirt, white socks, red mary janes\n\nBREAK\nstanding, hand on own sash, looking at viewer, bakery, display case, indoors"
+            },
+            {
+              "cutId": "3-2",
+              "id": 901,
+              "status": "未生成",
+              "note": "成人女性。動画で確認できた当て字プラカードの発想と、公式イラストで目視した配色・モチーフを、オリジナル成人女性のかわいいファッションへ翻訳。ポケモンそのもの、ロゴ、読める文字はプロンプトに入れていない。",
+              "summary": "カフェテーブルに座る姿を上から見て、丸い袖と苺飾り、段フリルを主役にする。",
+              "elements": "金髪ロングウェーブ、赤い瞳／半眼、眠たげ、閉口／頬に手／象牙色の段ドレス、丸い短袖、ピンクフリル、苺ブローチ、赤い帯／椅子座り／上から／パティスリー",
+              "caption": "上から見ると、袖までホイップみたい。 #AIイラスト #ファッション",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, pupil, eyelashes, half-closed eyes, sleepy, closed mouth, long hair, wavy hair, blonde hair, strawberry hair ornament\n\nBREAK\nmedium breasts, ivory tiered dress, puffy short sleeves, pink frill trim, red ribbon sash, strawberry brooch, layered skirt\n\nBREAK\nsitting, chair, table, hand on own cheek, looking at viewer, bakery, indoors, from above"
+            },
+            {
+              "cutId": "3-3",
+              "id": 902,
+              "status": "未生成",
+              "note": "成人女性。動画で確認できた当て字プラカードの発想と、公式イラストで目視した配色・モチーフを、オリジナル成人女性のかわいいファッションへ翻訳。ポケモンそのもの、ロゴ、読める文字はプロンプトに入れていない。",
+              "summary": "振り返る後ろ姿で、大きな赤い背リボンと象牙色の段スカートを見せる。",
+              "elements": "金髪ロングウェーブ、赤い瞳／半眼、小悪魔な表情、閉口／肩越しの視線／象牙色の段ドレス、丸い短袖、ピンクフリル、大きな赤い背リボン、赤い靴／立つ／後ろから／パティスリーの入口",
+              "caption": "後ろの苺色も、ちゃんと見て。 #AIイラスト #ファッション",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, red eyes, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, long hair, wavy hair, blonde hair, strawberry hair ornament\n\nBREAK\nmedium breasts, ivory tiered dress, puffy short sleeves, pink frill trim, large red back bow, layered skirt, white socks, red mary janes\n\nBREAK\nstanding, looking back, bakery entrance, flowers, daytime, from behind"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "左右で答えが違う、曲線と斜め紐とねじりのランジェリー（ストック）",
       "date": "2026-12-17",
