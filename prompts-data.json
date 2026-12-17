@@ -1,7 +1,118 @@
 {
-  "total": 749,
+  "total": 758,
   "generated": 641,
   "sets": [
+    {
+      "theme": "モコモコの縁と透ける際、ファーとボアと起毛のランジェリー",
+      "date": "2026-12-17",
+      "characters": [
+        {
+          "name": "ネーヴェ（27）",
+          "cuts": [
+            {
+              "cutId": "1-1",
+              "id": 903,
+              "status": "未生成",
+              "note": "成人女性。モコモコ素材をランジェリー構造へ組み込んだユーザー指定セット。",
+              "summary": "深紅の透けメッシュをクリーム色のファーが深いVに縁取り、分離したモコモコ袖まで見せる正面。",
+              "elements": "金髪ロングウェーブ、青い瞳、雪結晶の髪飾り／半眼、自信げな閉口の笑み／ファー縁に指先／深紅の透けメッシュボディスーツ、クリーム色ファー縁、深い襟元、ファーの分離袖、ハイレグ、ガーター、クリーム色サイハイ／立つ／正面／暖炉のある山小屋",
+              "caption": "暖かいのは縁だけ。中は透けてるよ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, wavy hair, blonde hair, snowflake hair ornament\n\nBREAK\nlarge breasts, cleavage, dark red mesh bodysuit, see through, cream fur trim, plunging neckline, cream fur detached sleeves, highleg, garter straps, cream thighhighs\n\nBREAK\nstanding, hand on own chest, looking at viewer, fireplace, wooden cabin, indoors, warm lighting"
+            },
+            {
+              "cutId": "1-2",
+              "id": 904,
+              "status": "未生成",
+              "note": "成人女性。モコモコ素材をランジェリー構造へ組み込んだユーザー指定セット。",
+              "summary": "絨毯に跪いて前傾し、ファー縁の厚みと透ける胸元の近さを見下ろす。",
+              "elements": "金髪ロングウェーブ、青い瞳／半眼、火照り、閉口／絨毯に手／深紅の透けボディスーツ、ファー縁、ファー分離袖、ハイレグ／跪いて前傾／上から／暖炉前の絨毯",
+              "caption": "上から見ると、モコモコが一番近いね。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, blush, closed mouth, long hair, wavy hair, blonde hair, snowflake hair ornament\n\nBREAK\nlarge breasts, cleavage, dark red mesh bodysuit, see through, cream fur trim, plunging neckline, cream fur detached sleeves, highleg, garter straps\n\nBREAK\nkneeling, leaning forward, hand on floor, looking at viewer, rug, fireplace, wooden cabin, indoors, from above"
+            },
+            {
+              "cutId": "1-3",
+              "id": 905,
+              "status": "未生成",
+              "note": "成人女性。モコモコ素材をランジェリー構造へ組み込んだユーザー指定セット。",
+              "summary": "床に座って振り返り、開いた背中を回るファー縁と分離袖を見せる。",
+              "elements": "金髪ロングウェーブ、青い瞳／半眼、眠たげ、閉口／肩越しの視線／深紅の透けボディスーツ、背中開き、ファー縁、ファー分離袖、ガーター／横座り／後ろから／暖炉のある山小屋",
+              "caption": "後ろは開いてるから、袖だけ暖かいの。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, blue eyes, pupil, eyelashes, half-closed eyes, sleepy, closed mouth, long hair, wavy hair, blonde hair, snowflake hair ornament\n\nBREAK\nlarge breasts, bare back, dark red mesh bodysuit, see through, backless outfit, cream fur trim, cream fur detached sleeves, highleg, garter straps, cream thighhighs\n\nBREAK\nsitting, looking back, rug, fireplace, wooden cabin, indoors, warm lighting, from behind"
+            }
+          ]
+        },
+        {
+          "name": "ヴィルマ（25）",
+          "cuts": [
+            {
+              "cutId": "2-1",
+              "id": 906,
+              "status": "未生成",
+              "note": "成人女性。モコモコ素材をランジェリー構造へ組み込んだユーザー指定セット。",
+              "summary": "フード付きの短いミントボアベストを前開きにし、黒レース上下との温度差を見せる正面。",
+              "elements": "黒髪ボブ、緑の瞳／半眼、小悪魔な表情、閉口／ベストの前立てを持つ／ミントのボアクロップベスト、フード、前開き、黒レースブラ、黒レースパンティ、ガーターベルト、黒サイハイ／椅子座り／正面／雪の窓辺",
+              "caption": "ベストは短いし、前も閉まらないよ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, bob cut, black hair\n\nBREAK\nmedium breasts, cleavage, mint fluffy cropped vest, hood up, open vest, fur collar, black lace bra, black lace panties, black garter belt, black thighhighs\n\nBREAK\nsitting, chair, holding clothes, looking at viewer, window, snow outside, lodge, indoors"
+            },
+            {
+              "cutId": "2-2",
+              "id": 907,
+              "status": "未生成",
+              "note": "成人女性。モコモコ素材をランジェリー構造へ組み込んだユーザー指定セット。",
+              "summary": "少し前傾した立ち姿を見上げ、ボアの裾から黒レースとガーターの際へ視線を落とす。",
+              "elements": "黒髪ボブ、緑の瞳／半眼、自信げな閉口の笑み／腰に手／ミントボアベスト、フード、黒レース上下、ガーター／前傾して立つ／下から／山荘のラウンジ",
+              "caption": "見上げるほど、ベストの短さが分かるでしょ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, bob cut, black hair\n\nBREAK\nmedium breasts, cleavage, mint fluffy cropped vest, hood up, open vest, black lace bra, black lace panties, garter straps, black thighhighs\n\nBREAK\nstanding, leaning forward, hand on own hip, looking at viewer, lodge, wooden wall, indoors, dutch angle, from below"
+            },
+            {
+              "cutId": "2-3",
+              "id": 908,
+              "status": "未生成",
+              "note": "成人女性。モコモコ素材をランジェリー構造へ組み込んだユーザー指定セット。",
+              "summary": "膝を立てて座る横顔で、フードとボアの丸み、細いガーターの対比を見せる。",
+              "elements": "黒髪ボブ、緑の瞳／半眼、穏やかな閉口の笑み／膝に肘／ミントボアベスト、フード、黒レース上下、ガーター／膝立て座り／横から／雪の窓辺",
+              "caption": "横からだと、丸いのはベストだけだね。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, green eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, black hair\n\nBREAK\nmedium breasts, mint fluffy cropped vest, hood up, open vest, black lace bra, black lace panties, garter straps, black thighhighs\n\nBREAK\nsitting, profile, knees up, chin rest, looking at viewer, window, snow outside, lodge, indoors, from side"
+            }
+          ]
+        },
+        {
+          "name": "ティルダ（26）",
+          "cuts": [
+            {
+              "cutId": "3-1",
+              "id": 909,
+              "status": "未生成",
+              "note": "成人女性。モコモコ素材をランジェリー構造へ組み込んだユーザー指定セット。",
+              "summary": "桃色の起毛キャミソールの下で白い透けオーバースカートが開き、レースの際とレッグウォーマーまで見せる正面。",
+              "elements": "赤髪ミディアム、茶色の瞳、白いリボンの髪飾り／半眼、汗、閉口／透け裾に指先／桃色の起毛クロップキャミソール、細紐、白い透けオーバースカート、白レースパンティ、ガーター、桃色レッグウォーマー／床座り／正面／寝室",
+              "caption": "上はモコモコ、下は透けてるの。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, pupil, eyelashes, half-closed eyes, sweat, closed mouth, medium hair, wavy hair, red hair, white hair ribbon\n\nBREAK\nmedium breasts, cleavage, pink fuzzy cropped camisole, spaghetti straps, white see through overskirt, open front skirt, white lace panties, garter straps, pink leg warmers\n\nBREAK\nsitting, hand on own thigh, looking at viewer, bedroom, bed, indoors, soft lighting"
+            },
+            {
+              "cutId": "3-2",
+              "id": 910,
+              "status": "未生成",
+              "note": "成人女性。モコモコ素材をランジェリー構造へ組み込んだユーザー指定セット。",
+              "summary": "ベッドに仰向けになり、起毛の面と広がる透け裾、レッグウォーマーを見下ろす。",
+              "elements": "赤髪ミディアム、茶色の瞳／半眼、穏やかな閉口の笑み／髪に手／桃色起毛キャミソール、白い透けオーバースカート、白レースパンティ、レッグウォーマー／仰向け、膝立て／上から／ベッド",
+              "caption": "寝転がると、透ける裾だけ広がるね。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, wavy hair, red hair, white hair ribbon\n\nBREAK\nmedium breasts, pink fuzzy cropped camisole, spaghetti straps, white see through overskirt, white lace panties, pink leg warmers\n\nBREAK\non back, on bed, knees up, hand in own hair, looking at viewer, bedroom, indoors, soft lighting, from above"
+            },
+            {
+              "cutId": "3-3",
+              "id": 911,
+              "status": "未生成",
+              "note": "成人女性。モコモコ素材をランジェリー構造へ組み込んだユーザー指定セット。",
+              "summary": "ベッドの上で跪いて振り返り、細紐の背中と透け裾、モコモコの脚を見せる。",
+              "elements": "赤髪ミディアム、茶色の瞳／半眼、小悪魔な表情、閉口／肩越しの視線／桃色起毛キャミソール、細紐、白い透けオーバースカート、ガーター、レッグウォーマー／跪く／後ろから／寝室",
+              "caption": "後ろは細紐だけ。脚は暖かいよ。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 1girl, solo, (peach skin:0.5), light makeup, brown eyes, pupil, eyelashes, half-closed eyes, naughty face, closed mouth, medium hair, wavy hair, red hair, white hair ribbon\n\nBREAK\nmedium breasts, bare back, pink fuzzy cropped camisole, spaghetti straps, white see through overskirt, white lace panties, garter straps, pink leg warmers\n\nBREAK\nkneeling, on bed, looking back, bedroom, indoors, soft lighting, from behind"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "当て字の名札、電気とリボンとホイップのファッション",
       "date": "2026-12-17",
