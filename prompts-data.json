@@ -1,7 +1,48 @@
 {
-  "total": 803,
+  "total": 806,
   "generated": 641,
   "sets": [
+    {
+      "theme": "甘く甘く溶けてく、二人で重なる砂糖のデュエット（2人組）",
+      "date": "2026-12-21",
+      "characters": [
+        {
+          "name": "ブランシュ（27）＆カネル（26）",
+          "cuts": [
+            {
+              "cutId": "1-1",
+              "id": 957,
+              "status": "未生成",
+              "note": "成人女性2名。初星学園「SUGAR FLAVOR」の歌全体（レトロでキャッチーなデュエット、二つの声のハーモニー、甘く溶ける歌詞のモチーフ）から着想し、登場人物・歌詞・衣装は再現していない。2人書式は2026-12-14調査の推奨型（共通／人物A／人物B）を使用。左右と属性の割り当てはプロンプトだけでは保証できない。",
+              "summary": "白砂糖と黒糖の二人、手を取り合って並ぶ正面。二つの声が重なる二本のリボンが間で絡む。",
+              "elements": "2人組／金髪ロングウェーブ、青い瞳、白砂糖の結晶と透けるチュール／黒髪ミディアムストレート、赤い瞳、琥珀キャラメルの光沢と垂れ縁／手を取り合う、絡み合う二本のリボン／並んで立つ／正面／レトロ喫茶、レコード",
+              "caption": "二人で歌えば、甘さは二重になる。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 2girls, duo, (peach skin:0.5), light makeup, side-by-side, standing, holding hands, intertwined ribbons, looking at viewer, retro cafe, indoors, vinyl record\n\nBREAK\nblue eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair, crystal hair ornament, large breasts, white glossy satin bra, crystal bead trim, white lace panties, translucent tulle overskirt, crystal bead fringe\n\nBREAK\nred eyes, pupil, eyelashes, half-closed eyes, smug smile, closed mouth, medium hair, straight hair, black hair, cherry hair ornament, medium breasts, amber glossy caramel bra, drip trim, black lace panties, glossy ribbon sash, garter straps"
+            },
+            {
+              "cutId": "1-2",
+              "id": 958,
+              "status": "未生成",
+              "note": "成人女性2名。初星学園「SUGAR FLAVOR」の歌全体（レトロでキャッチーなデュエット、二つの声のハーモニー、甘く溶ける歌詞のモチーフ）から着想し、登場人物・歌詞・衣装は再現していない。2人書式は2026-12-14調査の推奨型（共通／人物A／人物B）を使用。左右と属性の割り当てはプロンプトだけでは保証できない。",
+              "summary": "向かい合って頬を寄せ合う二人上から。溶ける裾と砂糖の粒が二人の間に集まる。",
+              "elements": "2人組／白砂糖、結晶ビーズの房／黒糖、垂れ縁とリボンの帯／向かい合う、目を合わせる、頬寄せ、手を取り合う／跪く／上から／レトロ喫茶",
+              "caption": "近づくほど、境目から溶けていく。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 2girls, duo, (peach skin:0.5), light makeup, facing each other, eye contact, cheek to cheek, holding hands, kneeling, retro cafe, indoors, from above\n\nBREAK\nblue eyes, pupil, eyelashes, half-closed eyes, embarrassed, closed mouth, long hair, wavy hair, blonde hair, crystal hair ornament, large breasts, white glossy satin bra, crystal bead trim, translucent tulle overskirt, crystal bead fringe\n\nBREAK\nred eyes, pupil, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, straight hair, black hair, cherry hair ornament, medium breasts, amber glossy caramel bra, drip trim, glossy ribbon sash"
+            },
+            {
+              "cutId": "1-3",
+              "id": 959,
+              "status": "未生成",
+              "note": "成人女性2名。初星学園「SUGAR FLAVOR」の歌全体（レトロでキャッチーなデュエット、二つの声のハーモニー、甘く溶ける歌詞のモチーフ）から着想し、登場人物・歌詞・衣装は再現していない。2人書式は2026-12-14調査の推奨型（共通／人物A／人物B）を使用。左右と属性の割り当てはプロンプトだけでは保証できない。",
+              "summary": "背中合わせに振り返る二人後ろから。白と琥珀のドレープが背中で交差する。",
+              "elements": "2人組／白砂糖、背中の開きと結晶ビーズの房／黒糖、背中のリボンと垂れ縁／背中合わせ、振り返る／後ろから／レトロ喫茶、ジュークボックス",
+              "caption": "背中同士でも、甘さは重なってる。 #AIイラスト #ランジェリー",
+              "prompt": "(masterpiece,absurdres,highres,best quality,8K),(cute illustration), 2girls, duo, (peach skin:0.5), light makeup, back-to-back, standing, looking back, looking at viewer, retro cafe, indoors, jukebox, from behind\n\nBREAK\nblue eyes, pupil, eyelashes, half-closed eyes, closed mouth, long hair, wavy hair, blonde hair, crystal hair ornament, bare back, white glossy satin bra, back straps, white lace panties, translucent tulle overskirt, crystal bead fringe\n\nBREAK\nred eyes, pupil, eyelashes, half-closed eyes, closed mouth, medium hair, straight hair, black hair, cherry hair ornament, bare back, amber glossy caramel bra, drip trim, black lace panties, long ribbon"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "甘く甘く溶けてく、レトロなデュエットの砂糖ランジェリー",
       "date": "2026-12-21",
