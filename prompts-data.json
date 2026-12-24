@@ -1,7 +1,118 @@
 {
-  "total": 842,
+  "total": 851,
   "generated": 641,
   "sets": [
+    {
+      "theme": "白ファーの縁取りと雪の灯り、聖夜のランジェリー",
+      "date": "2026-12-24",
+      "characters": [
+        {
+          "name": "キャロル（27）",
+          "cuts": [
+            {
+              "cutId": 996,
+              "id": 996,
+              "status": "未生成",
+              "note": "成人女性の創作キャラクター。クリスマスの夜のリビングで過ごす、聖夜のランジェリー。口は全カット閉口。",
+              "summary": "ツリーの横でオーナメントを指先に吊るし、赤ベルベットに白ファーのサンタランジェリーで立つ。",
+              "elements": "金髪ロングウェーブ、青い瞳、赤リボンの髪飾り／半眼、アンニュイ、閉口／赤ベルベットのブラ、白ファーの縁取り、白レースパンティ、赤ガーターベルト、白サイハイ／オーナメントを吊るす／立つ／正面／リビング、クリスマスツリー、暖炉、夜",
+              "caption": "聖なる夜に、いちばん甘い飾りは私。 #AIイラスト #クリスマス",
+              "prompt": "1girl, solo, light makeup, blue eyes, iris, pupils, eyelashes, half-closed eyes, ennui, closed mouth, long hair, wavy hair, blonde hair, red ribbon hair ornament\n\nBREAK\nlarge breasts, red velvet bra, white fur trim, gold bell, white lace panties, red garter belt, white thighhighs\n\nBREAK\nstanding, holding ornament, looking at viewer, living room, christmas tree, fireplace, indoors, night"
+            },
+            {
+              "cutId": 997,
+              "id": 997,
+              "status": "未生成",
+              "note": "成人女性の創作キャラクター。クリスマスの夜のリビングで過ごす、聖夜のランジェリー。口は全カット閉口。",
+              "summary": "暖炉前のソファに座り、膝のプレゼントのリボンをほどきかける。",
+              "elements": "金髪ロングウェーブ、青い瞳／半眼、汗、閉口／赤ベルベットのブラ、白ファー、白サイハイ／ソファに座る、リボンをほどく／下から／リビング、暖炉、ソファ、夜",
+              "caption": "リボンをほどくのは、プレゼントだけじゃないかも。 #AIイラスト #クリスマス",
+              "prompt": "1girl, solo, light makeup, blue eyes, iris, pupils, eyelashes, half-closed eyes, sweat, closed mouth, long hair, wavy hair, blonde hair, red ribbon hair ornament\n\nBREAK\nlarge breasts, red velvet bra, white fur trim, white lace panties, red garter belt, white thighhighs\n\nBREAK\nsitting, on sofa, holding gift box, untying ribbon, looking at viewer, living room, fireplace, indoors, night, from below"
+            },
+            {
+              "cutId": 998,
+              "id": 998,
+              "status": "未生成",
+              "note": "成人女性の創作キャラクター。クリスマスの夜のリビングで過ごす、聖夜のランジェリー。口は全カット閉口。",
+              "summary": "ツリーに背を向けてオーナメントを飾りながら、肩越しに振り返る。",
+              "elements": "金髪ロングウェーブ、青い瞳／半眼、閉口／赤ベルベットのブラ、背中のファー縁取り、白サイハイ／ツリーに飾り付け、振り返る／後ろから／リビング、クリスマスツリー、夜",
+              "caption": "背中からでも、視線はちゃんと届いてる。 #AIイラスト #クリスマス",
+              "prompt": "1girl, solo, light makeup, blue eyes, iris, pupils, eyelashes, half-closed eyes, ennui, closed mouth, long hair, wavy hair, blonde hair, red ribbon hair ornament\n\nBREAK\nlarge breasts, bare back, red velvet bra, white fur trim, white lace panties, red garter belt, white thighhighs\n\nBREAK\nstanding, decorating christmas tree, looking back, living room, christmas tree, indoors, night, from behind"
+            }
+          ]
+        },
+        {
+          "name": "ホリー（26）",
+          "cuts": [
+            {
+              "cutId": 999,
+              "id": 999,
+              "status": "未生成",
+              "note": "成人女性の創作キャラクター。クリスマスの夜のリビングで過ごす、聖夜のランジェリー。口は全カット閉口。",
+              "summary": "プレゼントを胸元に抱え、緑ベルベットに金の編み上げのランジェリーで立つ。",
+              "elements": "茶髪ミディアム、緑の瞳、柊の髪飾り／半眼、微笑み、閉口／緑ベルベットのブラ、金のリボン編み上げ、緑レースパンティ／プレゼントを抱える／立つ／正面／リビング、プレゼントの山、ツリー、夜",
+              "caption": "今年のプレゼントは、開ける前からドキドキするやつ。 #AIイラスト #クリスマス",
+              "prompt": "1girl, solo, light makeup, green eyes, iris, pupils, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, brown hair, holly hair ornament\n\nBREAK\nmedium breasts, green velvet bra, gold ribbon lacing, gold trim, green lace panties, green garter belt, black thighhighs\n\nBREAK\nstanding, holding gift box, against chest, looking at viewer, living room, pile of gifts, christmas tree, indoors, night"
+            },
+            {
+              "cutId": 1000,
+              "id": 1000,
+              "status": "未生成",
+              "note": "成人女性の創作キャラクター。クリスマスの夜のリビングで過ごす、聖夜のランジェリー。口は全カット閉口。",
+              "summary": "床に座って大きなプレゼントのリボンを引き、裾から編み上げが見える。",
+              "elements": "茶髪ミディアム、緑の瞳／半眼、汗、閉口／緑ベルベットのブラ、金の編み上げ、黒サイハイ／床に座る、リボンを引く／上から／リビング、プレゼント、ラグ、夜",
+              "caption": "大きな箱ほど、中身への期待が膨らむ。 #AIイラスト #クリスマス",
+              "prompt": "1girl, solo, light makeup, green eyes, iris, pupils, eyelashes, half-closed eyes, sweat, closed mouth, medium hair, brown hair, holly hair ornament\n\nBREAK\nmedium breasts, green velvet bra, gold ribbon lacing, green lace panties, green garter belt, black thighhighs\n\nBREAK\nsitting, on floor, pulling ribbon, gift box, looking at viewer, living room, rug, christmas tree, indoors, night, from above"
+            },
+            {
+              "cutId": 1001,
+              "id": 1001,
+              "status": "未生成",
+              "note": "成人女性の創作キャラクター。クリスマスの夜のリビングで過ごす、聖夜のランジェリー。口は全カット閉口。",
+              "summary": "窓辺でマグカップを両手に持ち、横顔で雪化粧の外を眺める。",
+              "elements": "茶髪ミディアム、緑の瞳／半眼、アンニュイ、閉口／緑ベルベットのブラ、金の編み上げ／窓辺に立つ、マグカップを持つ／横から、横顔／リビング、窓、雪、夜",
+              "caption": "雪の夜は、温かい飲み物と静かな時間が似合う。 #AIイラスト #クリスマス",
+              "prompt": "1girl, solo, light makeup, green eyes, iris, pupils, eyelashes, half-closed eyes, ennui, closed mouth, medium hair, brown hair, holly hair ornament\n\nBREAK\nmedium breasts, green velvet bra, gold ribbon lacing, gold trim, green lace panties\n\nBREAK\nstanding, holding mug, looking out window, living room, window, snow, night, indoors, profile, from side"
+            }
+          ]
+        },
+        {
+          "name": "ニコラ（25）",
+          "cuts": [
+            {
+              "cutId": 1002,
+              "id": 1002,
+              "status": "未生成",
+              "note": "成人女性の創作キャラクター。クリスマスの夜のリビングで過ごす、聖夜のランジェリー。口は全カット閉口。",
+              "summary": "スノードームを両手で持ち、白と銀の雪ランジェリーで立つ。",
+              "elements": "銀髪ロングストレート、紫の瞳、雪の結晶の髪飾り／半眼、アンニュイ、閉口／白サテンのブラ、銀の結晶刺繍、白ファーの縁取り、白サイハイ／スノードームを持つ／立つ／正面／リビング、窓、雪、夜",
+              "caption": "小さな雪の世界を、両手で守るみたいに。 #AIイラスト #クリスマス",
+              "prompt": "1girl, solo, light makeup, purple eyes, iris, pupils, eyelashes, half-closed eyes, ennui, closed mouth, long hair, straight hair, grey hair, snowflake hair ornament\n\nBREAK\nmedium breasts, white satin bra, silver snowflake embroidery, white fur trim, white lace panties, white garter belt, white thighhighs\n\nBREAK\nstanding, holding snow globe, looking at viewer, living room, window, snow, night, indoors"
+            },
+            {
+              "cutId": 1003,
+              "id": 1003,
+              "status": "未生成",
+              "note": "成人女性の創作キャラクター。クリスマスの夜のリビングで過ごす、聖夜のランジェリー。口は全カット閉口。",
+              "summary": "ベッドに跪いてランタンの明かりに手をかざし、雪の窓を背にする。",
+              "elements": "銀髪ロングストレート、紫の瞳／半眼、涙目、閉口／白サテンのブラ、白ファー、白サイハイ／ベッドに跪く、ランタンに手をかざす／上から／寝室、ベッド、窓、雪、夜",
+              "caption": "ランタンの灯りが、雪より先に頬を温める。 #AIイラスト #クリスマス",
+              "prompt": "1girl, solo, light makeup, purple eyes, iris, pupils, eyelashes, half-closed eyes, teary eyes, closed mouth, long hair, straight hair, grey hair, snowflake hair ornament\n\nBREAK\nmedium breasts, white satin bra, silver snowflake embroidery, white fur trim, white lace panties, white garter belt, white thighhighs\n\nBREAK\nkneeling, on bed, holding lantern, looking at viewer, bedroom, bed, window, snow, night, indoors, from above"
+            },
+            {
+              "cutId": 1004,
+              "id": 1004,
+              "status": "未生成",
+              "note": "成人女性の創作キャラクター。クリスマスの夜のリビングで過ごす、聖夜のランジェリー。口は全カット閉口。",
+              "summary": "窓の前に背を向けて立ち、雪を見ながら肩越しに振り返る。",
+              "elements": "銀髪ロングストレート、紫の瞳／半眼、閉口／白サテンのブラ、背中のファー縁取り、白サイハイ／窓の前に立つ、振り返る／後ろから／リビング、窓、雪、夜",
+              "caption": "雪の静けさの中で、振り返る理由はひとつだけ。 #AIイラスト #クリスマス",
+              "prompt": "1girl, solo, light makeup, purple eyes, iris, pupils, eyelashes, half-closed eyes, ennui, closed mouth, long hair, straight hair, grey hair, snowflake hair ornament\n\nBREAK\nmedium breasts, bare back, white satin bra, white fur trim, white lace panties, white garter belt, white thighhighs\n\nBREAK\nstanding, at window, looking back, living room, window, snow, night, indoors, from behind"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "異世界陵辱、折れた三つの誇り",
       "date": "2026-12-24",
