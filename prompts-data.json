@@ -1,5 +1,5 @@
 {
-  "total": 923,
+  "total": 929,
   "generated": 650,
   "sets": [
     {
@@ -11379,6 +11379,26 @@
               "id": 1070,
               "status": "生成済み",
               "note": "成人女性。2027年（未年）の干支・羊モチーフ。設計軸：モチーフ=羊毛フリースと鈴／シルエット=ベビードール／構造=胸元のフリース帯とチュールの層ドレープ／素材=フリース×透けるチュール／色=生成り白＋金の鈴。フラグ：fur trim系は振れが大きい既知傾向、sheep earsはモデル側の効き未検証。"
+            },
+            {
+              "cutId": "1-4",
+              "id": 1077,
+              "status": "未生成",
+              "note": "成人女性。2027年（未年）の干支・羊モチーフ。設計軸：モチーフ=羊毛フリースと鈴／シルエット=ベビードール／構造=胸元のフリース帯とチュールの層ドレープ／素材=フリース×透けるチュール／色=生成り白＋金の鈴。フラグ：fur trim系は振れが大きい既知傾向、sheep earsはモデル側の効き未検証。",
+              "summary": "畳に跪いて絵馬を両手に持つ謹賀新年カット。門松と梅で年始の空気に。",
+              "elements": "金髪ロングウェーブ、羊耳、巻き角／琥珀の瞳、半眼、微笑み、閉口／絵馬を両手で持つ／生成りのフリースベビードール、ファートリム、透けチュールスカート、長袖、生成りのレースパンティ、白サイハイ、鈴カラー／畳に跪く／正面／和室、門松、梅",
+              "caption": "謹賀新年🎍 絵馬に願いを込めて、今年もよろしくね🐑 #AIイラスト #ランジェリー",
+              "prompt": "1girl, solo, light makeup, amber eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair, sheep ears, curved horns, animal ear fluff\n\nBREAK\nlarge breasts, cleavage, cream white fleece babydoll, fur trim, see through, tulle skirt, long sleeves, cream white lace panties, white thighhighs, collar, neck bell\n\nBREAK\nkneeling, holding ema, looking at viewer, indoors, japanese room, tatami mat, kadomatsu, plum blossoms"
+            },
+            {
+              "cutId": "1-5",
+              "id": 1078,
+              "status": "未生成",
+              "note": "成人女性。2027年（未年）の干支・羊モチーフ。設計軸：モチーフ=羊毛フリースと鈴／シルエット=ベビードール／構造=胸元のフリース帯とチュールの層ドレープ／素材=フリース×透けるチュール／色=生成り白＋金の鈴。フラグ：fur trim系は振れが大きい既知傾向、sheep earsはモデル側の効き未検証。",
+              "summary": "メガホンを口元に当てて「メェー」と鳴くカット。口元はメガホンで隠れる。",
+              "elements": "金髪ロングウェーブ、羊耳、巻き角／琥珀の瞳、半眼、微笑み、閉口／メガホンを口元へ、頭を傾ける／生成りのフリースベビードール、ファートリム、透けチュールスカート、長袖、生成りのレースパンティ、白サイハイ、鈴カラー／立つ／正面／白背景",
+              "caption": "メェー！ 新年のご挨拶は大きな声で🐑 #AIイラスト #ランジェリー",
+              "prompt": "1girl, solo, light makeup, amber eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, long hair, wavy hair, blonde hair, sheep ears, curved horns, animal ear fluff\n\nBREAK\nlarge breasts, cleavage, cream white fleece babydoll, fur trim, see through, tulle skirt, long sleeves, cream white lace panties, white thighhighs, collar, neck bell\n\nBREAK\nstanding, holding megaphone, head tilt, looking at viewer, white background, simple background"
             }
           ]
         },
@@ -11414,6 +11434,26 @@
               "id": 1073,
               "status": "生成済み",
               "note": "成人女性。2027年（未年）の干支・羊モチーフ。設計軸：モチーフ=リボンとフリース／シルエット=ブラ＋パンティ／構造=カップ上の交差ストラップと脇結びパンティ／素材=桃フリース×サテンリボン／色=淡ピンク＋白。フラグ：fur trim系は振れが大きい既知傾向、sheep earsはモデル側の効き未検証。"
+            },
+            {
+              "cutId": "2-4",
+              "id": 1079,
+              "status": "未生成",
+              "note": "成人女性。2027年（未年）の干支・羊モチーフ。設計軸：モチーフ=リボンとフリース／シルエット=ブラ＋パンティ／構造=カップ上の交差ストラップと脇結びパンティ／素材=桃フリース×サテンリボン／色=淡ピンク＋白。フラグ：fur trim系は振れが大きい既知傾向、sheep earsはモデル側の効き未検証。",
+              "summary": "羽子板を両手で前に持つ謹賀新年カット。しめ縄と梅を背景に。",
+              "elements": "桃髪ミディアムウェーブ、羊耳、巻き角、桃リボン／桃の瞳、半眼、微笑み、閉口／羽子板を両手で持つ／桃のフリースブラ、ファートリム、交差ストラップ、胸リボン、桃サテンパンティ、脇結び、白アンクルソックス／立つ／正面／室内、しめ縄、梅",
+              "caption": "羽子板で迎えるお正月。負けたら顔に落書きだからね🐑 #AIイラスト #ランジェリー",
+              "prompt": "1girl, solo, light makeup, pink eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, wavy hair, light pink hair, sheep ears, curved horns, animal ear fluff, pink hair ribbon\n\nBREAK\nmedium breasts, cleavage, pink fleece bra, fur trim, crossed straps, chest ribbon, pink satin panties, side tie panties, ribbon trim, white ankle socks\n\nBREAK\nstanding, holding hagoita, looking at viewer, indoors, living room, shimenawa, plum blossoms"
+            },
+            {
+              "cutId": "2-5",
+              "id": 1080,
+              "status": "未生成",
+              "note": "成人女性。2027年（未年）の干支・羊モチーフ。設計軸：モチーフ=リボンとフリース／シルエット=ブラ＋パンティ／構造=カップ上の交差ストラップと脇結びパンティ／素材=桃フリース×サテンリボン／色=淡ピンク＋白。フラグ：fur trim系は振れが大きい既知傾向、sheep earsはモデル側の効き未検証。",
+              "summary": "ソファで前のめり、両頬に手を添えて「メェ〜」と鳴く感じのカット。閉口のまま仕草で寄せる。",
+              "elements": "桃髪ミディアムウェーブ、羊耳、巻き角、桃リボン／桃の瞳、半眼、微笑み、閉口／両頬に手、頭を傾ける／桃のフリースブラ、ファートリム、交差ストラップ、胸リボン、桃サテンパンティ、脇結び、白アンクルソックス／ソファに座って前のめり／正面／リビング",
+              "caption": "メェ〜って鳴いてみた。羊の挨拶、届いた？🐑 #AIイラスト #ランジェリー",
+              "prompt": "1girl, solo, light makeup, pink eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, wavy hair, light pink hair, sheep ears, curved horns, animal ear fluff, pink hair ribbon\n\nBREAK\nmedium breasts, cleavage, pink fleece bra, fur trim, crossed straps, chest ribbon, pink satin panties, side tie panties, ribbon trim, white ankle socks\n\nBREAK\nsitting, on sofa, leaning forward, hands on own cheeks, head tilt, looking at viewer, indoors, living room"
             }
           ]
         },
@@ -11449,6 +11489,26 @@
               "id": 1076,
               "status": "生成済み",
               "note": "成人女性。2027年（未年）の干支・羊モチーフ。設計軸：モチーフ=黒フリースの対比（サフォーク種の黒い顔から）／シルエット=スリップ／構造=胸元と裾の黒ファー帯とデタッチドのレース袖／素材=生成りサテン×黒ファー／色=生成り＋黒。フラグ：fur trim系は振れが大きい既知傾向、sheep earsはモデル側の効き未検証。"
+            },
+            {
+              "cutId": "3-4",
+              "id": 1081,
+              "status": "未生成",
+              "note": "成人女性。2027年（未年）の干支・羊モチーフ。設計軸：モチーフ=黒フリースの対比（サフォーク種の黒い顔から）／シルエット=スリップ／構造=胸元と裾の黒ファー帯とデタッチドのレース袖／素材=生成りサテン×黒ファー／色=生成り＋黒。フラグ：fur trim系は振れが大きい既知傾向、sheep earsはモデル側の効き未検証。",
+              "summary": "鏡餅を載せた盆を持つ謹賀新年カット。得意げな笑みでお供え係。",
+              "elements": "黒髪ロングストレート、羊耳、巻き角／茶の瞳、半眼、得意げな笑み、閉口／鏡餅の盆を持つ／生成りのサテンスリップ、黒ファートリム、細ストラップ、黒レースのデタッチド袖、黒レースパンティ、黒パンスト、鈴カラー／床に座る／正面／和室、畳",
+              "caption": "鏡餅は私が運ぶの。お供え係、任されたから🐑 #AIイラスト #ランジェリー",
+              "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, straight hair, black hair, sheep ears, curved horns, animal ear fluff\n\nBREAK\nmedium breasts, cleavage, cream white satin slip, black fur trim, thin straps, black lace detached sleeves, black lace panties, black pantyhose, collar, neck bell\n\nBREAK\nsitting, on floor, holding tray, kagami mochi, looking at viewer, indoors, japanese room, tatami mat"
+            },
+            {
+              "cutId": "3-5",
+              "id": 1082,
+              "status": "未生成",
+              "note": "成人女性。2027年（未年）の干支・羊モチーフ。設計軸：モチーフ=黒フリースの対比（サフォーク種の黒い顔から）／シルエット=スリップ／構造=胸元と裾の黒ファー帯とデタッチドのレース袖／素材=生成りサテン×黒ファー／色=生成り＋黒。フラグ：fur trim系は振れが大きい既知傾向、sheep earsはモデル側の効き未検証。",
+              "summary": "両手で角（耳）をつかみ、空を見上げて鳴くカット。見上げ画角。",
+              "elements": "黒髪ロングストレート、羊耳、巻き角／茶の瞳、半眼、得意げな笑み、閉口／両手を頭に、見上げる／生成りのサテンスリップ、黒ファートリム、細ストラップ、黒レースのデタッチド袖、黒レースパンティ、黒パンスト、鈴カラー／立つ／見上げ／白背景",
+              "caption": "空に向かってメェー！ 今年の抱負、叫んじゃった🐑 #AIイラスト #ランジェリー",
+              "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, smug smile, closed mouth, long hair, straight hair, black hair, sheep ears, curved horns, animal ear fluff\n\nBREAK\nmedium breasts, cleavage, cream white satin slip, black fur trim, thin straps, black lace detached sleeves, black lace panties, black pantyhose, collar, neck bell\n\nBREAK\nstanding, hands on own head, looking up, head tilt, white background, simple background, from below"
             }
           ]
         }
