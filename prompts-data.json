@@ -12,7 +12,7 @@
             {
               "cutId": "cut1023",
               "id": 1023,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "金の八面体の檻が胸を囲み、頂点の輪で連結される正面。",
               "elements": "金髪ロングウェーブ、青い瞳、結晶の髪飾り／半眼、閉口の自信げな笑み／小さな八面体を指先で持つ／黒メッシュブラ、金の八面体フレーム、連結する金の輪、面晶体ペンダント、黒メッシュパンティ、金具のデタッチドスリーブ、黒サイハイ／立つ／正面／面晶体のアトリエ、夜",
@@ -22,7 +22,7 @@
             {
               "cutId": "cut1024",
               "id": 1024,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "ガラスの台に座る俯瞰で、面晶体の檻と垂れるペンダントを見せる。",
               "elements": "金髪ロングウェーブ、青い瞳、結晶の髪飾り／半眼、誘う閉口笑み／台に座り太ももに手／黒メッシュブラ、金フレーム、面晶体ペンダント、黒サイハイ／座る／上から／面晶体のアトリエ、夜",
@@ -32,7 +32,7 @@
             {
               "cutId": "cut1025",
               "id": 1025,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "横顔の立ち姿で、連結する輪の列とフレームの側面を見せる。",
               "elements": "金髪ロングウェーブ、青い瞳、結晶の髪飾り／半眼、穏やかな閉口笑み、横顔／腰に手／黒メッシュブラ、金フレーム、連結する輪、黒メッシュパンティ、黒サイハイ／立つ／横から、横顔／面晶体のアトリエ、夜",
@@ -47,7 +47,7 @@
             {
               "cutId": "cut1026",
               "id": 1026,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "三角形の面が tessellation 状に連結される長袖トップの正面。",
               "elements": "黒髪ミディアム、紫の瞳、幾何の髪飾り／半眼、誘う閉口笑み／吊られた四面体に手を伸ばす／ガンメタルの三角フレーム長袖トップ、面の連結、四面体のチャーム、紫の結晶、黒レースパンティ、幾何のオーバースカート、グレータイツ／立つ／正面／面晶体のアトリエ、夜",
@@ -57,7 +57,7 @@
             {
               "cutId": "cut1027",
               "id": 1027,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "跪く姿を見上げ、裾の四面体チャームと面の隙間を見せる。",
               "elements": "黒髪ミディアム、紫の瞳、幾何の髪飾り／半眼、照れ、閉口／胸元に手／三角フレーム長袖トップ、四面体チャーム、紫の結晶、グレータイツ／跪く／下から／面晶体のアトリエ、夜",
@@ -67,7 +67,7 @@
             {
               "cutId": "cut1028",
               "id": 1028,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "ソファに座る横姿で、脇を走る面の連結と垂れ飾りを見せる。",
               "elements": "黒髪ミディアム、紫の瞳、幾何の髪飾り／半眼、穏やかな閉口笑み、横顔／膝に手／三角フレームトップ、四面体チャーム、黒レースパンティ、グレータイツ／座る／横から、横顔／面晶体のアトリエ、夜",
@@ -82,7 +82,7 @@
             {
               "cutId": "cut1029",
               "id": 1029,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "滑らかなサテンに、大きな十二面体の結晶ひとつを吊るす正面。",
               "elements": "灰髪ロングストレート、赤い瞳、結晶のヘアピン／半眼、照れ、閉口／胸元に手／白サテンブラ、金のチェーンハーネス、十二面体の結晶ペンダント、結晶ビーズ、白レースパンティ、素足／立つ／正面／面晶体のアトリエ、窓光",
@@ -92,7 +92,7 @@
             {
               "cutId": "cut1030",
               "id": 1030,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "寝台に横たわる俯瞰で、鎖の結節と結晶の転がりを見せる。",
               "elements": "灰髪ロングストレート、赤い瞳、結晶のヘアピン／半眼、眠たげ、閉口／枕に頭／白サテンブラ、チェーンハーネス、十二面体ペンダント、素足／横臥／上から／面晶体のアトリエ、窓光",
@@ -102,7 +102,7 @@
             {
               "cutId": "cut1031",
               "id": 1031,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "",
               "summary": "横顔の立ち姿で、首から腰へ下りる鎖と結晶の位置を見せる。",
               "elements": "灰髪ロングストレート、赤い瞳、結晶のヘアピン／半眼、汗、閉口、横顔／ペンダントに触れる／白サテンブラ、チェーンハーネス、十二面体ペンダント、白レースパンティ、素足／立つ／横から、横顔／面晶体のアトリエ、窓光",
@@ -10909,7 +10909,7 @@
             {
               "cutId": "1-1",
               "id": 1032,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-27で目視した3段パフのプリーツチュール長袖と絞り帯／ボーニングコルセットと花柄オーガンザのバブル裾／平らなローズサテンの三角ブラと太いアンダー帯（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。",
               "summary": "白いプリーツチュールが肩・肘上・手首前で絞られて3段に膨らむ長袖の正面。膨らみ越しに腕が透け、下はバブル裾のベビードールと白レースパンティ。",
               "elements": "金髪ロングウェーブ、白チュールのシュシュ／青の瞳、半眼、アンニュイ、閉口／袖の絞り帯に指先／白レースブラ、3段パフのプリーツチュール長袖、絞り帯、フレア袖口、バブル裾ベビードール、白レースパンティ、白アンクルソックス／立つ／正面／白背景",
@@ -10919,7 +10919,7 @@
             {
               "cutId": "1-2",
               "id": 1033,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-27で目視した3段パフのプリーツチュール長袖と絞り帯／ボーニングコルセットと花柄オーガンザのバブル裾／平らなローズサテンの三角ブラと太いアンダー帯（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。",
               "summary": "椅子に座って見下ろす姿を上から。フレア袖口を片手で広げ、3段パフの膨らみとバブル裾が俯瞰で重なる。",
               "elements": "金髪ロングウェーブ、白チュールのシュシュ／青の瞳、半眼、見下ろす視線、閉口、汗／フレア袖口を広げる／白レースブラ、プリーツチュール長袖、3段パフ、バブル裾ベビードール、白レースパンティ、白アンクルソックス／椅子に座る／上から／アトリエの室内、窓光",
@@ -10929,7 +10929,7 @@
             {
               "cutId": "1-3",
               "id": 1034,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-27で目視した3段パフのプリーツチュール長袖と絞り帯／ボーニングコルセットと花柄オーガンザのバブル裾／平らなローズサテンの三角ブラと太いアンダー帯（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。",
               "summary": "窓辺で横向きに立つ姿。膨らんだ袖の側面の丸みと、透け越しの腕の線が横から読める。",
               "elements": "金髪ロングウェーブ、白チュールのシュシュ／青の瞳、半眼、横顔、穏やかな閉口の笑み／膨らんだ袖に頬を寄せる／白レースブラ、プリーツチュール長袖、3段パフ、バブル裾ベビードール、白レースパンティ、白アンクルソックス／立つ、横向き／横から／アトリエの室内、窓辺",
@@ -10944,7 +10944,7 @@
             {
               "cutId": "2-1",
               "id": 1035,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-27で目視した3段パフのプリーツチュール長袖と絞り帯／ボーニングコルセットと花柄オーガンザのバブル裾／平らなローズサテンの三角ブラと太いアンダー帯（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。",
               "summary": "淡ピンクの花柄オーガンザが腰から大きく膨らむバブルオーバースカートの正面。上はボーニング入りのコルセットブラで密着し、膨らんだ裾の下にピンクレースパンティが覗く。",
               "elements": "薄茶ミディアムウェーブ、ピンクオーガンザの花髪飾り／緑の瞳、半眼、アンニュイ、閉口／バブル裾の縁を持つ／花柄サテンコルセットブラ、ボーニング、花柄オーガンザバブルスカート、膨らむオーバースカート、ピンクレースパンティ、透け長袖、ピンクタイツ／立つ／正面／白背景",
@@ -10954,7 +10954,7 @@
             {
               "cutId": "2-2",
               "id": 1036,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-27で目視した3段パフのプリーツチュール長袖と絞り帯／ボーニングコルセットと花柄オーガンザのバブル裾／平らなローズサテンの三角ブラと太いアンダー帯（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。",
               "summary": "立姿を下から。バブル裾の膨らみが視界の下半分を丸く覆い、透け長袖の軽く膨らむ袖口と見下ろす視線が重なる。",
               "elements": "薄茶ミディアムウェーブ、ピンクオーガンザの花髪飾り／緑の瞳、半眼、見下ろす視線、小悪魔的な閉口の笑み／バブル裾を片手で押さえる／花柄サテンコルセットブラ、花柄オーガンザバブルスカート、ピンクレースパンティ、透け長袖、ピンクタイツ／立つ／下から／アトリエの室内",
@@ -10964,7 +10964,7 @@
             {
               "cutId": "2-3",
               "id": 1037,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-27で目視した3段パフのプリーツチュール長袖と絞り帯／ボーニングコルセットと花柄オーガンザのバブル裾／平らなローズサテンの三角ブラと太いアンダー帯（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。",
               "summary": "ソファに横向きに座る姿。バブルスカートの膨らみが座面へ広がり、側面の丸みとピンクタイツの脚が横から読める。",
               "elements": "薄茶ミディアムウェーブ、ピンクオーガンザの花髪飾り／緑の瞳、半眼、横顔、閉口、眠そう／膨らんだ裾に手を置く／花柄サテンコルセットブラ、花柄オーガンザバブルスカート、ピンクレースパンティ、透け長袖、ピンクタイツ／ソファに座る、横向き／横から／リビングのソファ",
@@ -10979,7 +10979,7 @@
             {
               "cutId": "3-1",
               "id": 1038,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-27で目視した3段パフのプリーツチュール長袖と絞り帯／ボーニングコルセットと花柄オーガンザのバブル裾／平らなローズサテンの三角ブラと太いアンダー帯（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。",
               "summary": "膨らみゼロの平らなローズサテンの三角ブラの正面。光沢のある面が身体へ沿い、太い平らなアンダー帯と細い編み紐の肩紐だけが留め。パンティ脇にだけ小さなオーガンザパフが1個付く。",
               "elements": "黒髪ボブ、ローズサテンのリボンチョーカー／琥珀の瞳、半眼、アンニュイ、閉口／アンダー帯に指先／ローズサテン三角ブラ、光沢サテン、太いアンダー帯、平らなサテン面、細い編み紐ストラップ、ローズサテンパンティ、脇の小さなオーガンザパフ、素足／立つ／正面／白背景",
@@ -10989,7 +10989,7 @@
             {
               "cutId": "3-2",
               "id": 1039,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-27で目視した3段パフのプリーツチュール長袖と絞り帯／ボーニングコルセットと花柄オーガンザのバブル裾／平らなローズサテンの三角ブラと太いアンダー帯（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。",
               "summary": "ソファに横たわる姿を上から。平らなサテン面の光沢が身体の起伏をなぞり、脇の小さなパフだけが丸く浮く。",
               "elements": "黒髪ボブ、ローズサテンのリボンチョーカー／琥珀の瞳、半眼、閉口、重い呼吸／アンダー帯の端を引く／ローズサテン三角ブラ、太いアンダー帯、ローズサテンパンティ、脇の小さなオーガンザパフ、素足／ソファに横たわる／上から／リビングのソファ、夕方の光",
@@ -10999,7 +10999,7 @@
             {
               "cutId": "3-3",
               "id": 1040,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-27で目視した3段パフのプリーツチュール長袖と絞り帯／ボーニングコルセットと花柄オーガンザのバブル裾／平らなローズサテンの三角ブラと太いアンダー帯（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。",
               "summary": "床に跪く横向きの姿。平らなサテンの側面の線と、パンティ脇の小さなパフの丸みが横から対比になる。",
               "elements": "黒髪ボブ、ローズサテンのリボンチョーカー／琥珀の瞳、半眼、横顔、穏やかな閉口の笑み／脇のパフに触れる／ローズサテン三角ブラ、太いアンダー帯、ローズサテンパンティ、脇の小さなオーガンザパフ、素足／跪く、横向き／横から／寝室のベッド脇、ラグの上",
@@ -11024,7 +11024,7 @@
               "caption": "帯は二回交差してるだけなの、三角のとこだけ肌が出てるでしょ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, ennui, closed mouth, long hair, wavy hair, blonde hair, black ribbon hairband\n\nBREAK\nlarge breasts, cleavage, red bra, criss-cross straps, pleats, clothing cutout, see-through sleeves, red lace panties, white knee socks\n\nBREAK\nstanding, fingertips touching crossed wrap band, looking at viewer, white background, simple background",
               "id": 1041,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-28で目視した幅広帯の二重X巻き／ホルターXと前面結び目の垂れ端／放射リブの貝殻カップ（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11034,7 +11034,7 @@
               "caption": "上からだと交差が二つとも見えるよ、端を引くとちょっとだけ締まるの。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, closed mouth, sweat, looking down at viewer, long hair, wavy hair, blonde hair, black ribbon hairband\n\nBREAK\nlarge breasts, cleavage, red bra, criss-cross straps, pleats, clothing cutout, see-through sleeves, red lace panties, white knee socks\n\nBREAK\nsitting on chair, pulling wrap band end with one hand, indoors, atelier, window light, from above",
               "id": 1042,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-28で目視した幅広帯の二重X巻き／ホルターXと前面結び目の垂れ端／放射リブの貝殻カップ（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11044,7 +11044,7 @@
               "caption": "横から見ると帯の重なりが厚く見えるの、端が垂れてるのがポイントだよ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, profile, long hair, wavy hair, blonde hair, black ribbon hairband\n\nBREAK\nlarge breasts, red bra, criss-cross straps, see-through sleeves, red lace panties, white knee socks\n\nBREAK\nsitting on sofa, touching draped band end, indoors, atelier, by the window, from side",
               "id": 1043,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-28で目視した幅広帯の二重X巻き／ホルターXと前面結び目の垂れ端／放射リブの貝殻カップ（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             }
           ]
@@ -11059,7 +11059,7 @@
               "caption": "結び目は前に一つだけ、垂れてる端が揺れるのがかわいいの。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, green eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, light brown hair, white flower hairclip\n\nBREAK\nlarge breasts, cleavage, white bra, halterneck, clothing cutout, white lace panties, black pantyhose\n\nBREAK\nstanding, hands at sides, looking at viewer, white background, simple background, dutch angle",
               "id": 1044,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-28で目視した幅広帯の二重X巻き／ホルターXと前面結び目の垂れ端／放射リブの貝殻カップ（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11069,7 +11069,7 @@
               "caption": "下から見ると垂れてる端が長いの分かるかな、膝まで届いちゃう。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, green eyes, iris, eyelashes, half-closed eyes, closed mouth, heavy breathing, medium hair, light brown hair, white flower hairclip\n\nBREAK\nlarge breasts, white bra, halterneck, white lace panties, black pantyhose\n\nBREAK\nsitting on bed, legs extended, looking at viewer, indoors, bedroom, evening light, from below",
               "id": 1045,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-28で目視した幅広帯の二重X巻き／ホルターXと前面結び目の垂れ端／放射リブの貝殻カップ（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11079,7 +11079,7 @@
               "caption": "横からだと帯が背中の方まで回ってるの見えるでしょ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, green eyes, iris, eyelashes, half-closed eyes, closed mouth, profile, medium hair, light brown hair, white flower hairclip\n\nBREAK\nlarge breasts, white bra, halterneck, white lace panties, black pantyhose\n\nBREAK\nkneeling, one hand on floor, indoors, bedroom, evening light, from side",
               "id": 1046,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-28で目視した幅広帯の二重X巻き／ホルターXと前面結び目の垂れ端／放射リブの貝殻カップ（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             }
           ]
@@ -11094,7 +11094,7 @@
               "caption": "カップの線、全部中心から広がってるの。巻く帯とは逆の作りだよ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, purple eyes, iris, eyelashes, half-closed eyes, ennui, closed mouth, long hair, straight hair, black hair, gold shell charm hairpin\n\nBREAK\nlarge breasts, cleavage, gold bra, shell, pleats, multiple straps, detached sleeves, lace, gold lace panties, barefoot\n\nBREAK\nstanding, arms at sides, looking at viewer, white background, simple background",
               "id": 1047,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-28で目視した幅広帯の二重X巻き／ホルターXと前面結び目の垂れ端／放射リブの貝殻カップ（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11104,7 +11104,7 @@
               "caption": "上から見ると線が放射してるのがよく分かるよ、袖のレースも広がってるの。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, purple eyes, iris, eyelashes, half-closed eyes, closed mouth, teary eyes, long hair, straight hair, black hair, gold shell charm hairpin\n\nBREAK\nlarge breasts, cleavage, gold bra, shell, pleats, multiple straps, detached sleeves, lace, gold lace panties, barefoot\n\nBREAK\nsitting on sofa, spreading lace sleeve cuff with one hand, indoors, living room, soft light, from above",
               "id": 1048,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-28で目視した幅広帯の二重X巻き／ホルターXと前面結び目の垂れ端／放射リブの貝殻カップ（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11114,7 +11114,7 @@
               "caption": "横からだとカップの丸みが出るの、ストラップが斜めなのが効いてるでしょ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, purple eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, profile, long hair, straight hair, black hair, gold shell charm hairpin\n\nBREAK\nlarge breasts, gold bra, shell, pleats, detached sleeves, lace, gold lace panties, barefoot\n\nBREAK\nstanding, hooking finger on thin strap, indoors, living room, by the window, from side",
               "id": 1049,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-28で目視した幅広帯の二重X巻き／ホルターXと前面結び目の垂れ端／放射リブの貝殻カップ（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             }
           ]
@@ -11135,7 +11135,7 @@
               "caption": "花は布の中に閉じ込めてあるの、触っても落ちない標本みたいなブラだよ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, ennui, closed mouth, long hair, wavy hair, blonde hair, white flower hairpin\n\nBREAK\nlarge breasts, cleavage, white bra, see through, embroidery, piping, tulle, long sleeves, overskirt, white lace panties, white ankle socks\n\nBREAK\nstanding, fingertips touching sheer panel edge, looking at viewer, white background, simple background",
               "id": 1050,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-29で目視した押し花封入の透明パネル／波パイピングの緑メッシュ／色違いメッシュのずれ重ね（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11145,7 +11145,7 @@
               "caption": "上からだと花のパネルが標本箱みたいに並んで見えるでしょ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, closed mouth, sweat, looking down at viewer, long hair, wavy hair, blonde hair, white flower hairpin\n\nBREAK\nlarge breasts, cleavage, white bra, see through, embroidery, piping, tulle, long sleeves, overskirt, white lace panties, white ankle socks\n\nBREAK\nsitting on chair, holding overskirt hem, indoors, specimen room, window light, from above",
               "id": 1051,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-29で目視した押し花封入の透明パネル／波パイピングの緑メッシュ／色違いメッシュのずれ重ね（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11155,7 +11155,7 @@
               "caption": "横からだと袖の膨らみが一番よく分かるの、花は正面の特権だね。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, profile, long hair, wavy hair, blonde hair, white flower hairpin\n\nBREAK\nlarge breasts, white bra, see through, piping, tulle, long sleeves, overskirt, white lace panties, white ankle socks\n\nBREAK\nsitting on sofa, touching tulle sleeve, indoors, specimen room, by the window, from side",
               "id": 1052,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-29で目視した押し花封入の透明パネル／波パイピングの緑メッシュ／色違いメッシュのずれ重ね（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             }
           ]
@@ -11170,7 +11170,7 @@
               "caption": "太い線が波みたいにうねってるの、メッシュはそのあいだで透けてるだけ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, purple eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, black hair, green ribbon barrette\n\nBREAK\nlarge breasts, cleavage, green bra, mesh, piping, wide sleeves, green lace panties, black pantyhose\n\nBREAK\nstanding, fingertips tracing wavy piping, looking at viewer, white background, simple background, dutch angle",
               "id": 1053,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-29で目視した押し花封入の透明パネル／波パイピングの緑メッシュ／色違いメッシュのずれ重ね（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11180,7 +11180,7 @@
               "caption": "下から見ると袖の波が大きく広がるよ、眠いのに見せたいの。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, purple eyes, iris, eyelashes, half-closed eyes, sleepy, closed mouth, medium hair, black hair, green ribbon barrette\n\nBREAK\nlarge breasts, cleavage, green bra, mesh, piping, wide sleeves, green lace panties, black pantyhose\n\nBREAK\nlying on bed edge, spreading wavy sleeve, indoors, bedroom, bed sheets, from below",
               "id": 1054,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-29で目視した押し花封入の透明パネル／波パイピングの緑メッシュ／色違いメッシュのずれ重ね（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11190,7 +11190,7 @@
               "caption": "横から見ると波が二重に重なって見えるの、そこが一番きれいなとこ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, purple eyes, iris, eyelashes, half-closed eyes, closed mouth, profile, medium hair, black hair, green ribbon barrette\n\nBREAK\nlarge breasts, green bra, mesh, piping, wide sleeves, green lace panties, black pantyhose\n\nBREAK\nstanding, looking at wavy sleeve, indoors, bedroom, by the window, from side",
               "id": 1055,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-29で目視した押し花封入の透明パネル／波パイピングの緑メッシュ／色違いメッシュのずれ重ね（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             }
           ]
@@ -11205,7 +11205,7 @@
               "caption": "二枚重ねなんだけど、わざとずらしてあるの。重なったとこだけ色が濃いでしょ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, blue eyes, iris, eyelashes, half-closed eyes, smug smile, closed mouth, bob cut, light brown hair, gold star hairpin\n\nBREAK\nlarge breasts, cleavage, blue bra, mesh, piping, see-through sleeves, blue lace panties, bare legs, barefoot\n\nBREAK\nstanding, touching offset cup edge, looking at viewer, white background, simple background",
               "id": 1056,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-29で目視した押し花封入の透明パネル／波パイピングの緑メッシュ／色違いメッシュのずれ重ね（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11215,7 +11215,7 @@
               "caption": "上からだとずれがよく分かるよ、袖までずれて垂れちゃった。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, blue eyes, iris, eyelashes, half-closed eyes, teary eyes, closed mouth, bob cut, light brown hair, gold star hairpin\n\nBREAK\nlarge breasts, cleavage, blue bra, mesh, see-through sleeves, blue lace panties, bare legs, barefoot\n\nBREAK\nkneeling on floor, adjusting slipped sleeve cuff, indoors, atelier, floor light, from above",
               "id": 1057,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-29で目視した押し花封入の透明パネル／波パイピングの緑メッシュ／色違いメッシュのずれ重ね（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11225,7 +11225,7 @@
               "caption": "横からだと二枚の厚みが分かるの、境の色が変わるとこ見て。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, blue eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, profile, bob cut, light brown hair, gold star hairpin\n\nBREAK\nlarge breasts, blue bra, mesh, see-through sleeves, blue lace panties, bare legs, barefoot\n\nBREAK\nsitting on chair, looking at layered edge, indoors, atelier, by the window, from side",
               "id": 1058,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-29で目視した押し花封入の透明パネル／波パイピングの緑メッシュ／色違いメッシュのずれ重ね（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             }
           ]
@@ -11246,7 +11246,7 @@
               "caption": "赤い糸が菱形に布を掴んでるの、その下はふわっと垂れるだけ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, ennui, closed mouth, long hair, wavy hair, blonde hair, small red ribbon hairpin\n\nBREAK\nlarge breasts, cleavage, white bra, smocking, red stitching, gathered skirt, white long sleeves, white lace panties, white knee socks\n\nBREAK\nstanding, fingertips touching smocked band edge, looking at viewer, white background, simple background",
               "id": 1059,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-30で目視した赤糸ハニカム・スモッキング／横シャーリングの透けピンク／縦ルーシング・チャンネルと白リボン（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11256,7 +11256,7 @@
               "caption": "上からだと菱形の帯が一番きれいに並ぶの、糸の赤が効くでしょ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, closed mouth, sweat, looking down at viewer, long hair, wavy hair, blonde hair, small red ribbon hairpin\n\nBREAK\nlarge breasts, cleavage, white bra, smocking, red stitching, gathered skirt, white lace panties, white knee socks\n\nBREAK\nsitting on chair, holding babydoll hem on lap, indoors, atelier, window light, from above",
               "id": 1060,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-30で目視した赤糸ハニカム・スモッキング／横シャーリングの透けピンク／縦ルーシング・チャンネルと白リボン（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11266,7 +11266,7 @@
               "caption": "横からだと、締まってるとこと垂れてるとこの差がよく分かるの。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, brown eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, profile, long hair, wavy hair, blonde hair, small red ribbon hairpin\n\nBREAK\nlarge breasts, white bra, smocking, red stitching, gathered skirt, white long sleeves, white lace panties, white knee socks\n\nBREAK\nsitting on sofa, touching flowing hem, indoors, atelier, by the window, from side",
               "id": 1061,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-30で目視した赤糸ハニカム・スモッキング／横シャーリングの透けピンク／縦ルーシング・チャンネルと白リボン（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             }
           ]
@@ -11281,7 +11281,7 @@
               "caption": "段ごとに布が集まって色が濃くなるの、裾だけ開いて透けるんだよ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, purple eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, medium hair, black hair, pink thin ribbon barrette\n\nBREAK\nlarge breasts, cleavage, pink babydoll, see through, shirring, see-through sleeves, drawstring, pink lace panties, black pantyhose\n\nBREAK\nstanding, fingertips tracing shirring row, looking at viewer, white background, simple background, dutch angle",
               "id": 1062,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-30で目視した赤糸ハニカム・スモッキング／横シャーリングの透けピンク／縦ルーシング・チャンネルと白リボン（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11291,7 +11291,7 @@
               "caption": "下から見ると裾が開いて、段の皺が波みたいに広がるよ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, purple eyes, iris, eyelashes, half-closed eyes, sleepy, closed mouth, medium hair, black hair, pink thin ribbon barrette\n\nBREAK\nlarge breasts, cleavage, pink babydoll, see through, shirring, pink lace panties, black pantyhose\n\nBREAK\nlying on bed edge, holding drawstring tie tip, indoors, bedroom, bed sheets, from below",
               "id": 1063,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-30で目視した赤糸ハニカム・スモッキング／横シャーリングの透けピンク／縦ルーシング・チャンネルと白リボン（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11301,7 +11301,7 @@
               "caption": "横からだと段のリズムが袖まで続いてるのが分かるの。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, purple eyes, iris, eyelashes, half-closed eyes, closed mouth, profile, medium hair, black hair, pink thin ribbon barrette\n\nBREAK\nlarge breasts, pink babydoll, see through, shirring, see-through sleeves, pink lace panties, black pantyhose\n\nBREAK\nstanding, touching shirred sleeve, indoors, bedroom, by the window, from side",
               "id": 1064,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-30で目視した赤糸ハニカム・スモッキング／横シャーリングの透けピンク／縦ルーシング・チャンネルと白リボン（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             }
           ]
@@ -11316,7 +11316,7 @@
               "caption": "縦に3本だけ締めて、あとは膨らませてあるの、結び目が目印だよ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, green eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, bob cut, light brown hair, white hairclip\n\nBREAK\nlarge breasts, cleavage, white slip, shirring, white bow, white long sleeves, white lace panties, bare legs, barefoot\n\nBREAK\nstanding, fingertips touching channel bow, looking at viewer, white background, simple background",
               "id": 1065,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-30で目視した赤糸ハニカム・スモッキング／横シャーリングの透けピンク／縦ルーシング・チャンネルと白リボン（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11326,7 +11326,7 @@
               "caption": "上からだと縦の線が3本、きれいに並んで見えるでしょ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, green eyes, iris, eyelashes, half-closed eyes, closed mouth, embarrassed, looking up at viewer, bob cut, light brown hair, white hairclip\n\nBREAK\nlarge breasts, cleavage, white slip, shirring, white bow, white lace panties, bare legs, barefoot\n\nBREAK\nkneeling on floor, pressing billowing panel, indoors, living room, carpet, from above",
               "id": 1066,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-30で目視した赤糸ハニカム・スモッキング／横シャーリングの透けピンク／縦ルーシング・チャンネルと白リボン（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             },
             {
@@ -11336,7 +11336,7 @@
               "caption": "横からは結び目ひとつだけ、膨らみが一番大きく見えるとこ。 #AIイラスト #ランジェリー",
               "prompt": "1girl, solo, light makeup, green eyes, iris, eyelashes, half-closed eyes, gentle smile, closed mouth, profile, bob cut, light brown hair, white hairclip\n\nBREAK\nlarge breasts, white slip, shirring, white bow, white long sleeves, white lace panties, bare legs, barefoot\n\nBREAK\nsitting on chair, pulling ribbon bow end, indoors, living room, by the window, from side",
               "id": 1067,
-              "status": "未生成",
+              "status": "生成済み",
               "note": "成人女性。Pinterest日次収集2026-12-30で目視した赤糸ハニカム・スモッキング／横シャーリングの透けピンク／縦ルーシング・チャンネルと白リボン（対照）を、色・素材・配置を変えたランジェリーへ変奏。実写人物の容姿は不使用、丸ごとの再現はしていない。ボディスーツ不使用、ガーターベルト不使用。"
             }
           ]
