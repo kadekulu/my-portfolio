@@ -1,7 +1,58 @@
 {
-  "total": 966,
+  "total": 969,
   "generated": 665,
   "sets": [
+    {
+      "theme": "ゴブリンに組み敷かれる、聖女と天使と村娘の夜（合意ロールプレイ）",
+      "date": "2027-01-02",
+      "characters": [
+        {
+          "name": "聖女ルミナ（26）",
+          "cuts": [
+            {
+              "cutId": "1-1",
+              "summary": "廃礼拝堂でゴブリンに押し倒される聖女。聖女服は破れて乱れ、目は潤む。",
+              "elements": "金髪ロングウェーブ／青い瞳、半眼、開きかけの唇、汗／白の聖女服、金の縁取り、破れた服、白タイツ／正常位、仰向け、床／廃礼拝堂、夜、蝋燭の明かり",
+              "caption": "聖女の祈りは、もう届かないところで乱れていく #AIイラスト",
+              "prompt": "masterpiece, absurdres, highres, best quality, 8K, cute illustration, 1girl, 1boy, hetero, light makeup, blue eyes, iris, eyelashes, half-closed eyes, parted lips, blush, sweat, long hair, wavy hair, blonde hair\n\nBREAK\nlarge breasts, white dress, gold trim, torn clothes, disheveled clothes, white thighhighs, goblin, green skin, pointy ears, monster, nude\n\nBREAK\nsex, vaginal, missionary, lying, on back, on floor, ruined chapel, indoors, night, candlelight",
+              "id": 1120,
+              "status": "未生成",
+              "note": "合意のあるロールプレイとして設計（恐怖・抵抗・涙のタグは不使用、表情は快楽側）。相手は全員成人女性。男性側（ゴブリン）は最小タグ、プロンプトのみ型で生成。"
+            }
+          ]
+        },
+        {
+          "name": "天使アンジェ（25）",
+          "cuts": [
+            {
+              "cutId": "2-1",
+              "summary": "廃神殿でゴブリンに組み敷かれる天使。白ドレスは破れ、翼が震える。",
+              "elements": "白髪ロングウェーブ／黄色い瞳、半眼、開きかけの唇、汗／光輪、天使の翼、白ドレス、破れた服／後背位、四つん這い／廃神殿、夜／横から",
+              "caption": "翼が震えるたび、羽が一枚ずつ散っていく #AIイラスト",
+              "prompt": "masterpiece, absurdres, highres, best quality, 8K, cute illustration, 1girl, 1boy, hetero, light makeup, yellow eyes, iris, eyelashes, half-closed eyes, parted lips, blush, sweat, long hair, wavy hair, white hair, halo, angel wings\n\nBREAK\nlarge breasts, white dress, torn clothes, disheveled clothes, goblin, green skin, pointy ears, monster, nude\n\nBREAK\nsex, vaginal, doggystyle, on all fours, ruined temple, outdoors, night, from side",
+              "id": 1121,
+              "status": "未生成",
+              "note": "合意のあるロールプレイとして設計（恐怖・抵抗・涙のタグは不使用、表情は快楽側）。相手は全員成人女性。男性側（ゴブリン）は最小タグ、プロンプトのみ型で生成。"
+            }
+          ]
+        },
+        {
+          "name": "村娘ミリア（24）",
+          "cuts": [
+            {
+              "cutId": "3-1",
+              "summary": "納屋でゴブリンに跨る村娘。質素なドレスとエプロンは乱れ、干し草の上。",
+              "elements": "茶髪ミディアム／茶色い瞳、半眼、開きかけの唇、汗／茶色のドレス、エプロン、破れた服／騎乗位、跨り／納屋、干し草、夜",
+              "caption": "村の誰も知らない、納屋の夜の顔 #AIイラスト",
+              "prompt": "masterpiece, absurdres, highres, best quality, 8K, cute illustration, 1girl, 1boy, hetero, light makeup, brown eyes, iris, eyelashes, half-closed eyes, parted lips, blush, sweat, medium hair, brown hair\n\nBREAK\nmedium breasts, brown dress, apron, torn clothes, disheveled clothes, goblin, green skin, pointy ears, monster, nude\n\nBREAK\nsex, vaginal, cowgirl position, straddling, sitting, barn, indoors, hay, night",
+              "id": 1122,
+              "status": "未生成",
+              "note": "合意のあるロールプレイとして設計（恐怖・抵抗・涙のタグは不使用、表情は快楽側）。相手は全員成人女性。男性側（ゴブリン）は最小タグ、プロンプトのみ型で生成。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "抱き合う白と黒、天使と悪魔の絡みの夜（デュオ）",
       "date": "2027-01-02",
