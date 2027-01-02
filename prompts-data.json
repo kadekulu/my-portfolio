@@ -1,7 +1,48 @@
 {
-  "total": 963,
+  "total": 966,
   "generated": 665,
   "sets": [
+    {
+      "theme": "抱き合う白と黒、天使と悪魔の絡みの夜（デュオ）",
+      "date": "2027-01-02",
+      "characters": [
+        {
+          "name": "アウレリア（27）×ヴェスペラ（26）",
+          "cuts": [
+            {
+              "cutId": "1-1",
+              "summary": "ベッドで向き合い、抱き合ってキスする2人。白と黒のレースベビードール。",
+              "elements": "デュオ／百合、キス、抱擁、跨り、ベッド、夜の寝室／左：天使、金髪ロングウェーブ、青い瞳、光輪、天使の翼、白レースベビードール／右：悪魔、黒髪ミディアムストレート、赤い瞳、角、悪魔の翼、黒レースベビードール",
+              "caption": "白と黒が、ほどけないように抱き合う夜 #AIイラスト",
+              "prompt": "masterpiece, absurdres, highres, best quality, 8K, cute illustration, 2girls, duo, light makeup, yuri, kiss, hug, embrace, straddling, sitting, on bed, bedroom, indoors, night\nangel, blue eyes, iris, eyelashes, half-closed eyes, parted lips, long hair, wavy hair, blonde hair, halo, angel wings, large breasts, white lace babydoll\ndemon girl, red eyes, iris, eyelashes, half-closed eyes, parted lips, medium hair, straight hair, black hair, demon horns, demon wings, medium breasts, black lace babydoll",
+              "id": 1117,
+              "status": "未生成",
+              "note": "Forge Couple検証（2027-01-02 第1・2弾）で使った天使×悪魔ペアの設計を、ユーザーの指示で正式セットへ格上げ。2人カットは Forge Couple 形式（改行3行・BREAKなし）で登録し、生成は Couple 引数（Basic／Horizontal／First Line／互換ON）で行う。カット1-3は脚が深く交差する級で、Couple の持ち堪えはこの生成で実測する。"
+            },
+            {
+              "cutId": "1-2",
+              "summary": "ベビードールを脱ぎ捨て、跨って首筋にキスしながら胸に触れる愛撫。",
+              "elements": "デュオ／百合、裸、首筋にキス、胸を掴む、跨り、ベッド、夜の寝室／左：天使、金髪ロングウェーブ、青い瞳、光輪、天使の翼、裸／右：悪魔、黒髪ミディアムストレート、赤い瞳、角、悪魔の翼、裸",
+              "caption": "もう服はいらないって、最初に言ったのはどっちだったか #AIイラスト",
+              "prompt": "masterpiece, absurdres, highres, best quality, 8K, cute illustration, 2girls, duo, light makeup, yuri, kissing neck, grabbing another's breast, straddling, sitting, on bed, bedroom, indoors, night\nangel, blue eyes, iris, eyelashes, half-closed eyes, parted lips, long hair, wavy hair, blonde hair, halo, angel wings, large breasts, nude, nipples, blush\ndemon girl, red eyes, iris, eyelashes, half-closed eyes, parted lips, medium hair, straight hair, black hair, demon horns, demon wings, medium breasts, nude, nipples",
+              "id": 1118,
+              "status": "未生成",
+              "note": "Forge Couple検証（2027-01-02 第1・2弾）で使った天使×悪魔ペアの設計を、ユーザーの指示で正式セットへ格上げ。2人カットは Forge Couple 形式（改行3行・BREAKなし）で登録し、生成は Couple 引数（Basic／Horizontal／First Line／互換ON）で行う。カット1-3は脚が深く交差する級で、Couple の持ち堪えはこの生成で実測する。"
+            },
+            {
+              "cutId": "1-3",
+              "summary": "脚を絡め合うシザリングで結ばれる2人。汗と吐息のクライマックス。",
+              "elements": "デュオ／百合、セックス、シザリング、仰向け、ベッド、夜の寝室／左：天使、金髪ロングウェーブ、青い瞳、光輪、天使の翼、裸、汗／右：悪魔、黒髪ミディアムストレート、赤い瞳、角、悪魔の翼、裸、汗",
+              "caption": "朝が来るまで、このままで #AIイラスト",
+              "prompt": "masterpiece, absurdres, highres, best quality, 8K, cute illustration, 2girls, duo, light makeup, yuri, sex, tribadism, lying, on back, on bed, bedroom, indoors, night\nangel, blue eyes, iris, eyelashes, half-closed eyes, parted lips, long hair, wavy hair, blonde hair, halo, angel wings, large breasts, nude, nipples, sweat\ndemon girl, red eyes, iris, eyelashes, half-closed eyes, parted lips, medium hair, straight hair, black hair, demon horns, demon wings, medium breasts, nude, nipples, sweat",
+              "id": 1119,
+              "status": "未生成",
+              "note": "Forge Couple検証（2027-01-02 第1・2弾）で使った天使×悪魔ペアの設計を、ユーザーの指示で正式セットへ格上げ。2人カットは Forge Couple 形式（改行3行・BREAKなし）で登録し、生成は Couple 引数（Basic／Horizontal／First Line／互換ON）で行う。カット1-3は脚が深く交差する級で、Couple の持ち堪えはこの生成で実測する。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "theme": "給料日の贅沢と節約のあいだ、大人の平凡な日常に覗く色気（ひまり・りの）",
       "date": "2027-01-02",
